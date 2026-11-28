@@ -15,13 +15,13 @@
       "importance": 2.73,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 7,
+        "homeWinPct": 6,
         "drawPct": 2,
-        "awayWinPct": 91,
-        "homeExpected": 34.6,
-        "awayExpected": 47.6,
+        "awayWinPct": 92,
+        "homeExpected": 34.3,
+        "awayExpected": 47.9,
         "homeSoFar": 19,
-        "awaySoFar": 27
+        "awaySoFar": 28
       }
     },
     {
@@ -41,7 +41,7 @@
         "drawPct": 0,
         "awayWinPct": 99,
         "homeExpected": 31.7,
-        "awayExpected": 55.6,
+        "awayExpected": 55.4,
         "homeSoFar": 12,
         "awaySoFar": 34
       }
@@ -59,13 +59,13 @@
       "importance": 2.17,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 16,
+        "homeWinPct": 15,
         "drawPct": 2,
-        "awayWinPct": 82,
-        "homeExpected": 36.3,
-        "awayExpected": 46.7,
+        "awayWinPct": 83,
+        "homeExpected": 35.9,
+        "awayExpected": 46.4,
         "homeSoFar": 4,
-        "awaySoFar": 30
+        "awaySoFar": 31
       }
     },
     {
@@ -81,11 +81,11 @@
       "importance": 2.01,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 28,
+        "homeWinPct": 26,
         "drawPct": 3,
-        "awayWinPct": 69,
-        "homeExpected": 35.5,
-        "awayExpected": 41.6,
+        "awayWinPct": 71,
+        "homeExpected": 34.3,
+        "awayExpected": 40.8,
         "homeSoFar": 13,
         "awaySoFar": 13
       }
@@ -103,11 +103,11 @@
       "importance": 1.5,
       "tag": "Six-Pointer",
       "odds": {
-        "homeWinPct": 90,
+        "homeWinPct": 91,
         "drawPct": 1,
-        "awayWinPct": 9,
+        "awayWinPct": 8,
         "homeExpected": 39.7,
-        "awayExpected": 24.9,
+        "awayExpected": 24.5,
         "homeSoFar": 9,
         "awaySoFar": 5
       }
@@ -125,11 +125,11 @@
       "importance": 1.23,
       "tag": "Six-Pointer",
       "odds": {
-        "homeWinPct": 22,
+        "homeWinPct": 23,
         "drawPct": 3,
-        "awayWinPct": 75,
+        "awayWinPct": 74,
         "homeExpected": 40.4,
-        "awayExpected": 48.9,
+        "awayExpected": 48.3,
         "homeSoFar": 15,
         "awaySoFar": 18
       }
@@ -167,7 +167,7 @@
   "lineups": {
     "1377": {
       "formation": "4-4-2",
-      "expected": 41.8,
+      "expected": 41.5,
       "captainId": 336,
       "locked": true,
       "xi": [
@@ -241,7 +241,7 @@
           "type": 3,
           "team": "Aston Villa",
           "teamId": 2,
-          "ep": 4.5
+          "ep": 4.2
         },
         {
           "id": 155,
@@ -442,7 +442,7 @@
           "type": 4,
           "team": "Ipswich Town",
           "teamId": 12,
-          "ep": 2.8
+          "ep": 2.2
         },
         {
           "id": 125,
@@ -747,7 +747,7 @@
     },
     "1530": {
       "formation": "4-4-2",
-      "expected": 35,
+      "expected": 35.4,
       "captainId": 52,
       "locked": true,
       "xi": [
@@ -758,7 +758,7 @@
           "type": 1,
           "team": "Ipswich Town",
           "teamId": 12,
-          "ep": 2
+          "ep": 2.2
         },
         {
           "id": 151,
@@ -803,7 +803,7 @@
           "type": 3,
           "team": "Aston Villa",
           "teamId": 2,
-          "ep": 6.8
+          "ep": 7
         },
         {
           "id": 70,
