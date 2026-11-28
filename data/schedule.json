@@ -18,8 +18,8 @@
         "homeWinPct": 7,
         "drawPct": 2,
         "awayWinPct": 91,
-        "homeExpected": 34.8,
-        "awayExpected": 48,
+        "homeExpected": 34.6,
+        "awayExpected": 47.6,
         "homeSoFar": 19,
         "awaySoFar": 27
       }
@@ -41,9 +41,9 @@
         "drawPct": 0,
         "awayWinPct": 99,
         "homeExpected": 31.7,
-        "awayExpected": 53.6,
+        "awayExpected": 55.6,
         "homeSoFar": 12,
-        "awaySoFar": 32
+        "awaySoFar": 34
       }
     },
     {
@@ -59,13 +59,13 @@
       "importance": 2.17,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 17,
-        "drawPct": 3,
-        "awayWinPct": 80,
-        "homeExpected": 36.6,
-        "awayExpected": 46.3,
+        "homeWinPct": 16,
+        "drawPct": 2,
+        "awayWinPct": 82,
+        "homeExpected": 36.3,
+        "awayExpected": 46.7,
         "homeSoFar": 4,
-        "awaySoFar": 29
+        "awaySoFar": 30
       }
     },
     {
@@ -84,8 +84,8 @@
         "homeWinPct": 28,
         "drawPct": 3,
         "awayWinPct": 69,
-        "homeExpected": 36.1,
-        "awayExpected": 42.1,
+        "homeExpected": 35.5,
+        "awayExpected": 41.6,
         "homeSoFar": 13,
         "awaySoFar": 13
       }
@@ -103,11 +103,11 @@
       "importance": 1.5,
       "tag": "Six-Pointer",
       "odds": {
-        "homeWinPct": 89,
-        "drawPct": 2,
+        "homeWinPct": 90,
+        "drawPct": 1,
         "awayWinPct": 9,
         "homeExpected": 39.7,
-        "awayExpected": 25.2,
+        "awayExpected": 24.9,
         "homeSoFar": 9,
         "awaySoFar": 5
       }
@@ -125,11 +125,11 @@
       "importance": 1.23,
       "tag": "Six-Pointer",
       "odds": {
-        "homeWinPct": 21,
+        "homeWinPct": 22,
         "drawPct": 3,
-        "awayWinPct": 76,
+        "awayWinPct": 75,
         "homeExpected": 40.4,
-        "awayExpected": 49.2,
+        "awayExpected": 48.9,
         "homeSoFar": 15,
         "awaySoFar": 18
       }
@@ -457,7 +457,7 @@
     },
     "1471": {
       "formation": "5-4-1",
-      "expected": 46.3,
+      "expected": 46.9,
       "captainId": 60,
       "locked": true,
       "xi": [
@@ -513,7 +513,7 @@
           "type": 2,
           "team": "Aston Villa",
           "teamId": 2,
-          "ep": 1.2
+          "ep": 1.8
         },
         {
           "id": 542,
