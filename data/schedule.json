@@ -8,7 +8,7 @@
       "awayManagerId": 1377,
       "homeRank": 10,
       "awayRank": 11,
-      "homePoints": 21,
+      "homePoints": 23,
       "awayPoints": 28,
       "started": true,
       "finished": false,
@@ -1182,7 +1182,7 @@
     },
     "10210": {
       "formation": "5-4-1",
-      "expected": 32.8,
+      "expected": 33.3,
       "captainId": 87,
       "locked": true,
       "xi": [
@@ -1202,7 +1202,7 @@
           "type": 2,
           "team": "Brentford",
           "teamId": 4,
-          "ep": 7
+          "ep": 7.5
         },
         {
           "id": 4,
@@ -1448,7 +1448,7 @@
           "type": 2,
           "team": "Brentford",
           "teamId": 4,
-          "ep": 6.5
+          "ep": 6
         },
         {
           "id": 257,
