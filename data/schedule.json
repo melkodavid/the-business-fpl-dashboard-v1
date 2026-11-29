@@ -15,13 +15,13 @@
       "importance": 2.73,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 38,
-        "drawPct": 9,
-        "awayWinPct": 53,
-        "homeExpected": 40.3,
-        "awayExpected": 41.2,
-        "homeSoFar": 38,
-        "awaySoFar": 35
+        "homeWinPct": 4,
+        "drawPct": 3,
+        "awayWinPct": 93,
+        "homeExpected": 38.9,
+        "awayExpected": 45.9,
+        "homeSoFar": 37,
+        "awaySoFar": 40
       }
     },
     {
@@ -41,9 +41,9 @@
         "drawPct": 0,
         "awayWinPct": 100,
         "homeExpected": 33,
-        "awayExpected": 44.8,
+        "awayExpected": 43.4,
         "homeSoFar": 33,
-        "awaySoFar": 43
+        "awaySoFar": 42
       }
     },
     {
@@ -62,9 +62,9 @@
         "homeWinPct": 0,
         "drawPct": 0,
         "awayWinPct": 100,
-        "homeExpected": 27.4,
+        "homeExpected": 25.8,
         "awayExpected": 44,
-        "homeSoFar": 19,
+        "homeSoFar": 18,
         "awaySoFar": 44
       }
     },
@@ -84,8 +84,8 @@
         "homeWinPct": 0,
         "drawPct": 0,
         "awayWinPct": 100,
-        "homeExpected": 26.6,
-        "awayExpected": 44.3,
+        "homeExpected": 26.3,
+        "awayExpected": 43.6,
         "homeSoFar": 25,
         "awaySoFar": 40
       }
@@ -106,9 +106,9 @@
         "homeWinPct": 100,
         "drawPct": 0,
         "awayWinPct": 0,
-        "homeExpected": 49.4,
+        "homeExpected": 47.9,
         "awayExpected": 26,
-        "homeSoFar": 48,
+        "homeSoFar": 47,
         "awaySoFar": 26
       }
     },
@@ -128,8 +128,8 @@
         "homeWinPct": 0,
         "drawPct": 0,
         "awayWinPct": 100,
-        "homeExpected": 37.9,
-        "awayExpected": 58.1,
+        "homeExpected": 37.6,
+        "awayExpected": 57.7,
         "homeSoFar": 36,
         "awaySoFar": 57
       }
@@ -167,7 +167,7 @@
   "lineups": {
     "1377": {
       "formation": "4-4-2",
-      "expected": 43.8,
+      "expected": 45.2,
       "captainId": 336,
       "locked": true,
       "xi": [
@@ -196,7 +196,7 @@
           "type": 2,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 5
+          "ep": 4.8
         },
         {
           "id": 358,
@@ -250,7 +250,7 @@
           "type": 3,
           "team": "Man City",
           "teamId": 15,
-          "ep": 1.2
+          "ep": 2.8
         },
         {
           "id": 167,
@@ -288,7 +288,7 @@
           "type": 2,
           "team": "Man City",
           "teamId": 15,
-          "ep": 2.2
+          "ep": 1.8
         },
         {
           "id": 397,
@@ -457,7 +457,7 @@
     },
     "1471": {
       "formation": "5-4-1",
-      "expected": 49.3,
+      "expected": 49.1,
       "captainId": 60,
       "locked": true,
       "xi": [
@@ -504,7 +504,7 @@
           "type": 2,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 3.2
+          "ep": 3
         },
         {
           "id": 37,
@@ -602,7 +602,7 @@
     },
     "1501": {
       "formation": "3-5-2",
-      "expected": 49.1,
+      "expected": 48.6,
       "captainId": 79,
       "locked": true,
       "xi": [
@@ -685,7 +685,7 @@
           "type": 3,
           "team": "Man City",
           "teamId": 15,
-          "ep": 2
+          "ep": 1.5
         },
         {
           "id": 79,
@@ -1182,7 +1182,7 @@
     },
     "10210": {
       "formation": "5-4-1",
-      "expected": 36.9,
+      "expected": 36.7,
       "captainId": 87,
       "locked": true,
       "xi": [
@@ -1229,7 +1229,7 @@
           "type": 2,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 4
+          "ep": 3.8
         },
         {
           "id": 204,
@@ -1294,7 +1294,7 @@
           "type": 1,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 2.4
+          "ep": 2.2
         },
         {
           "id": 208,
@@ -1327,7 +1327,7 @@
     },
     "10375": {
       "formation": "3-4-3",
-      "expected": 46.3,
+      "expected": 45.8,
       "captainId": 295,
       "locked": true,
       "xi": [
@@ -1401,7 +1401,7 @@
           "type": 3,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 2.5
+          "ep": 2
         },
         {
           "id": 295,
@@ -1439,7 +1439,7 @@
           "type": 1,
           "team": "Man City",
           "teamId": 15,
-          "ep": 1.8
+          "ep": 1.5
         },
         {
           "id": 85,
@@ -1617,8 +1617,8 @@
     },
     "29975": {
       "formation": "4-5-1",
-      "expected": 41.6,
-      "captainId": 109,
+      "expected": 43.2,
+      "captainId": 26,
       "locked": true,
       "xi": [
         {
@@ -1718,7 +1718,7 @@
           "type": 4,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 4.2
+          "ep": 5.8
         }
       ],
       "bench": [
