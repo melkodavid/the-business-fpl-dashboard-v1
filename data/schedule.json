@@ -106,9 +106,9 @@
         "homeWinPct": 100,
         "drawPct": 0,
         "awayWinPct": 0,
-        "homeExpected": 50,
+        "homeExpected": 52,
         "awayExpected": 26,
-        "homeSoFar": 50,
+        "homeSoFar": 52,
         "awaySoFar": 26
       }
     },
@@ -1327,7 +1327,7 @@
     },
     "10375": {
       "formation": "3-4-3",
-      "expected": 46.6,
+      "expected": 47,
       "captainId": 295,
       "locked": true,
       "xi": [
@@ -1356,7 +1356,7 @@
           "type": 2,
           "team": "Hull City",
           "teamId": 11,
-          "ep": 3.8
+          "ep": 4.2
         },
         {
           "id": 113,
