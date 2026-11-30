@@ -384,6 +384,43 @@
           "fixtureId": 101
         }
       ]
+    },
+    {
+      "gw": 12,
+      "topScore": {
+        "managerIds": [
+          1501
+        ],
+        "score": 58
+      },
+      "markOfTheWeek": {
+        "managerIds": [
+          29975
+        ],
+        "score": 22
+      },
+      "blowout": {
+        "title": "NEEN FC took FC General behind the bushes",
+        "winnerId": 10375,
+        "loserId": 1947,
+        "margin": 26
+      },
+      "worstLineup": {
+        "managerIds": [
+          1857,
+          10375
+        ],
+        "benchPoints": 12
+      },
+      "fiftyNineClubInstances": [
+        {
+          "gw": 12,
+          "managerId": 1857,
+          "elementId": 78,
+          "playerName": "Kroupi.Jr",
+          "fixtureId": 115
+        }
+      ]
     }
   ],
   "hallOfFame": {
@@ -393,12 +430,12 @@
         "count": 3
       },
       {
-        "managerId": 1857,
+        "managerId": 1501,
         "count": 3
       },
       {
-        "managerId": 1501,
-        "count": 2
+        "managerId": 1857,
+        "count": 3
       },
       {
         "managerId": 26227,
@@ -420,7 +457,7 @@
       },
       {
         "managerId": 29975,
-        "count": 2
+        "count": 3
       },
       {
         "managerId": 26227,
@@ -445,11 +482,11 @@
     ],
     "blowout": [
       {
-        "managerId": 1501,
-        "count": 2
+        "managerId": 10375,
+        "count": 3
       },
       {
-        "managerId": 10375,
+        "managerId": 1501,
         "count": 2
       },
       {
@@ -479,20 +516,20 @@
     ],
     "worstLineup": [
       {
+        "managerId": 10375,
+        "count": 4
+      },
+      {
         "managerId": 99786,
         "count": 3
       },
       {
-        "managerId": 10375,
-        "count": 3
+        "managerId": 1857,
+        "count": 2
       },
       {
         "managerId": 1471,
         "count": 2
-      },
-      {
-        "managerId": 1857,
-        "count": 1
       },
       {
         "managerId": 1947,

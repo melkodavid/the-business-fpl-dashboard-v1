@@ -4,18 +4,13 @@
       "managerId": 1857,
       "managerName": "i can fix him*",
       "gwsIncluded": [
-        7,
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "results": [
-        {
-          "gw": 7,
-          "result": "W",
-          "points": 44
-        },
         {
           "gw": 8,
           "result": "W",
@@ -35,107 +30,27 @@
           "gw": 11,
           "result": "W",
           "points": 59
+        },
+        {
+          "gw": 12,
+          "result": "W",
+          "points": 42
         }
       ],
-      "avgPoints": 45.6,
-      "diffFromLeagueAvg": 5.1
-    },
-    {
-      "managerId": 1377,
-      "managerName": "Lu’s Rules FC ****",
-      "gwsIncluded": [
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "results": [
-        {
-          "gw": 7,
-          "result": "W",
-          "points": 46
-        },
-        {
-          "gw": 8,
-          "result": "W",
-          "points": 58
-        },
-        {
-          "gw": 9,
-          "result": "L",
-          "points": 39
-        },
-        {
-          "gw": 10,
-          "result": "L",
-          "points": 50
-        },
-        {
-          "gw": 11,
-          "result": "L",
-          "points": 31
-        }
-      ],
-      "avgPoints": 44.8,
-      "diffFromLeagueAvg": 4.3
-    },
-    {
-      "managerId": 1471,
-      "managerName": "🥶CPR🥶",
-      "gwsIncluded": [
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "results": [
-        {
-          "gw": 7,
-          "result": "W",
-          "points": 43
-        },
-        {
-          "gw": 8,
-          "result": "W",
-          "points": 41
-        },
-        {
-          "gw": 9,
-          "result": "W",
-          "points": 50
-        },
-        {
-          "gw": 10,
-          "result": "W",
-          "points": 45
-        },
-        {
-          "gw": 11,
-          "result": "L",
-          "points": 38
-        }
-      ],
-      "avgPoints": 43.4,
-      "diffFromLeagueAvg": 2.9
+      "avgPoints": 45.2,
+      "diffFromLeagueAvg": 4.9
     },
     {
       "managerId": 10375,
       "managerName": "NEEN FC",
       "gwsIncluded": [
-        7,
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "results": [
-        {
-          "gw": 7,
-          "result": "W",
-          "points": 43
-        },
         {
           "gw": 8,
           "result": "L",
@@ -155,36 +70,116 @@
           "gw": 11,
           "result": "W",
           "points": 48
+        },
+        {
+          "gw": 12,
+          "result": "W",
+          "points": 52
         }
       ],
-      "avgPoints": 43.2,
-      "diffFromLeagueAvg": 2.7
+      "avgPoints": 45,
+      "diffFromLeagueAvg": 4.6
     },
     {
-      "managerId": 29975,
-      "managerName": "Zacharias United",
+      "managerId": 1377,
+      "managerName": "Lu’s Rules FC ****",
       "gwsIncluded": [
-        7,
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "results": [
         {
-          "gw": 7,
-          "result": "L",
-          "points": 45
+          "gw": 8,
+          "result": "W",
+          "points": 58
         },
+        {
+          "gw": 9,
+          "result": "L",
+          "points": 39
+        },
+        {
+          "gw": 10,
+          "result": "L",
+          "points": 50
+        },
+        {
+          "gw": 11,
+          "result": "L",
+          "points": 31
+        },
+        {
+          "gw": 12,
+          "result": "W",
+          "points": 45
+        }
+      ],
+      "avgPoints": 44.6,
+      "diffFromLeagueAvg": 4.3
+    },
+    {
+      "managerId": 1501,
+      "managerName": "Set Piece Fc",
+      "gwsIncluded": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "results": [
+        {
+          "gw": 8,
+          "result": "L",
+          "points": 40
+        },
+        {
+          "gw": 9,
+          "result": "L",
+          "points": 39
+        },
+        {
+          "gw": 10,
+          "result": "W",
+          "points": 43
+        },
+        {
+          "gw": 11,
+          "result": "W",
+          "points": 43
+        },
+        {
+          "gw": 12,
+          "result": "W",
+          "points": 58
+        }
+      ],
+      "avgPoints": 44.6,
+      "diffFromLeagueAvg": 4.3
+    },
+    {
+      "managerId": 1471,
+      "managerName": "🥶CPR🥶",
+      "gwsIncluded": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "results": [
         {
           "gw": 8,
           "result": "W",
-          "points": 30
+          "points": 41
         },
         {
           "gw": 9,
           "result": "W",
-          "points": 41
+          "points": 50
         },
         {
           "gw": 10,
@@ -193,29 +188,29 @@
         },
         {
           "gw": 11,
+          "result": "L",
+          "points": 38
+        },
+        {
+          "gw": 12,
           "result": "W",
-          "points": 51
+          "points": 48
         }
       ],
-      "avgPoints": 42.4,
-      "diffFromLeagueAvg": 1.9
+      "avgPoints": 44.4,
+      "diffFromLeagueAvg": 4
     },
     {
       "managerId": 10210,
       "managerName": "Syria FC**",
       "gwsIncluded": [
-        7,
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "results": [
-        {
-          "gw": 7,
-          "result": "L",
-          "points": 40
-        },
         {
           "gw": 8,
           "result": "W",
@@ -235,27 +230,27 @@
           "gw": 11,
           "result": "L",
           "points": 42
+        },
+        {
+          "gw": 12,
+          "result": "L",
+          "points": 40
         }
       ],
       "avgPoints": 41.6,
-      "diffFromLeagueAvg": 1.1
+      "diffFromLeagueAvg": 1.3
     },
     {
       "managerId": 99786,
       "managerName": "Patso Ball Fc",
       "gwsIncluded": [
-        7,
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "results": [
-        {
-          "gw": 7,
-          "result": "L",
-          "points": 46
-        },
         {
           "gw": 8,
           "result": "W",
@@ -275,67 +270,27 @@
           "gw": 11,
           "result": "L",
           "points": 40
+        },
+        {
+          "gw": 12,
+          "result": "L",
+          "points": 45
         }
       ],
-      "avgPoints": 40.2,
-      "diffFromLeagueAvg": -0.3
-    },
-    {
-      "managerId": 1501,
-      "managerName": "Set Piece Fc",
-      "gwsIncluded": [
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "results": [
-        {
-          "gw": 7,
-          "result": "L",
-          "points": 34
-        },
-        {
-          "gw": 8,
-          "result": "L",
-          "points": 40
-        },
-        {
-          "gw": 9,
-          "result": "L",
-          "points": 39
-        },
-        {
-          "gw": 10,
-          "result": "W",
-          "points": 43
-        },
-        {
-          "gw": 11,
-          "result": "W",
-          "points": 43
-        }
-      ],
-      "avgPoints": 39.8,
-      "diffFromLeagueAvg": -0.7
+      "avgPoints": 40,
+      "diffFromLeagueAvg": -0.4
     },
     {
       "managerId": 1947,
       "managerName": "FC General",
       "gwsIncluded": [
-        7,
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "results": [
-        {
-          "gw": 7,
-          "result": "W",
-          "points": 35
-        },
         {
           "gw": 8,
           "result": "L",
@@ -355,27 +310,27 @@
           "gw": 11,
           "result": "W",
           "points": 47
+        },
+        {
+          "gw": 12,
+          "result": "L",
+          "points": 26
         }
       ],
-      "avgPoints": 39.8,
-      "diffFromLeagueAvg": -0.7
+      "avgPoints": 38,
+      "diffFromLeagueAvg": -2.4
     },
     {
       "managerId": 1425,
       "managerName": "Pearl Street Pirates",
       "gwsIncluded": [
-        7,
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "results": [
-        {
-          "gw": 7,
-          "result": "L",
-          "points": 37
-        },
         {
           "gw": 8,
           "result": "L",
@@ -395,67 +350,67 @@
           "gw": 11,
           "result": "W",
           "points": 45
+        },
+        {
+          "gw": 12,
+          "result": "L",
+          "points": 37
         }
       ],
       "avgPoints": 37.8,
-      "diffFromLeagueAvg": -2.7
+      "diffFromLeagueAvg": -2.6
     },
     {
-      "managerId": 26227,
-      "managerName": "Mourinho’s Ego FT",
+      "managerId": 29975,
+      "managerName": "Zacharias United",
       "gwsIncluded": [
-        7,
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "results": [
         {
-          "gw": 7,
-          "result": "W",
-          "points": 56
-        },
-        {
           "gw": 8,
-          "result": "L",
-          "points": 28
+          "result": "W",
+          "points": 30
         },
         {
           "gw": 9,
-          "result": "L",
-          "points": 40
+          "result": "W",
+          "points": 41
         },
         {
           "gw": 10,
-          "result": "L",
-          "points": 30
+          "result": "W",
+          "points": 45
         },
         {
           "gw": 11,
+          "result": "W",
+          "points": 51
+        },
+        {
+          "gw": 12,
           "result": "L",
-          "points": 30
+          "points": 22
         }
       ],
-      "avgPoints": 36.8,
-      "diffFromLeagueAvg": -3.7
+      "avgPoints": 37.8,
+      "diffFromLeagueAvg": -2.6
     },
     {
       "managerId": 1530,
       "managerName": "Muks Militia",
       "gwsIncluded": [
-        7,
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "results": [
-        {
-          "gw": 7,
-          "result": "L",
-          "points": 27
-        },
         {
           "gw": 8,
           "result": "L",
@@ -475,11 +430,56 @@
           "gw": 11,
           "result": "L",
           "points": 31
+        },
+        {
+          "gw": 12,
+          "result": "W",
+          "points": 44
         }
       ],
-      "avgPoints": 31.2,
-      "diffFromLeagueAvg": -9.3
+      "avgPoints": 34.6,
+      "diffFromLeagueAvg": -5.7
+    },
+    {
+      "managerId": 26227,
+      "managerName": "Mourinho’s Ego FT",
+      "gwsIncluded": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "results": [
+        {
+          "gw": 8,
+          "result": "L",
+          "points": 28
+        },
+        {
+          "gw": 9,
+          "result": "L",
+          "points": 40
+        },
+        {
+          "gw": 10,
+          "result": "L",
+          "points": 30
+        },
+        {
+          "gw": 11,
+          "result": "L",
+          "points": 30
+        },
+        {
+          "gw": 12,
+          "result": "L",
+          "points": 25
+        }
+      ],
+      "avgPoints": 30.6,
+      "diffFromLeagueAvg": -9.7
     }
   ],
-  "leagueAvgPoints": 40.6
+  "leagueAvgPoints": 40.4
 }

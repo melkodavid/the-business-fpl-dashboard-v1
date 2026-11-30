@@ -1,7 +1,7 @@
 {
   "enabled": true,
-  "gw": 12,
-  "deadline": "2026-11-27T18:30:00Z",
+  "gw": 13,
+  "deadline": "2026-12-01T18:30:00Z",
   "teams": {
     "1": {
       "name": "Arsenal",
@@ -106,64 +106,64 @@
   },
   "fixtures": [
     {
-      "key": "pl119",
-      "home": 18,
-      "away": 6,
-      "kickoff": "2026-11-27T20:00:00Z"
+      "key": "pl125",
+      "home": 7,
+      "away": 12,
+      "kickoff": "2026-12-01T20:00:00Z"
     },
     {
-      "key": "pl117",
-      "home": 13,
-      "away": 7,
-      "kickoff": "2026-11-28T15:00:00Z"
+      "key": "pl124",
+      "home": 6,
+      "away": 8,
+      "kickoff": "2026-12-02T19:30:00Z"
     },
     {
-      "key": "pl118",
-      "home": 16,
-      "away": 4,
-      "kickoff": "2026-11-28T15:00:00Z"
+      "key": "pl126",
+      "home": 11,
+      "away": 18,
+      "kickoff": "2026-12-02T19:30:00Z"
     },
     {
-      "key": "pl116",
-      "home": 12,
-      "away": 2,
-      "kickoff": "2026-11-28T17:30:00Z"
+      "key": "pl127",
+      "home": 14,
+      "away": 20,
+      "kickoff": "2026-12-02T19:30:00Z"
     },
     {
-      "key": "pl114",
-      "home": 9,
-      "away": 14,
-      "kickoff": "2026-11-29T12:00:00Z"
+      "key": "pl128",
+      "home": 15,
+      "away": 13,
+      "kickoff": "2026-12-02T19:30:00Z"
     },
     {
-      "key": "pl112",
-      "home": 5,
-      "away": 17,
-      "kickoff": "2026-11-29T14:05:00Z"
+      "key": "pl121",
+      "home": 2,
+      "away": 9,
+      "kickoff": "2026-12-02T20:15:00Z"
     },
     {
-      "key": "pl113",
-      "home": 8,
-      "away": 11,
-      "kickoff": "2026-11-29T14:05:00Z"
+      "key": "pl122",
+      "home": 3,
+      "away": 5,
+      "kickoff": "2026-12-02T20:15:00Z"
     },
     {
-      "key": "pl115",
-      "home": 10,
-      "away": 3,
-      "kickoff": "2026-11-29T14:05:00Z"
+      "key": "pl123",
+      "home": 4,
+      "away": 1,
+      "kickoff": "2026-12-02T20:15:00Z"
     },
     {
-      "key": "pl120",
-      "home": 20,
-      "away": 19,
-      "kickoff": "2026-11-29T14:05:00Z"
+      "key": "pl129",
+      "home": 17,
+      "away": 16,
+      "kickoff": "2026-12-02T20:15:00Z"
     },
     {
-      "key": "pl111",
-      "home": 1,
-      "away": 15,
-      "kickoff": "2026-11-29T16:30:00Z"
+      "key": "pl130",
+      "home": 19,
+      "away": 10,
+      "kickoff": "2026-12-03T20:00:00Z"
     }
   ],
   "weeks": [

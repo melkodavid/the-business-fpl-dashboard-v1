@@ -1,0 +1,83 @@
+{
+  "gw": 12,
+  "headline": {
+    "type": "table-exit-top4",
+    "personKeys": [
+      "mitch"
+    ],
+    "text": "The top 4 has a vacancy: Mitch Grice falls to 6.",
+    "facts": {
+      "managerId": 1947,
+      "rank": 6
+    },
+    "gw": 12
+  },
+  "secondaries": [
+    {
+      "type": "table-enter-top4",
+      "personKeys": [
+        "anthony"
+      ],
+      "text": "Anthony Palladino is back in the top 4, sitting 3.",
+      "facts": {
+        "managerId": 10375,
+        "rank": 3
+      },
+      "gw": 12
+    },
+    {
+      "type": "table-exit-top4",
+      "personKeys": [
+        "noah"
+      ],
+      "text": "Out of the top 4 goes Noah Palladino, now sitting 5.",
+      "facts": {
+        "managerId": 1425,
+        "rank": 5
+      },
+      "gw": 12
+    },
+    {
+      "type": "gauntlet-watch",
+      "personKeys": [
+        "carmine"
+      ],
+      "text": "The family is waiting. Carmine Francella, from GW15: 3 fixtures, all Palladinos.",
+      "facts": {
+        "managerId": 1501,
+        "startGw": 15,
+        "length": 3,
+        "opponentIds": [
+          1425,
+          1530,
+          1377
+        ]
+      },
+      "gw": 12
+    },
+    {
+      "type": "table-enter-top4",
+      "personKeys": [
+        "carmine"
+      ],
+      "text": "Up they go: Carmine Francella moves to 4 and into the top 4.",
+      "facts": {
+        "managerId": 1501,
+        "rank": 4
+      },
+      "gw": 12
+    },
+    {
+      "type": "generation-sweep",
+      "personKeys": [
+        "anthony"
+      ],
+      "text": "1 cross-generation fixtures, 1 wins for the 2000s.",
+      "facts": {
+        "generation": "2000s",
+        "count": 1
+      },
+      "gw": 12
+    }
+  ]
+}
