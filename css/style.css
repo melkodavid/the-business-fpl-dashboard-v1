@@ -1359,7 +1359,7 @@ body::before {
 
 /* Header: frosted glass with a lime-to-gold glow line instead of a flat rule. */
 .site-header {
-  background: rgba(10,11,18,0.78);
+  background: rgba(10,11,18,0.95);
   -webkit-backdrop-filter: blur(14px) saturate(140%);
   backdrop-filter: blur(14px) saturate(140%);
   border-bottom: 0;
@@ -2091,9 +2091,13 @@ tfoot td { border-top: 2px solid var(--edge-bright); border-bottom: 0; }
     clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 20px 100%, 0 calc(100% - 20px)); transition: background .2s, transform .2s; }
 .matchday .md-strip:hover { background: rgba(255,255,255,0.1); transform: translateX(3px); }
 .matchday .md-strip .md-tag { position: absolute; left: 0; top: 0; font: 800 11px "Barlow Condensed"; letter-spacing: 0.18em; text-transform: uppercase; padding: 3px 12px 2px; background: var(--pink); color: #fff; }
-.matchday .md-row { display: grid; grid-template-columns: 1fr 290px 1fr; align-items: center; gap: 16px; padding: 30px 26px 18px; }
+.matchday .md-row { display: grid; grid-template-columns: minmax(0, 1fr) 290px minmax(0, 1fr); align-items: center; gap: 16px; padding: 30px 26px 18px; }
 .matchday .md-team { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.matchday .md-team > div { min-width: 0; }
 .matchday .md-team.md-r { flex-direction: row-reverse; text-align: right; }
+@media (min-width: 761px) and (max-width: 1080px) {
+.matchday .md-row { grid-template-columns: minmax(0, 1fr) 200px minmax(0, 1fr); gap: 14px; padding: 30px 18px 18px; }
+}
 .matchday .md-team h4 { margin: 0; font: 800 26px/1 "Barlow Condensed"; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .matchday .md-team p { margin: 3px 0 6px; font-size: 13px; color: var(--muted); }
 .matchday .md-team .md-rk { color: var(--citrus); font-weight: 600; }
@@ -3294,14 +3298,14 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
   background: color-mix(in srgb, #3ecb77 calc(var(--s) * 100%), #ef6161); opacity: calc(0.45 + var(--s) * 0.55); }
 .ap-cell button:hover, .ap-cell button:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 1px; opacity: 1; }
 .ap-none { color: var(--text-muted); text-align: center; }
-.ap-note { margin: 6px 2px 0; font-size: 0.8rem; color: var(--text-muted); }
+.ap-note { margin: 6px 2px 22px; font-size: 0.8rem; color: var(--text-muted); }
 
 @media (max-width: 560px) {
   .ap-pick select { min-width: 0; width: 100%; }
   .ap-pick label { flex: 1 1 140px; }
   .ap-week-score { font-size: 2.4rem; }
   .ap-name .club-badge { display: none; }
-  .ap-name .club-name { max-width: 7.5rem; }
+  .ap-name .club-name { max-width: 7.5rem; white-space: normal; line-height: 1.15; }
 }
 @media (max-width: 560px) {
   .ap-table-card .ap-sm-hide { display: none; }
@@ -3325,3 +3329,13 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
 .ap-real.ap-L .ap-real-txt b { color: var(--loss); }
 .ap-vs-row.is-real { box-shadow: inset 0 0 0 1px rgba(201,166,96,0.7); background: rgba(201,166,96,0.08); }
 .ap-vs-real { display: block; margin-top: 1px; font: 800 0.56rem "Archivo", sans-serif; font-style: normal; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); }
+
+/* Narrow phones: wrap long names rather than cutting them short. */
+@media (max-width: 420px) {
+  .hm-tile h3 { white-space: normal; flex-wrap: wrap; line-height: 1.15; }
+  .ap-table-card .club-name, .ap-vs-club .club-name { white-space: normal; line-height: 1.15; }
+}
+/* This Week: team names wrap (stars included) instead of being cut short. */
+@media (max-width: 1080px) { .matchday .md-team h4 { white-space: normal; overflow: visible; line-height: 1.02; } }
+@media (min-width: 761px) and (max-width: 1080px) { .matchday .md-team h4 { font-size: 21px; } }
+@media (max-width: 420px) { .lv .lv-match .lv-side .club-name { white-space: normal; overflow: visible; line-height: 1.15; } }

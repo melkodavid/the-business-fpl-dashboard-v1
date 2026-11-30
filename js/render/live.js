@@ -125,13 +125,13 @@ function matchCard({ key, homeId, awayId, home, away, odds = null, cup = null },
   return `
     <article class="lv-match${cup ? " is-cup" : ""}${isMine ? " is-you" : ""}${isOpen ? " is-open" : ""}" data-key="${key}">
       <button type="button" class="lv-sum" aria-expanded="${isOpen}">
-        <div class="lv-side lv-home${lead === "home" ? " lead" : ""}">${managers.clubHtml(homeId)}${progressHtml(home)}</div>
+        <div class="lv-side lv-home${lead === "home" ? " lead" : ""}">${managers.clubHtml(homeId, { short: true })}${progressHtml(home)}</div>
         <div class="lv-score">
           <span class="lv-state">${allDone && anyPlayed ? "Full time" : anyPlayed ? "Live" : "Not started"}</span>
           <div class="lv-nums"><b>${anyPlayed ? homeScore : "-"}</b><i>–</i><b>${anyPlayed ? awayScore : "-"}</b></div>
           ${allDone ? "" : `<small>proj ${home?.projected ?? "–"}–${away?.projected ?? "–"}</small>`}
         </div>
-        <div class="lv-side lv-away${lead === "away" ? " lead" : ""}">${managers.clubHtml(awayId)}${progressHtml(away)}</div>
+        <div class="lv-side lv-away${lead === "away" ? " lead" : ""}">${managers.clubHtml(awayId, { short: true })}${progressHtml(away)}</div>
         ${odds && !cup && !allDone ? `<div class="lv-odds" title="${anyPlayed ? "Live" : "Pre-match"} win chance"><i style="width:${odds.home}%"></i><span>${odds.home}%</span><span class="lv-draw">${odds.draw}% draw</span><span>${odds.away}%</span></div>` : ""}
         <span class="lv-chev" aria-hidden="true">▾</span>
       </button>

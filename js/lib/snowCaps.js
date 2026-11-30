@@ -43,7 +43,7 @@ export function snowProfile({ width, over, drip, left = 16, right = 16, skip = 0
   const arc = (x, r) => (x >= r ? 0 : r - Math.sqrt(Math.max(0, r * r - (r - Math.max(0, x)) ** 2)));
   // past where it sheds, there's no snow: hold the depth there so the outline stays simple
   const base = (x) => Math.max(arc(Math.max(x, fromL), radiusL), skip ? 0 : arc(Math.max(width - x, fromR), radiusR));
-  const held = (x) => { if (!patchy) return 1; const k = Math.max(0, Math.min(1, (cover(x / 85) - patchy * Math.min(1, width / 1000)) / 0.3 + (width < 500 ? 0.3 : 0))); return k * k * (3 - 2 * k); };
+  const held = (x) => { if (!patchy) return 1; const k = Math.max(0, Math.min(1, (cover(x / 85) - patchy * Math.min(1, width / 1000)) / 0.3 + (width < 500 ? 0.3 : 0))); const h = k * k * (3 - 2 * k); return Math.max(0, (h - 0.22) / 0.78); }; // a dusting too thin to see is left out
   return {
     rise: (x) => over * (0.12 + 0.5 * swell(x) + 0.38 * mound(x)) * ends(x) * held(x),
     base,

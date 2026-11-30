@@ -46,7 +46,7 @@ function gridHtml(order, records, managers, myId) {
     <div class="card ap-grid-card">
       <table class="ap-grid">
         <thead><tr><th class="text-left">Manager</th>${gws.map((gw) => `<th>GW${gw}</th>`).join("")}</tr></thead>
-        <tbody>${order.map((id) => `<tr class="${id === myId ? "is-me" : ""}"><td class="text-left ap-name">${managers.clubHtml(id)}</td>${gws.map((gw) => cell(gw, id)).join("")}</tr>`).join("")}</tbody>
+        <tbody>${order.map((id) => `<tr class="${id === myId ? "is-me" : ""}"><td class="text-left ap-name">${managers.clubHtml(id, { short: true })}</td>${gws.map((gw) => cell(gw, id)).join("")}</tr>`).join("")}</tbody>
       </table>
     </div>
     <p class="ap-note">Each number is how many of the other ${opponents} teams that score would have beaten. Greener is better; tap one to see the week.</p>`;
@@ -76,7 +76,7 @@ function weekHtml(records, managers, id, gw) {
       ${others.map(([oid, o]) => `
         <li class="ap-vs-row ap-${verdict(o)}${oid === me.opponentId ? " is-real" : ""}">
           <span class="ap-vs-res">${verdict(o)}</span>
-          <span class="ap-vs-club">${managers.clubHtml(oid)}${oid === me.opponentId ? `<em class="ap-vs-real">Actual opponent</em>` : ""}</span>
+          <span class="ap-vs-club">${managers.clubHtml(oid, { short: true })}${oid === me.opponentId ? `<em class="ap-vs-real">Actual opponent</em>` : ""}</span>
           <span class="ap-vs-score">${me.score} <i>-</i> ${o.score}</span>
         </li>`).join("")}
     </ol>`;
@@ -94,7 +94,7 @@ export function render(container, data, managers) {
       return `
         <tr class="${s.managerId === myId ? "is-me" : ""}">
           <td>${rankChipHtml(i + 1)}</td>
-          <td class="text-left">${managers.clubHtml(s.managerId)}</td>
+          <td class="text-left">${managers.clubHtml(s.managerId, { short: true })}</td>
           <td class="ap-rec">${rec(r)}</td>
           <td class="ap-sm-hide">${winPct(r)}%</td>
           <td class="ap-sm-hide">${s.actualWins}</td>

@@ -126,8 +126,11 @@ function clubBadgeHtml(m) {
   return `<span class="club-badge${emojiClass}" style="--bc:${color}"><span class="club-badge-shape"><span class="club-badge-text">${escapeAttr(label)}</span></span>${imgTag}</span>`;
 }
 
-function clubHtml(m, id, { sub = false, blazer = false } = {}) {
-  const name = m?.name ?? `Manager ${id}`;
+// `short` drops the asterisks some people end their team name with (one per
+// title) where space is tight: the gold stars beside it already show them.
+function clubHtml(m, id, { sub = false, blazer = false, short = false } = {}) {
+  const full = m?.name ?? `Manager ${id}`;
+  const name = short && m?.titles ? full.replace(/\s*\*+$/, "") || full : full;
   const subHtml = sub && m?.playerName ? `<span class="club-sub">${escapeAttr(m.playerName)}</span>` : "";
   return `<span class="club" title="${escapeAttr(m?.playerName ?? "")}">${clubBadgeHtml(m)}<span class="club-text"><span class="club-name">${name}${starBadges(m?.titles)}${blazer ? blazerBadgeHtml() : ""}</span>${subHtml}</span></span>`;
 }

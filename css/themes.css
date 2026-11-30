@@ -105,7 +105,7 @@
 }
 :root[data-site-theme="christmas"] body { background: #07150e; }
 :root[data-site-theme="christmas"] body::before { background: radial-gradient(900px 520px at 8% -8%, rgba(163,18,30,0.34), transparent 60%), radial-gradient(760px 460px at 100% 0%, rgba(72,224,143,0.14), transparent 60%), radial-gradient(1000px 520px at 50% 115%, rgba(226,193,94,0.16), transparent 60%); }
-:root[data-site-theme="christmas"] .site-header { background: rgba(7,21,14,0.86); }
+:root[data-site-theme="christmas"] .site-header { background: rgba(7,21,14,0.97); }
 /* the snow falls BEHIND the page, so it never lands on a score or a name */
 :root[data-site-theme="christmas"] .st-fx { z-index: -1; }
 :root[data-site-theme="christmas"] .st-canvas { opacity: 0.9; }
