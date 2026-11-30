@@ -110,7 +110,7 @@ function lineupHtml(m, managers, preview) {
     </div>`;
 }
 
-function matchCard({ key, homeId, awayId, home, away, winPct, cup = null }, managers, myId, preview = false) {
+function matchCard({ key, homeId, awayId, home, away, odds = null, cup = null }, managers, myId, preview = false) {
   const hp = home?.points ?? 0, ap = away?.points ?? 0;
   const homeScore = cup ? cup.scoreA : hp;
   const awayScore = cup ? cup.scoreB : ap;
@@ -132,7 +132,7 @@ function matchCard({ key, homeId, awayId, home, away, winPct, cup = null }, mana
           ${allDone ? "" : `<small>proj ${home?.projected ?? "–"}–${away?.projected ?? "–"}</small>`}
         </div>
         <div class="lv-side lv-away${lead === "away" ? " lead" : ""}">${managers.clubHtml(awayId)}${progressHtml(away)}</div>
-        ${!cup && !allDone ? `<div class="lv-odds" title="${anyPlayed ? "Live" : "Pre-match"} win chance"><i style="width:${winPct}%"></i><span>${winPct}%</span><span>${100 - winPct}%</span></div>` : ""}
+        ${odds && !cup && !allDone ? `<div class="lv-odds" title="${anyPlayed ? "Live" : "Pre-match"} win chance"><i style="width:${odds.home}%"></i><span>${odds.home}%</span><span class="lv-draw">${odds.draw}% draw</span><span>${odds.away}%</span></div>` : ""}
         <span class="lv-chev" aria-hidden="true">▾</span>
       </button>
       ${cupNote}
@@ -228,7 +228,9 @@ function draw(root, data, managers, current) {
   const isLive = live.anyStarted && !payload.finished;
   const upcomingGw = preview ? null : nextGw;
 
-  const matches = live.matches.map((m) => ({ ...m, key: `lg-${m.homeId}-${m.awayId}` }));
+  // before the deadline these are This Week's own numbers, so the two pages match to the percent
+  const published = new Map((preview ? data.schedule.fixtures : []).filter((f) => f.odds).map((f) => [`${f.homeManagerId}-${f.awayManagerId}`, { home: f.odds.homeWinPct, draw: f.odds.drawPct, away: f.odds.awayWinPct }]));
+  const matches = live.matches.map((m) => ({ ...m, odds: published.get(`${m.homeId}-${m.awayId}`) ?? m.odds, key: `lg-${m.homeId}-${m.awayId}` }));
   matches.sort((x, y) => Number(y.homeId === myId || y.awayId === myId) - Number(x.homeId === myId || x.awayId === myId));
 
   const headline = preview ? "Preview" : isLive ? "Live" : payload.finished ? "Final" : live.anyStarted ? "Live" : "Kicks off soon";

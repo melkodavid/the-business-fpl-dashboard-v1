@@ -38,10 +38,9 @@ export const THEMES = {
     hud: true,
   },
   christmas: {
-    font: "Mountains+of+Christmas:wght@700",
-    banner: "🎄 Season's Greetings from The Business &nbsp;·&nbsp; May your bench never outscore your XI &nbsp;·&nbsp; Merry Christmas and a happy New Year &nbsp;·&nbsp; 🎁",
     fx: "snow",
-    lights: true,
+    strip: true, // a slim band of lights and snow under the menu, no ticker text
+    settled: true, // snow on top of the cards (snowCaps.js)
   },
   halloween: {
     font: "Creepster",
@@ -76,11 +75,18 @@ function startFx(kind, canvas) {
     w = canvas.width = Math.ceil(innerWidth * scale);
     h = canvas.height = Math.ceil(innerHeight * scale);
     if (kind === "rain") items = Array.from({ length: Math.ceil(w / 16) }, () => ({ y: Math.random() * -h, speed: 4 + Math.random() * 8 }));
-    if (kind === "snow") items = Array.from({ length: Math.min(140, Math.round(w / 9)) }, () => ({ x: Math.random() * w, y: Math.random() * h, r: 0.8 + Math.random() * 2.4, s: 0.4 + Math.random() * 1.1, d: Math.random() * 6 }));
+    if (kind === "snow") items = Array.from({ length: Math.min(170, Math.round(w / 8)) }, () => { const z = Math.random() ** 2; return { x: Math.random() * w, y: Math.random() * h, r: 1 + z * 4.2, s: 0.35 + z * 1.25, a: 0.35 + z * 0.5, d: Math.random() * 6.3, p: 1500 + Math.random() * 2600, sway: 8 + z * 22 }; });
     if (kind === "bats") items = Array.from({ length: 5 }, (_, i) => ({ x: Math.random() * w, y: 60 + Math.random() * h * 0.5, s: 1 + Math.random() * 1.5, p: i }));
   };
   resize();
   addEventListener("resize", resize);
+  const flake = document.createElement("canvas"); // one soft snowflake, stamped at every size
+  if (kind === "snow") {
+    flake.width = flake.height = 32;
+    const g = flake.getContext("2d"), soft = g.createRadialGradient(16, 16, 0, 16, 16, 16);
+    soft.addColorStop(0, "#fff"); soft.addColorStop(0.35, "rgba(255,255,255,0.9)"); soft.addColorStop(1, "rgba(235,244,255,0)");
+    g.fillStyle = soft; g.fillRect(0, 0, 32, 32);
+  }
   const glyphs = "01アイウエオカキクケコサシスセソタチツテトナニヌネノ$#%&*+=<>";
 
   const frame = (t) => {
@@ -103,11 +109,12 @@ function startFx(kind, canvas) {
       ctx.putImageData(img, 0, 0);
     } else if (kind === "snow") {
       ctx.clearRect(0, 0, w, h);
-      ctx.fillStyle = "rgba(255,255,255,0.85)";
       for (const f of items) {
-        ctx.beginPath(); ctx.arc(f.x + Math.sin(t / 1600 + f.d) * 14, f.y, f.r, 0, Math.PI * 2); ctx.fill();
-        f.y += f.s; if (f.y > h + 4) { f.y = -4; f.x = Math.random() * w; }
+        ctx.globalAlpha = f.a;
+        ctx.drawImage(flake, f.x + Math.sin(t / f.p + f.d) * f.sway - f.r, f.y - f.r, f.r * 2, f.r * 2);
+        f.y += f.s; if (f.y > h + 8) { f.y = -8; f.x = Math.random() * w; }
       }
+      ctx.globalAlpha = 1;
     } else if (kind === "bats") {
       ctx.clearRect(0, 0, w, h);
       ctx.fillStyle = "rgba(10,4,14,0.9)";
@@ -144,10 +151,6 @@ function hudHtml() {
       <span class="st-hud-cross"></span>
       <i class="st-c tl"></i><i class="st-c tr"></i><i class="st-c bl"></i><i class="st-c br"></i>
     </div>`;
-}
-
-function lightsHtml() {
-  return `<div class="st-lights" aria-hidden="true">${Array.from({ length: 28 }, (_, i) => `<i style="--i:${i}"></i>`).join("")}</div>`;
 }
 
 // ---- the entry screen: shown once per visit while a theme with a `gate` is on --
@@ -227,8 +230,10 @@ export async function applySiteTheme() {
   const header = document.querySelector(".site-header");
   const banner = document.createElement("div");
   banner.className = "st-banner";
-  banner.innerHTML = `${theme.lights ? lightsHtml() : ""}<div class="st-banner-track"><span>${theme.banner}</span><span>${theme.banner}</span></div>`;
+  if (theme.banner) banner.innerHTML = `<div class="st-banner-track"><span>${theme.banner}</span><span>${theme.banner}</span></div>`;
   header?.after(banner);
+  if (theme.strip) import("./christmasLights.js").then((m) => m.startLights(banner)).catch(() => {});
+  if (theme.settled) import("./snowCaps.js").then((m) => m.startSnowCaps(document.getElementById("app"), banner)).catch(() => {});
 
   const fx = document.createElement("div");
   fx.className = "st-fx";

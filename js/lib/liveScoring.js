@@ -10,6 +10,8 @@
 // Draft has no captains or chips; a manager's score is their XI after
 // automatic substitutions. A level cup tie is replayed the next gameweek.
 
+import { matchPercents } from "./odds.js";
+
 export const POS = { 1: "GKP", 2: "DEF", 3: "MID", 4: "FWD" };
 const MIN_IN_XI = { 2: 3, 3: 2, 4: 1 }; // DEF / MID / FWD floors (always exactly one GK)
 
@@ -91,9 +93,21 @@ export function applyAutoSubs(starters, bench) {
   return { xi, bench: benchLeft, subs };
 }
 
+// How much of a Premier League game is left, 1 (not started) to 0 (over). The
+// relay sends no match clock, so it's read from the kick-off time, allowing for
+// half-time; a game still going never counts as quite finished.
+export function fixtureShareLeft(f, now) {
+  if (f.fin) return 0;
+  if (!f.st) return 1;
+  const since = (now - Date.parse(f.k)) / 60000;
+  if (!Number.isFinite(since)) return 0.5;
+  const minute = since <= 47 ? Math.min(45, since) : since <= 62 ? 45 : since - 17;
+  return Math.min(1, Math.max(0.03, (90 - minute) / 90));
+}
+
 // Everything the page needs for one manager.
 // `ep` is Map<element, expected points> for players still to play (projection).
-export function managerLive(managerId, payload, { ep = new Map(), states, bonusByFixture } = {}) {
+export function managerLive(managerId, payload, { ep = new Map(), states, bonusByFixture, now = Date.parse(payload.fetchedAt) } = {}) {
   const picks = [...(payload.picks[managerId] ?? [])].sort((a, b) => a[1] - b[1]);
   const lines = picks.map(([element, position]) => playerLine(element, position, payload, states, bonusByFixture));
   const { xi, bench, subs } = applyAutoSubs(lines.filter((p) => p.position <= 11), lines.filter((p) => p.position > 11));
@@ -103,9 +117,20 @@ export function managerLive(managerId, payload, { ep = new Map(), states, bonusB
   const points = sum(xi);
   const toPlay = xi.filter((p) => p.state === "yet").length;
   const playing = xi.filter((p) => p.state === "live").length;
-  const projected = points + xi.filter((p) => p.state === "yet").reduce((t, p) => t + (ep.get(p.element) ?? 2), 0);
+  // what each player is still expected to add: their expected points, scaled by
+  // how much of their team's football is left (both games of a double gameweek)
+  let stillToCome = 0, wholeWeek = 0;
+  for (const p of xi) {
+    const games = states.get(payload.players[p.element]?.[2])?.fixtures ?? [];
+    const left = games.reduce((t, f) => t + fixtureShareLeft(f, now), 0) / (games.length || 1);
+    const expected = ep.get(p.element) ?? 2;
+    stillToCome += expected * left;
+    wholeWeek += expected;
+  }
+  const expected = points + stillToCome;
   return {
-    managerId, points, benchPoints: sum(bench), projected: Math.round(projected),
+    managerId, points, benchPoints: sum(bench), projected: Math.round(expected), expected,
+    remainingShare: wholeWeek > 0 ? stillToCome / wholeWeek : 0,
     // any of their 15 has kicked off (a blank-gameweek team doesn't count)
     started: lines.some((p) => p.state === "live" || p.state === "done"),
     toPlay, playing, done: xi.length - toPlay - playing,
@@ -116,21 +141,14 @@ export function managerLive(managerId, payload, { ep = new Map(), states, bonusB
   };
 }
 
-// Normal-CDF via the Abramowitz-Stegun erf approximation -- plenty for odds.
-function phi(z) {
-  const t = 1 / (1 + 0.3275911 * Math.abs(z) / Math.SQRT2);
-  const y = 1 - (((((1.061405429 * t - 1.453152072) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-(z * z) / 2);
-  return z >= 0 ? (1 + y) / 2 : (1 - y) / 2;
-}
-
-// Live win chance from projected finals; the uncertainty shrinks as fewer
-// players are left to play, and collapses to a certainty when nobody is.
-export function liveWinPct(home, away, sigma = 9.6) {
-  const left = (home.toPlay + home.playing + away.toPlay + away.playing) / 22;
-  const diff = home.projected - away.projected;
-  if (left === 0) return diff > 0 ? 100 : diff < 0 ? 0 : 50;
-  const s = Math.max(sigma * Math.sqrt(left), 1.5);
-  return Math.round(phi(diff / s) * 100);
+// { home, draw, away } in whole percents: the same maths as This Week, settled
+// once neither side has anyone left to play.
+export function liveOdds(home, away, sigma = 11) {
+  if (home.toPlay + home.playing + away.toPlay + away.playing === 0) {
+    const gap = home.points - away.points;
+    return { home: gap > 0 ? 100 : 0, draw: gap === 0 ? 100 : 0, away: gap < 0 ? 100 : 0 };
+  }
+  return matchPercents(home, away, sigma);
 }
 
 // Whole-league view: every manager's live line, each H2H match, and fixtures.
@@ -145,8 +163,7 @@ export function computeLive(payload, { ep = new Map(), sigma } = {}) {
   const matches = payload.matches.map(([homeId, awayId]) => {
     const home = managers.get(homeId);
     const away = managers.get(awayId);
-    const winPct = home && away ? liveWinPct(home, away, sigma) : 50;
-    return { homeId, awayId, home, away, winPct };
+    return { homeId, awayId, home, away, odds: home && away ? liveOdds(home, away, sigma) : null };
   });
   const fixturesDone = payload.fixtures.filter((f) => f.fin).length;
   return { gw: payload.gw, managers, matches, fixturesDone, fixturesTotal: payload.fixtures.length, anyStarted: payload.fixtures.some((f) => f.st) };

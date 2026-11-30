@@ -2908,6 +2908,7 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
 .lv-odds { grid-column: 1 / -1; position: relative; height: 16px; border-radius: 99px; background: rgba(255,255,255,0.08); overflow: hidden; display: flex; justify-content: space-between; align-items: center; padding: 0 0.5rem; font: 700 0.62rem "Archivo", sans-serif; }
 .lv-odds i { position: absolute; left: 0; top: 0; bottom: 0; background: linear-gradient(90deg, rgba(0,255,133,0.45), rgba(0,255,133,0.15)); transition: width 0.6s ease; }
 .lv-odds span { position: relative; }
+.lv-odds .lv-draw { font-weight: 500; opacity: 0.75; }
 .lv-chev { position: absolute; right: 0.6rem; bottom: 0.3rem; font-size: 0.7rem; color: var(--text-muted); transition: transform 0.2s; }
 .lv-match.is-open .lv-chev { transform: rotate(180deg); }
 .lv-cupnote { margin: -0.3rem 0 0; padding: 0 0.9rem 0.7rem; font-size: 0.8rem; color: var(--text-muted); }
@@ -3193,8 +3194,8 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
 .tk-field select:focus, .tk-field input:focus, .tk-field textarea:focus { outline: 2px solid var(--lime); outline-offset: 1px; border-color: transparent; }
 .tk-types { display: flex; flex-wrap: wrap; gap: 6px; }
 .tk-types legend { width: 100%; }
-.tk-chip { cursor: pointer; }
-.tk-chip input { position: absolute; opacity: 0; pointer-events: none; }
+.tk-chip { position: relative; cursor: pointer; }
+.tk-chip input { position: absolute; width: 1px; height: 1px; padding: 0; opacity: 0; pointer-events: none; } /* not the full-width box other fields get */
 .tk-chip span { display: inline-block; padding: 7px 11px; border-radius: 99px; border: 1px solid var(--edge-bright); font: 600 0.8rem "Archivo", sans-serif; letter-spacing: 0; text-transform: none; color: var(--text); }
 .tk-chip input:checked + span { background: var(--lime); border-color: var(--lime); color: var(--lime-contrast); }
 .tk-chip input:focus-visible + span { outline: 2px solid var(--lime); outline-offset: 2px; }

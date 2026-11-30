@@ -1,4 +1,7 @@
 import { computeOptimalXI } from "../lib/optimalXI.js";
+import { matchPercents, normalCdf, outcomeProbabilities, toPercents } from "../../js/lib/odds.js";
+
+export { normalCdf, outcomeProbabilities, toPercents };
 
 // Win / draw / loss chances for a gameweek's H2H fixtures, built from the
 // official FPL expected points (ep_next / ep_this). Pure: everything it needs is
@@ -13,15 +16,6 @@ import { computeOptimalXI } from "../lib/optimalXI.js";
 // This is a for-fun estimate, not a bookmaker's price.
 export const DEFAULT_SIGMA = 11;
 const SIGMA_RANGE = [8, 14];
-const MIN_LIVE_SPREAD_SHARE = 0.08; // never let a nearly-finished week collapse to certainty
-
-// Standard normal CDF (Abramowitz & Stegun 7.1.26 via erf).
-export function normalCdf(z) {
-  const t = 1 / (1 + 0.3275911 * Math.abs(z) / Math.SQRT2);
-  const poly = ((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592;
-  const erf = 1 - poly * t * Math.exp(-(z * z) / 2);
-  return 0.5 * (1 + (z >= 0 ? erf : -erf));
-}
 
 // How much a manager's weekly score typically swings around their own average
 // in this league (pooled across managers); the default until enough weeks exist.
@@ -41,27 +35,6 @@ export function estimateSigma(context) {
   if (dof === 0) return DEFAULT_SIGMA;
   const sigma = Math.sqrt(sumSq / dof);
   return Math.min(SIGMA_RANGE[1], Math.max(SIGMA_RANGE[0], sigma));
-}
-
-// P(home win), P(draw), P(away win) for expected scores muH/muA with spread s
-// (difference of two independent teams). Scores are whole numbers, so a draw is
-// a gap within half a point either side of zero.
-export function outcomeProbabilities(muHome, muAway, spread) {
-  const d = muHome - muAway;
-  const homeWin = 1 - normalCdf((0.5 - d) / spread);
-  const awayWin = normalCdf((-0.5 - d) / spread);
-  const draw = Math.max(0, 1 - homeWin - awayWin);
-  return { homeWin, draw, awayWin };
-}
-
-// Whole-percent split that always totals exactly 100 (largest remainder).
-export function toPercents({ homeWin, draw, awayWin }) {
-  const raw = [homeWin, draw, awayWin].map((p) => p * 100);
-  const floors = raw.map(Math.floor);
-  let short = 100 - floors.reduce((a, b) => a + b, 0);
-  const order = raw.map((v, i) => [v - floors[i], i]).sort((a, b) => b[0] - a[0]);
-  for (let k = 0; k < short; k++) floors[order[k % 3][1]]++;
-  return { home: floors[0], draw: floors[1], away: floors[2] };
 }
 
 function preMatchSide(context, squad, ep) {
@@ -138,9 +111,7 @@ export function computeMatchupOdds(context, inputs) {
     .map((m) => {
       const home = sideFor(m.homeManagerId);
       const away = sideFor(m.awayManagerId);
-      const spreadOf = (side) => sigma * Math.sqrt(live ? Math.max(MIN_LIVE_SPREAD_SHARE, side.remainingShare) : 1);
-      const spread = Math.sqrt(spreadOf(home) ** 2 + spreadOf(away) ** 2);
-      const pct = toPercents(outcomeProbabilities(home.expected, away.expected, spread));
+      const pct = matchPercents(home, away, sigma);
       return {
         homeManagerId: m.homeManagerId,
         awayManagerId: m.awayManagerId,

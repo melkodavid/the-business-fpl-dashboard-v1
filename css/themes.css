@@ -4,7 +4,7 @@
    Shared pieces: .st-banner (a ticker under the header), .st-fx (a fixed,
    click-through layer holding the moving canvas, overlays and HUD).
    ========================================================================= */
-.st-banner { position: relative; z-index: 40; overflow: hidden; white-space: nowrap; font: 700 0.82rem "Archivo", sans-serif; letter-spacing: 0.08em; }
+.st-banner { position: relative; z-index: 5; overflow: hidden; white-space: nowrap; font: 700 0.82rem "Archivo", sans-serif; letter-spacing: 0.08em; }
 .st-banner-track { display: inline-flex; padding: 7px 0; animation: st-ticker 38s linear infinite; }
 .st-banner-track span { padding-right: 3rem; }
 @keyframes st-ticker { to { transform: translateX(-50%); } }
@@ -100,19 +100,61 @@
    of fairy lights along the ticker.
    --------------------------------------------------------------------------- */
 :root[data-site-theme="christmas"] {
-  --bg: #08160f; --surface: #102519; --border: rgba(255,255,255,0.09); --edge-bright: rgba(255,233,168,0.3);
-  --accent: #a3121e; --accent-bright: #e0353f; --gold: #e2c15e; --gold-bright: #ffe9a8; --lime: #48e08f; --lime-contrast: #04210f; --header-bg: #08160f;
+  --bg: #07150e; --surface: #0f2519; --border: rgba(255,255,255,0.1); --edge-bright: rgba(255,233,168,0.32);
+  --accent: #a3121e; --accent-bright: #e0353f; --gold: #e2c15e; --gold-bright: #ffe9a8; --lime: #48e08f; --lime-contrast: #04210f; --header-bg: #07150e;
 }
-:root[data-site-theme="christmas"] body { background: radial-gradient(ellipse 900px 500px at 50% -10%, rgba(226,193,94,0.12), transparent 60%), #08160f; }
-:root[data-site-theme="christmas"] .st-banner { background: linear-gradient(90deg, #7d0d16, #a3121e 50%, #7d0d16); color: #fff6dc; font-family: "Mountains of Christmas", "Cormorant Garamond", serif; font-size: 1.05rem; letter-spacing: 0.04em; padding-top: 16px; }
-:root[data-site-theme="christmas"] .st-canvas { opacity: 0.85; }
+:root[data-site-theme="christmas"] body { background: #07150e; }
+:root[data-site-theme="christmas"] body::before { background: radial-gradient(900px 520px at 8% -8%, rgba(163,18,30,0.34), transparent 60%), radial-gradient(760px 460px at 100% 0%, rgba(72,224,143,0.14), transparent 60%), radial-gradient(1000px 520px at 50% 115%, rgba(226,193,94,0.16), transparent 60%); }
+:root[data-site-theme="christmas"] .site-header { background: rgba(7,21,14,0.86); }
+/* the snow falls BEHIND the page, so it never lands on a score or a name */
+:root[data-site-theme="christmas"] .st-fx { z-index: -1; }
+:root[data-site-theme="christmas"] .st-canvas { opacity: 0.9; }
+
+/* the strip under the menu: just red, snow and lights */
+:root[data-site-theme="christmas"] .st-banner { height: 30px; overflow: visible; background: linear-gradient(180deg, #5c0911 0, #9c1420 45%, #86101a 100%); box-shadow: inset 0 3px 6px rgba(0,0,0,0.45), 0 6px 14px rgba(0,0,0,0.35); }
+:root[data-site-theme="christmas"] .st-bank { position: absolute; left: 0; top: 13px; }
 :root[data-site-theme="christmas"] .section-title, :root[data-site-theme="christmas"] .page-title { text-shadow: 0 0 18px rgba(226,193,94,0.35); }
-.st-lights { position: absolute; top: 0; left: 0; right: 0; height: 16px; display: flex; justify-content: space-around; align-items: flex-start;
-  background: radial-gradient(ellipse 60% 14px at 50% 0, transparent 65%, rgba(0,0,0,0.5) 67%, transparent 72%) 0 -4px / 7.14% 18px repeat-x; }
-.st-lights i { width: 9px; height: 13px; margin-top: 2px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: var(--bulb); box-shadow: 0 0 10px 2px var(--bulb); animation: st-twinkle 1.6s ease-in-out infinite; animation-delay: calc(var(--i) * -0.23s); }
-.st-lights i:nth-child(4n+1) { --bulb: #ff4d4d; } .st-lights i:nth-child(4n+2) { --bulb: #ffd34d; } .st-lights i:nth-child(4n+3) { --bulb: #4dff8c; } .st-lights i:nth-child(4n) { --bulb: #5cb8ff; }
-@keyframes st-twinkle { 50% { opacity: 0.35; box-shadow: 0 0 2px 0 var(--bulb); } }
-@media (max-width: 560px) { .st-lights i:nth-child(n+15) { display: none; } }
+
+/* settled snow: drawn per card by js/lib/snowCaps.js */
+.st-cap { position: absolute; z-index: 3; pointer-events: none; margin: 0; transition: opacity 0.7s ease 0.25s; }
+/* labels and crowns stay above the snow */
+:root[data-site-theme="christmas"] .podium-place > *:not(.st-cap), :root[data-site-theme="christmas"] .hm-crown, :root[data-site-theme="christmas"] .hm-flag, :root[data-site-theme="christmas"] .tcg-crown, :root[data-site-theme="christmas"] .card-flag-mast { z-index: 5; }
+:root[data-site-theme="christmas"] .cup-theme, :root[data-site-theme="christmas"] .lv.lv-house { margin-top: 16px; } /* room for their snow under the strip */
+.st-cap.is-waiting { opacity: 0; transition: none; }
+:root[data-site-theme="christmas"] .lv-match, :root[data-site-theme="christmas"] .tk-form { overflow: visible; }
+:root[data-site-theme="christmas"] .hm-champ, :root[data-site-theme="christmas"] .tk-list, :root[data-site-theme="christmas"] .lv-grid, :root[data-site-theme="christmas"] .lv-pl-grid { margin-top: 12px; }
+:root[data-site-theme="christmas"] .tk-list { gap: 16px; }
+:root[data-site-theme="christmas"] .card + .card { margin-top: 22px; }
+
+/* Home: pine tiles (rarity borders kept), snow on the champion, a Santa hat for the holder */
+:root[data-site-theme="christmas"] .hm-tile-in { background: linear-gradient(160deg, #143020, #0b1c13) !important; }
+:root[data-site-theme="christmas"] .hm-champ { overflow: visible; background: linear-gradient(120deg, rgba(163,18,30,0.5), rgba(15,37,25,0.92) 55%); }
+:root[data-site-theme="christmas"] .hm-champ::before { display: none; }
+:root[data-site-theme="christmas"] .hm-ring { z-index: 4; }
+:root[data-site-theme="christmas"] .hm-ring::after { content: ""; position: absolute; left: 28px; top: -32px; width: 78px; height: 60px; z-index: 3; background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 92'><defs><linearGradient id='r' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23e8323f'/><stop offset='.55' stop-color='%23b5121f'/><stop offset='1' stop-color='%237c0a14'/></linearGradient><radialGradient id='w' cx='.4' cy='.3' r='.8'><stop offset='0' stop-color='%23fff'/><stop offset='.6' stop-color='%23eef3f8'/><stop offset='1' stop-color='%23b9c8d8'/></radialGradient></defs><path d='M14 70C18 36 44 10 76 12c18 1 28 14 31 36-9-9-17-11-24-9 8 9 12 18 12 31Z' fill='url(%23r)'/><path d='M83 39c-7-8-16-12-27-12M95 70c0-13-4-22-12-31' fill='none' stroke='%23660810' stroke-width='2.4' stroke-linecap='round' opacity='.65'/><path d='M30 46c7-15 20-26 37-28' fill='none' stroke='%23ff8a90' stroke-width='3' stroke-linecap='round' opacity='.45'/><circle cx='107' cy='53' r='11' fill='url(%23w)'/><g fill='url(%23w)'><circle cx='14' cy='76' r='10'/><circle cx='28' cy='73' r='11'/><circle cx='43' cy='74' r='12'/><circle cx='58' cy='72' r='11'/><circle cx='73' cy='74' r='12'/><circle cx='87' cy='74' r='11'/><circle cx='98' cy='78' r='9'/><rect x='12' y='70' width='88' height='16' rx='8'/></g><g fill='%23fff' opacity='.85'><circle cx='22' cy='71' r='3'/><circle cx='40' cy='69' r='3.4'/><circle cx='60' cy='68' r='3'/><circle cx='80' cy='70' r='3.2'/><circle cx='104' cy='49' r='3.4'/></g></svg>") center / contain no-repeat; transform: rotate(13deg); filter: drop-shadow(0 4px 5px rgba(0,0,0,0.5)); pointer-events: none; }
+
+/* This Week: cranberry, pine and gold instead of violet, pink and neon */
+:root[data-site-theme="christmas"] .matchday { --ink: #14200f; --plum: #3a0a10; --violet: #a3121e; --pink: #e0353f; --citrus: #ffd977; --ice: #bfe9d0; --text: #fdf8ec; --muted: #b9cdb9; }
+:root[data-site-theme="christmas"] .matchday .md-aurora i:nth-child(1) { background: #a3121e; opacity: 0.34; }
+:root[data-site-theme="christmas"] .matchday .md-aurora i:nth-child(2) { background: #1f7a45; opacity: 0.36; }
+:root[data-site-theme="christmas"] .matchday .md-aurora i:nth-child(3) { background: #c99a2e; opacity: 0.16; }
+:root[data-site-theme="christmas"] .matchday .md-feature { background: linear-gradient(120deg, #7d0d16, #3d1013 45%, #12382a); }
+:root[data-site-theme="christmas"] .matchday .md-big .md-num::after { background-image: linear-gradient(100deg, transparent 35%, rgba(255,217,119,0.85) 50%, transparent 65%); }
+:root[data-site-theme="christmas"] .matchday .md-news { background: #0c1f15; border-top-color: var(--citrus); }
+:root[data-site-theme="christmas"] .matchday .md-news .md-reel span { color: #fdf8ec; }
+
+/* Live and Tickets: the same glass cards in pine, edged cranberry to gold */
+:root[data-site-theme="christmas"] .lv.lv-house { background: radial-gradient(ellipse 700px 320px at 0 0, rgba(163,18,30,0.3), transparent 60%), radial-gradient(ellipse 600px 320px at 100% 100%, rgba(226,193,94,0.14), transparent 60%), linear-gradient(180deg, #0f2519, #081710); }
+:root[data-site-theme="christmas"] .lv-house .lv-match, :root[data-site-theme="christmas"] .lv-house .lv-plm, :root[data-site-theme="christmas"] .tk-card, :root[data-site-theme="christmas"] .tk-form { background: linear-gradient(160deg, #143020, #0b1c13) padding-box, linear-gradient(135deg, rgba(224,53,63,0.75), rgba(255,255,255,0.06) 45%, rgba(226,193,94,0.6)) border-box; }
+:root[data-site-theme="christmas"] .lv-house .lv-odds i { background: linear-gradient(90deg, #a3121e, #e0353f 60%, rgba(72,224,143,0.7)); }
+:root[data-site-theme="christmas"] .lv-jump a, :root[data-site-theme="christmas"] .tk-filter { border-color: rgba(226,193,94,0.5); }
+
+.st-lights { position: absolute; left: 0; top: 0; right: 0; height: 32px; z-index: 4; overflow: hidden; pointer-events: none; }
+.st-string { display: block; }
+.st-bulb .st-glow { animation: st-twinkle 2.6s ease-in-out infinite; animation-delay: calc(var(--i) * -0.41s); }
+.st-bulb .st-glass { animation: st-glass 2.6s ease-in-out infinite; animation-delay: calc(var(--i) * -0.41s); }
+@keyframes st-twinkle { 0%, 55%, 100% { opacity: 1; } 78% { opacity: 0.12; } }
+@keyframes st-glass { 0%, 55%, 100% { filter: none; } 78% { filter: brightness(0.5) saturate(0.8); } }
 
 /* ---------------------------------------------------------------------------
    HALLOWEEN -- midnight purple and pumpkin orange, slime-green for live,
@@ -127,7 +169,7 @@
 :root[data-site-theme="halloween"] .section-title, :root[data-site-theme="halloween"] .page-title { font-family: "Creepster", "Bebas Neue", sans-serif !important; letter-spacing: 0.06em; color: var(--gold); text-shadow: 0 0 14px rgba(255,138,31,0.45); }
 :root[data-site-theme="halloween"] .st-overlay { background: radial-gradient(ellipse 60% 18% at 20% 100%, rgba(190,170,220,0.16), transparent 70%), radial-gradient(ellipse 55% 16% at 75% 100%, rgba(190,170,220,0.14), transparent 70%); animation: st-fog 18s ease-in-out infinite alternate; }
 @keyframes st-fog { to { background-position: 30vw 0, -25vw 0; } }
-@media (prefers-reduced-motion: reduce) { .st-stamp-0, .st-lights i, .st-overlay, .st-hud-rec, .section-title::after { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .st-stamp-0, .st-bulb *, .st-overlay, .st-hud-rec, .section-title::after { animation: none !important; } }
 
 /* ---------------------------------------------------------------------------
    The entry screen (siteTheme.js showGate): all black, a terminal types out,

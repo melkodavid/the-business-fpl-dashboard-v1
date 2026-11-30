@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { provisionalBonus, teamStates, applyAutoSubs, computeLive, liveTable, cupTieLive, liveWinPct } from "../../js/lib/liveScoring.js";
+import { outcomeProbabilities, toPercents } from "../../js/lib/odds.js";
+import { provisionalBonus, teamStates, applyAutoSubs, computeLive, liveTable, cupTieLive, liveOdds, fixtureShareLeft } from "../../js/lib/liveScoring.js";
 
 test("provisional bonus: 3-2-1, ties share and push the next player down", () => {
   assert.deepEqual([...provisionalBonus([[1, 40], [2, 30], [3, 20], [4, 10]])], [[1, 3], [2, 2], [3, 1]]);
@@ -76,14 +77,47 @@ test("computeLive: scores with provisional bonus and an auto-sub, projection for
   assert.equal(b.points, 0);
   assert.equal(b.toPlay, 11);
   assert.equal(b.projected, 6 + 10 * 2);
-  assert.ok(live.matches[0].winPct > 50); // home far ahead
+  assert.ok(live.matches[0].odds.home > 50); // home far ahead
   assert.equal(live.fixturesDone, 1);
 });
 
-test("live win chance is a certainty when nobody is left to play", () => {
-  const done = { toPlay: 0, playing: 0 };
-  assert.equal(liveWinPct({ ...done, projected: 50 }, { ...done, projected: 40 }), 100);
-  assert.equal(liveWinPct({ ...done, projected: 40 }, { ...done, projected: 40 }), 50);
+test("live odds are settled when nobody is left to play", () => {
+  const done = (points) => ({ toPlay: 0, playing: 0, points, expected: points, remainingShare: 0 });
+  assert.deepEqual(liveOdds(done(50), done(40)), { home: 100, draw: 0, away: 0 });
+  assert.deepEqual(liveOdds(done(40), done(50)), { home: 0, draw: 0, away: 100 });
+  assert.deepEqual(liveOdds(done(40), done(40)), { home: 0, draw: 100, away: 0 });
+});
+
+test("before kick-off, the live odds count both teams' swings", () => {
+  const side = (expected) => ({ toPlay: 11, playing: 0, points: 0, expected, remainingShare: 1 });
+  assert.deepEqual(liveOdds(side(48.1), side(35.8), 9.5), toPercents(outcomeProbabilities(48.1, 35.8, 9.5 * Math.SQRT2)));
+});
+
+test("how much of a game is left: by kick-off time, allowing for half-time", () => {
+  const k = "2026-12-01T20:00:00Z", at = (min) => Date.parse(k) + min * 60000;
+  const f = { k, st: true, fin: false };
+  assert.equal(fixtureShareLeft({ ...f, st: false }, at(0)), 1);
+  assert.equal(fixtureShareLeft({ ...f, fin: true }, at(30)), 0);
+  assert.ok(Math.abs(fixtureShareLeft(f, at(30)) - 60 / 90) < 1e-9);
+  assert.equal(fixtureShareLeft(f, at(55)), 0.5);
+  assert.ok(Math.abs(fixtureShareLeft(f, at(77)) - 30 / 90) < 1e-9);
+  assert.equal(fixtureShareLeft(f, at(140)), 0.03); // stoppage time: nearly, but not, over
+  for (let m = 1; m < 130; m++) assert.ok(fixtureShareLeft(f, at(m)) <= fixtureShareLeft(f, at(m - 1)));
+});
+
+test("players on the pitch still count towards the projection, pro rata, and so does half a double gameweek", () => {
+  const live = structuredClone(payload);
+  live.fetchedAt = "2026-12-01T20:55:00Z"; // half-time
+  live.fixtures[1] = { ...live.fixtures[1], k: "2026-12-01T20:00:00Z", st: true };
+  const ep = new Map(live.picks[200].map(([id]) => [id, 4]));
+  const b = computeLive(live, { ep }).managers.get(200);
+  assert.equal(b.playing, 11);
+  assert.ok(Math.abs(b.expected - (b.points + 11 * 4 * 0.5)) < 1e-9);
+  live.fixtures[1].fin = true;
+  live.fixtures.push({ id: 3, h: 4, a: 3, st: false, fin: false, bon: false, bps: [] }); // a second game to come
+  for (const [id] of live.picks[200]) live.el[id] = [2, 90, 0];
+  const d = computeLive(live, { ep }).managers.get(200);
+  assert.ok(Math.abs(d.expected - (d.points + 11 * 4 * 0.5)) < 1e-9);
 });
 
 test("live table adds this week's result unless the stored table already has it", () => {
