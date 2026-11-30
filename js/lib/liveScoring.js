@@ -204,5 +204,5 @@ export function cupTieLive(tie, managers, { legs = {}, liveGw } = {}) {
   const scoreA = (a?.points ?? 0) + earlier(tie.managerAId);
   const scoreB = (b?.points ?? 0) + earlier(tie.managerBId);
   const leaderId = scoreA === scoreB ? null : scoreA > scoreB ? tie.managerAId : tie.managerBId;
-  return { ...tie, a, b, scoreA, scoreB, leaderId, level: scoreA === scoreB, twoLegs: Object.keys(legs).length > 0 };
+  return { ...tie, a, b, scoreA, scoreB, leaderId, level: scoreA === scoreB, twoLegs: Object.keys(legs).some((gw) => Number(gw) !== liveGw) };
 }

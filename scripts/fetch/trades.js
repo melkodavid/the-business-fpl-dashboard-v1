@@ -14,7 +14,7 @@ import { apiGet } from "./client.js";
 // canonical shape: { id, event, sides: [{ entry, playersIn, playersOut }, ...] }
 export async function fetchTrades(leagueId) {
   const raw = await apiGet(`/draft/league/${leagueId}/trades`);
-  return { trades: (raw.trades ?? []).map(normalizeTrade) };
+  return { trades: (raw.trades ?? []).map(normalizeTrade), raw: raw.trades ?? [] };
 }
 
 export function normalizeTrade(raw) {

@@ -68,7 +68,7 @@ export function computeHistory(context, historySeasonsData, currentSeasonLabel) 
           bottom3: 0,
           lastPlace: 0,
           rankSum: 0,
-          bestRank: Infinity,
+          bestRank: null, // stays null until they've finished a season
           pointsForSum: 0,
           pointsSum: 0,
           wSum: 0,
@@ -92,8 +92,8 @@ export function computeHistory(context, historySeasonsData, currentSeasonLabel) 
         if (row.rank <= 4) a.top4++;
         if (row.rank > seasonSize - 3) a.bottom3++;
         if (row.rank === seasonSize) a.lastPlace++;
+        a.bestRank = Math.min(a.bestRank ?? Infinity, row.rank);
       }
-      if (row.rank < a.bestRank) a.bestRank = row.rank;
     }
   }
   for (const [key, count] of titleCounts) {

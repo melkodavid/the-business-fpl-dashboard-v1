@@ -1,3 +1,13 @@
+// The live scores the sheet wrote down during a gameweek (see the recorder in
+// Code.gs), or null if it can't be reached or isn't recording yet.
+export async function fetchLiveLog(endpoint, gw) {
+  if (!endpoint) return null;
+  const response = await fetch(`${endpoint}${endpoint.includes("?") ? "&" : "?"}action=livelog&gw=${gw}`, { signal: AbortSignal.timeout(30000), redirect: "follow" });
+  if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
+  const body = await response.json();
+  return Array.isArray(body.log) ? body.log : null; // an older Code.gs answers with picks instead
+}
+
 // Pulls the revealed picks (gameweeks whose deadline has passed) from the shared
 // predictions sheet -- see scripts/predictions/Code.gs. Returns null on any
 // failure so the build can keep the previous predictions.json instead of

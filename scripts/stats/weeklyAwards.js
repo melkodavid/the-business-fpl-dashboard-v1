@@ -35,12 +35,15 @@ export function computeWeeklyAwards(context) {
 
     const gwMatches = context.matches.filter((m) => m.event === gw && m.finished);
     let blowout = null;
+    let blowouts = []; // every match that tied for the biggest margin
     for (const m of gwMatches) {
       const margin = Math.abs(m.homePoints - m.awayPoints);
+      if (margin === 0) continue; // a draw is nobody's blowout
       const winnerId = m.homePoints > m.awayPoints ? m.homeManagerId : m.awayManagerId;
       const loserId = m.homePoints > m.awayPoints ? m.awayManagerId : m.homeManagerId;
       const record = { winnerId, loserId, margin };
-      if (!blowout || margin > blowout.margin) blowout = record;
+      if (!blowout || margin > blowout.margin) { blowout = record; blowouts = [record]; }
+      else if (margin === blowout.margin) blowouts.push(record);
     }
 
     const benchScores = context.managers.list.map((m) => ({
@@ -52,7 +55,7 @@ export function computeWeeklyAwards(context) {
 
     for (const id of topScore) tally(hallOfFame.topScore, id);
     for (const id of lowScore) tally(hallOfFame.markOfTheWeek, id);
-    if (blowout) tally(hallOfFame.blowout, blowout.winnerId);
+    for (const b of blowouts) tally(hallOfFame.blowout, b.winnerId);
     for (const id of worstLineup) tally(hallOfFame.worstLineup, id);
 
     recaps.push({
@@ -60,7 +63,7 @@ export function computeWeeklyAwards(context) {
       topScore: { managerIds: topScore, score: maxScore },
       markOfTheWeek: { managerIds: lowScore, score: minScore },
       blowout: blowout && {
-        title: `${managerName(blowout.winnerId)} took ${managerName(blowout.loserId)} behind the bushes`,
+        title: blowouts.map((b) => `${managerName(b.winnerId)} took ${managerName(b.loserId)} behind the bushes`).join(", and "),
         winnerId: blowout.winnerId,
         loserId: blowout.loserId,
         margin: blowout.margin,

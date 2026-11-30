@@ -26,15 +26,19 @@ function personKeyFor(playerName) {
   return (playerName ?? "").trim().split(/\s+/)[0]?.toLowerCase() ?? "";
 }
 
+// Team and manager names are typed by people and shown on every page, so angle
+// brackets become look-alikes that a browser can't mistake for HTML.
+const plainText = (s) => (typeof s === "string" ? s.replace(/</g, "\u2039").replace(/>/g, "\u203a") : s);
+
 function buildManagers(leagueEntries) {
   const list = leagueEntries.map((raw) => {
     const playerName = [raw.player_first_name, raw.player_last_name].filter(Boolean).join(" ");
     return {
       id: firstDefined(raw, ["id"]),
       entryId: firstDefined(raw, ["entry_id", "entry"]),
-      name: firstDefined(raw, ["entry_name", "name"]),
+      name: plainText(firstDefined(raw, ["entry_name", "name"])),
       shortName: firstDefined(raw, ["short_name", "entry_short_name"]),
-      playerName,
+      playerName: plainText(playerName),
       personKey: personKeyFor(playerName),
       waiverPick: firstDefined(raw, ["waiver_pick"]),
     };

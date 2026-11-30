@@ -5,18 +5,21 @@
 // manager-profiles.json and league-lore.json.
 const STORAGE_KEY = "fpl-identity";
 const EVENT_NAME = "fpl:identitychange";
+let remembered = null;
 
 export function getIdentity() {
-  return localStorage.getItem(STORAGE_KEY) || null;
+  try { return localStorage.getItem(STORAGE_KEY) || null; } catch { return remembered; } // storage blocked: just for this visit
 }
 
 export function setIdentity(personKey) {
-  localStorage.setItem(STORAGE_KEY, personKey);
+  remembered = personKey;
+  try { localStorage.setItem(STORAGE_KEY, personKey); } catch { /* storage blocked */ }
   window.dispatchEvent(new CustomEvent(EVENT_NAME, { detail: { personKey } }));
 }
 
 export function clearIdentity() {
-  localStorage.removeItem(STORAGE_KEY);
+  remembered = null;
+  try { localStorage.removeItem(STORAGE_KEY); } catch { /* storage blocked */ }
   window.dispatchEvent(new CustomEvent(EVENT_NAME, { detail: { personKey: null } }));
 }
 

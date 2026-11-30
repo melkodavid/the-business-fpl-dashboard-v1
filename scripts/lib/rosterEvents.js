@@ -47,7 +47,16 @@ export function buildRosterEvents(context) {
   function tenureEndGw(managerId, elementId, joinGw, seasonEndGw) {
     const leaves = leavesByManagerPlayer.get(`${managerId}:${elementId}`) ?? [];
     const nextLeave = leaves.find((gw) => gw > joinGw);
-    return nextLeave !== undefined ? nextLeave - 1 : seasonEndGw;
+    const logged = nextLeave !== undefined ? nextLeave - 1 : seasonEndGw;
+    // The log can't see a player who came and went before the same deadline (it
+    // only knows gameweeks), so check it against the squads that were actually
+    // locked in: tenure stops at the first week they weren't in the 15.
+    for (const gw of context.finishedGws ?? []) {
+      if (gw < joinGw || gw > logged) continue;
+      const picks = context.gwPicks?.[gw]?.[managerId];
+      if (picks && !picks.starters.includes(elementId) && !picks.bench.includes(elementId)) return gw - 1;
+    }
+    return logged;
   }
 
   return { events, tenureEndGw };

@@ -17,8 +17,8 @@
  * Note: there are no passwords -- anyone can submit as any name before the
  * deadline. It's a friendly game, not a bank.
  *
- * It also runs the site's Live scores relay and the Tickets suggestion box
- * (both further down).
+ * It also runs the site's Live scores relay, the recorder that writes those
+ * scores down, and the Tickets suggestion box (all further down).
  */
 
 var SHEET_NAME = "Predictions";
@@ -200,6 +200,64 @@ function live_() {
 }
 
 // ---------------------------------------------------------------------------
+// Live recorder. FPL forgets how a gameweek unfolded, so while matches are on
+// this writes the scores to the "LiveLog" tab every five minutes. The site's
+// build copies them into its archive. To switch it on, run startRecording once
+// (see SETUP.md); stopRecording switches it off.
+// ---------------------------------------------------------------------------
+var LIVELOG_SHEET = "LiveLog";
+var LIVELOG_HEADER = ["gw", "at", "snapshot"];
+
+function startRecording() {
+  stopRecording();
+  ScriptApp.newTrigger("recordLive").timeBased().everyMinutes(5).create();
+  recordLive();
+}
+
+function stopRecording() {
+  ScriptApp.getProjectTriggers().forEach(function (t) { if (t.getHandlerFunction() === "recordLive") ScriptApp.deleteTrigger(t); });
+}
+
+function liveLogSheet_() {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sh = ss.getSheetByName(LIVELOG_SHEET) || ss.insertSheet(LIVELOG_SHEET);
+  if (sh.getLastRow() === 0) sh.appendRow(LIVELOG_HEADER);
+  return sh;
+}
+
+// Only writes when something changed, so quiet hours cost nothing.
+function recordLive() {
+  var props = PropertiesService.getScriptProperties();
+  var game = draftGet_("/game");
+  if (game.current_event_finished && props.getProperty("liveLogDone") === String(game.current_event)) return; // all written down: idle until the next one
+  var d = live_();
+  if (!d.fixtures.some(function (f) { return f.st; })) return;   // nothing has kicked off yet
+  var el = {};
+  Object.keys(d.el).forEach(function (id) { if (d.el[id][0] || d.el[id][1]) el[id] = d.el[id]; });
+  var text = JSON.stringify({
+    el: el,                                                       // player -> [points, minutes, confirmed bonus]
+    fx: d.fixtures.map(function (f) { return [f.id, f.hs, f.as, f.st ? 1 : 0, f.fin ? 1 : 0, f.bon ? 1 : 0, f.bps]; }),
+    picks: d.picks
+  });
+  var digest = Utilities.base64Encode(Utilities.computeDigest(Utilities.DigestAlgorithm.MD5, text));
+  if (d.finished) props.setProperty("liveLogDone", String(d.gw));
+  if (props.getProperty("liveLogLast") === d.gw + ":" + digest) return;
+  if (text.length > 49000) return;                                // a sheet cell holds 50,000 characters
+  liveLogSheet_().appendRow([d.gw, d.fetchedAt, text]);
+  props.setProperty("liveLogLast", d.gw + ":" + digest);
+}
+
+function liveLog_(gw) {
+  return liveLogSheet_().getDataRange().getValues().slice(1)
+    .filter(function (r) { return Number(r[0]) === gw; })
+    .map(function (r) {
+      var snap = JSON.parse(r[2]);
+      snap.at = r[1] instanceof Date ? r[1].toISOString() : String(r[1]);
+      return snap;
+    });
+}
+
+// ---------------------------------------------------------------------------
 // Support tickets. Friends file ideas, bug reports and banter requests from the
 // site's Tickets page; each one becomes a row in the "Tickets" tab of this
 // sheet. The sheet is the commissioner's to-do list: change a ticket's
@@ -298,6 +356,9 @@ function doGet(e) {
   var action = (e && e.parameter && e.parameter.action) || "picks";
   if (action === "tickets") {
     try { return json_({ ok: true, tickets: listTickets_() }); } catch (err) { return json_({ ok: false, error: "Couldn't read the tickets." }); }
+  }
+  if (action === "livelog") {
+    try { return json_({ ok: true, log: liveLog_(Number(e.parameter.gw)) }); } catch (err) { return json_({ ok: false, error: "Couldn't read the live log." }); }
   }
   if (action === "live") {
     try { return json_(live_()); } catch (err) { return json_({ ok: false, error: "Live data unavailable (" + err.message + ")" }); }

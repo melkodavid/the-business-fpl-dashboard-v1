@@ -61,7 +61,7 @@ export function renderLineupPitch(host, lineup, color = "#6a2fa8") {
         ${markings(mq.matches)}
         <canvas></canvas>
         ${slots.map(({ player: p, xy }, i) => `
-          <button type="button" class="lp-pl${p.id === star ? " is-star" : ""}" style="--x:${xy[0]}%;--y:${xy[1]}%;--i:${i}" data-i="${i}" aria-label="${escapeHtml(p.name)}, ${fmt(p.ep)} expected points">
+          <button type="button" class="lp-pl${p.id === star ? " is-star" : ""}${xy[0] < 24 ? " lp-l" : xy[0] > 76 ? " lp-r" : ""}" style="--x:${xy[0]}%;--y:${xy[1]}%;--i:${i}" data-i="${i}" aria-label="${escapeHtml(p.name)}, ${fmt(p.ep)} expected points">
             <svg class="lp-shirt" viewBox="0 0 40 38" aria-hidden="true"><path d="${JERSEY}" fill="${color}" stroke="#0a0f0c" stroke-width="1.6" stroke-linejoin="round"/><path d="M13 2 Q20 8 27 2" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.4"/></svg>
             <span class="lp-ep">${fmt(p.ep)}</span>
             <span class="lp-nm">${escapeHtml(p.name)}</span>

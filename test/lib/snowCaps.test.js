@@ -27,6 +27,16 @@ test("a drift is one continuous surface (no steps) and never repeats like a tile
   }
 });
 
+test("snow follows a rounded corner: none on the steep part, and it sits on the curve, not a straight line", () => {
+  const r = 14, p = snowProfile({ width: 300, over: 7, drip: 4, left: 12, right: 12, seed: 3, radiusL: r, radiusR: r });
+  for (const x of [0, 1, 2, 3, 297, 298, 299, 300]) assert.equal(p.rise(x) + p.fall(x), 0, `snow at ${x}`);
+  for (const x of [4, 7, 10, 13]) { // the circle itself
+    const drop = r - Math.sqrt(r * r - (r - x) ** 2);
+    assert.ok(Math.abs(p.base(x) - drop) < 1e-9 && Math.abs(p.base(300 - x) - drop) < 1e-9);
+  }
+  for (const x of [14, 150, 286]) assert.equal(p.base(x), 0);
+});
+
 test("the string of lights fits any width, with bulbs inside it", () => {
   for (const width of [320, 390, 1280, 2560]) {
     const xs = [...lightsSvg(width).matchAll(/class="st-bulb"[^>]*translate\(([\d.]+)/g)].map((m) => Number(m[1]));

@@ -80,3 +80,19 @@ deployments → ✏️ → New version → Deploy**). Google will ask you to app
 new permission, **"Send email as you"**, which is for the new-ticket emails.
 To check it worked, open your `/exec` URL with `?action=tickets` on the end.
 You should see `{"ok":true,"tickets":[]}`.
+
+## Live recorder (same script)
+
+FPL doesn't keep a record of how a gameweek unfolded, so the script can write
+the live scores down every five minutes while matches are on. They go in a
+**LiveLog** tab, and the site's build copies them into `data/archive`.
+
+To switch it on, after pasting in the new `Code.gs` and saving it:
+
+1. In the script editor, pick **startRecording** in the function list at the
+   top (next to Debug) and press **Run**. Google asks you to approve one new
+   permission: letting the script run on a timer when you're not there.
+2. Redeploy as usual: **Deploy → Manage deployments → ✏️ → New version → Deploy.**
+
+To switch it off, run **stopRecording** the same way. Old rows in the LiveLog
+tab can be deleted once the gameweek shows up in `data/archive`.

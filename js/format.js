@@ -46,6 +46,7 @@ export function makeSortable(table, rows, renderBody, defaultKey, defaultDesc = 
   function render() {
     const sorted = [...rows].sort((a, b) => {
       const av = a[sortKey], bv = b[sortKey];
+      if (av == null || bv == null) return (av == null) - (bv == null); // blanks always last
       const cmp = typeof av === "string" ? av.localeCompare(bv) : av - bv;
       return desc ? -cmp : cmp;
     });
@@ -53,12 +54,15 @@ export function makeSortable(table, rows, renderBody, defaultKey, defaultDesc = 
   }
 
   table.querySelectorAll("th[data-sort-key]").forEach((th) => {
-    th.addEventListener("click", () => {
+    const sort = () => {
       const key = th.dataset.sortKey;
       if (key === sortKey) desc = !desc;
       else { sortKey = key; desc = true; }
       render();
-    });
+    };
+    th.tabIndex = 0; // sortable from the keyboard too
+    th.addEventListener("click", sort);
+    th.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); sort(); } });
   });
 
   render();

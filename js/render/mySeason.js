@@ -63,7 +63,7 @@ function rookieWelcomeHtml(personKey, data) {
     <h2 class="section-title">My Season</h2>
     <div class="card">
       <p>Welcome to The Business, ${name}!</p>
-      <p class="section-subtitle">Your first season hasn't started yet -- check back once it kicks off to see your stats here.</p>
+      <p class="section-subtitle">Your first season hasn't started yet. Check back once it kicks off to see your stats here.</p>
     </div>
   `;
 }
@@ -131,7 +131,7 @@ export async function render(container, data, managers) {
   `;
 
   const mentionsHost = container.querySelector("#my-season-mentions");
-  const mentions = await findRecentMentions(me, data.recapsIndex);
+  const mentions = await findRecentMentions(me, data.recapsIndex).catch(() => []);
   if (!container.isConnected) return; // navigated away while the fetches were in flight
   mentionsHost.innerHTML = mentions.length
     ? `<ul class="recap-secondaries" style="margin:0;padding-left:1.1rem;">${mentions.map((m) => `<li>GW${m.gw}: ${m.text}</li>`).join("")}</ul>`

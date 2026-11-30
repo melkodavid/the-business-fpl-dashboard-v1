@@ -29,12 +29,25 @@ const FILES = {
   plPredictions: "pl-predictions.json",
 };
 
+// Tries three times: a phone losing signal for a second, or the host mid-deploy,
+// otherwise meant no site at all.
+async function loadJson(path) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const res = await fetch(path, { cache: "no-cache" });
+      if (!res.ok) throw new Error(`Failed to load ${path}: ${res.status}`);
+      return await res.json();
+    } catch (err) {
+      if (attempt === 3) throw err;
+      await new Promise((resolve) => setTimeout(resolve, 500 * attempt));
+    }
+  }
+}
+
 export async function loadAllData() {
   const entries = await Promise.all(
     Object.entries(FILES).map(async ([key, file]) => {
-      const res = await fetch(`data/${file}`, { cache: "no-cache" });
-      if (!res.ok) throw new Error(`Failed to load data/${file}: ${res.status}`);
-      return [key, await res.json()];
+      return [key, await loadJson(`data/${file}`)];
     })
   );
   const data = Object.fromEntries(entries);
@@ -45,7 +58,7 @@ export async function loadAllData() {
   const recaps = data.recapsIndex?.recaps ?? [];
   const latestGw = recaps[recaps.length - 1]?.gw;
   data.latestRecap = latestGw
-    ? await fetch(`data/recaps/gw${latestGw}.json`, { cache: "no-cache" }).then((r) => r.json())
+    ? await loadJson(`data/recaps/gw${latestGw}.json`).catch(() => null)
     : null;
 
   return data;
@@ -90,7 +103,7 @@ function avatarHtml(m, theme) {
     return `<span class="mgr-avatar-wrap"><span class="mgr-avatar mgr-avatar-icon" style="background:${color}" title="${escapeAttr(theme.label)}">${theme.icon}</span></span>`;
   }
   const label = initialsOf(m?.playerName ?? m?.name);
-  const photoSrc = m?.personKey ? `assets/managers/${m.personKey}.jpg` : null;
+  const photoSrc = m?.personKey && m.hasPhoto !== false ? `assets/managers/${m.personKey}.jpg` : null;
   const photoTag = photoSrc ? `<img class="mgr-avatar-photo" src="${photoSrc}" alt="" onerror="this.remove()">` : "";
   return `<span class="mgr-avatar-wrap"><span class="mgr-avatar" style="background:${color}"><span class="mgr-avatar-initials">${label}</span>${photoTag}</span>${themeBadgeHtml(theme)}</span>`;
 }
@@ -107,7 +120,7 @@ function clubBadgeHtml(m) {
   const badge = m?.badge ?? "";
   const isPath = /\.(png|jpe?g|svg|webp|gif)$/i.test(badge);
   const label = badge && !isPath ? badge : (m?.abbreviation ?? initialsOf(m?.name));
-  const imgSrc = isPath ? badge : m?.personKey ? `assets/badges/${m.personKey}.png` : null;
+  const imgSrc = isPath ? badge : m?.personKey && m.hasBadge !== false ? `assets/badges/${m.personKey}.png` : null;
   const imgTag = imgSrc ? `<img class="club-badge-img" src="${escapeAttr(imgSrc)}" alt="" loading="lazy" onerror="this.remove()">` : "";
   const emojiClass = badge && !isPath ? " club-badge-emoji" : "";
   return `<span class="club-badge${emojiClass}" style="--bc:${color}"><span class="club-badge-shape"><span class="club-badge-text">${escapeAttr(label)}</span></span>${imgTag}</span>`;

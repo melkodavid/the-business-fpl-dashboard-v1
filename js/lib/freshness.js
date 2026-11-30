@@ -38,7 +38,8 @@ function showToast(onRefresh) {
 }
 
 export function watchForNewData(initialMeta, footerEl) {
-  let known = initialMeta?.lastUpdated;
+  const stamp = (meta) => meta?.version ?? meta?.lastUpdated;
+  const known = stamp(initialMeta);
   let busy = false;
 
   async function check() {
@@ -48,7 +49,7 @@ export function watchForNewData(initialMeta, footerEl) {
       const res = await fetch(`data/meta.json?t=${Date.now()}`, { cache: "no-store" });
       if (!res.ok) return;
       const meta = await res.json();
-      if (known && meta.lastUpdated && meta.lastUpdated !== known) showToast(() => location.reload());
+      if (known && stamp(meta) && stamp(meta) !== known) showToast(() => location.reload());
     } catch {
       /* offline or Pages mid-deploy: try again next time */
     } finally {

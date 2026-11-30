@@ -847,9 +847,9 @@
       "playerName": "Mac Allister",
       "kind": "f",
       "acquiredGw": 3,
-      "gwsRostered": 1,
-      "pointsWhileRostered": 1,
-      "pointsPerGw": 1,
+      "gwsRostered": 0,
+      "pointsWhileRostered": 0,
+      "pointsPerGw": 0,
       "isHit": false
     },
     {
@@ -1399,9 +1399,9 @@
       "playerName": "Thomas",
       "kind": "w",
       "acquiredGw": 5,
-      "gwsRostered": 3,
-      "pointsWhileRostered": 8,
-      "pointsPerGw": 2.6666666666666665,
+      "gwsRostered": 0,
+      "pointsWhileRostered": 0,
+      "pointsPerGw": 0,
       "isHit": false
     },
     {
@@ -2239,10 +2239,10 @@
       "playerName": "Van den Berg",
       "kind": "w",
       "acquiredGw": 8,
-      "gwsRostered": 1,
-      "pointsWhileRostered": 6,
-      "pointsPerGw": 6,
-      "isHit": true
+      "gwsRostered": 0,
+      "pointsWhileRostered": 0,
+      "pointsPerGw": 0,
+      "isHit": false
     },
     {
       "managerId": 10375,
@@ -3359,18 +3359,18 @@
       "hitRate": 0.13333333333333333
     },
     {
-      "managerId": 10375,
-      "managerName": "NEEN FC",
-      "totalPickups": 35,
-      "hits": 4,
-      "hitRate": 0.11428571428571428
-    },
-    {
       "managerId": 1530,
       "managerName": "Muks Militia",
       "totalPickups": 37,
       "hits": 4,
       "hitRate": 0.10810810810810811
+    },
+    {
+      "managerId": 10375,
+      "managerName": "NEEN FC",
+      "totalPickups": 35,
+      "hits": 3,
+      "hitRate": 0.08571428571428572
     },
     {
       "managerId": 1425,
@@ -4217,18 +4217,6 @@
       "isHit": false
     },
     {
-      "managerId": 1857,
-      "managerName": "i can fix him*",
-      "elementId": 173,
-      "playerName": "Thomas",
-      "kind": "w",
-      "acquiredGw": 5,
-      "gwsRostered": 3,
-      "pointsWhileRostered": 8,
-      "pointsPerGw": 2.6666666666666665,
-      "isHit": false
-    },
-    {
       "managerId": 29975,
       "managerName": "Zacharias United",
       "elementId": 123,
@@ -4539,18 +4527,6 @@
       "pointsWhileRostered": 6,
       "pointsPerGw": 3,
       "isHit": false
-    },
-    {
-      "managerId": 10375,
-      "managerName": "NEEN FC",
-      "elementId": 85,
-      "playerName": "Van den Berg",
-      "kind": "w",
-      "acquiredGw": 8,
-      "gwsRostered": 1,
-      "pointsWhileRostered": 6,
-      "pointsPerGw": 6,
-      "isHit": true
     },
     {
       "managerId": 1425,
@@ -5357,18 +5333,6 @@
       "isHit": false
     },
     {
-      "managerId": 10375,
-      "managerName": "NEEN FC",
-      "elementId": 372,
-      "playerName": "Mac Allister",
-      "kind": "f",
-      "acquiredGw": 3,
-      "gwsRostered": 1,
-      "pointsWhileRostered": 1,
-      "pointsPerGw": 1,
-      "isHit": false
-    },
-    {
       "managerId": 1501,
       "managerName": "Set Piece Fc",
       "elementId": 211,
@@ -6053,6 +6017,18 @@
       "isHit": false
     },
     {
+      "managerId": 10375,
+      "managerName": "NEEN FC",
+      "elementId": 372,
+      "playerName": "Mac Allister",
+      "kind": "f",
+      "acquiredGw": 3,
+      "gwsRostered": 0,
+      "pointsWhileRostered": 0,
+      "pointsPerGw": 0,
+      "isHit": false
+    },
+    {
       "managerId": 1857,
       "managerName": "i can fix him*",
       "elementId": 570,
@@ -6153,6 +6129,18 @@
       "managerName": "Mourinho’s Ego FT",
       "elementId": 473,
       "playerName": "Aina",
+      "kind": "w",
+      "acquiredGw": 5,
+      "gwsRostered": 0,
+      "pointsWhileRostered": 0,
+      "pointsPerGw": 0,
+      "isHit": false
+    },
+    {
+      "managerId": 1857,
+      "managerName": "i can fix him*",
+      "elementId": 173,
+      "playerName": "Thomas",
       "kind": "w",
       "acquiredGw": 5,
       "gwsRostered": 0,
@@ -6384,6 +6372,18 @@
       "kind": "w",
       "acquiredGw": 8,
       "gwsRostered": 1,
+      "pointsWhileRostered": 0,
+      "pointsPerGw": 0,
+      "isHit": false
+    },
+    {
+      "managerId": 10375,
+      "managerName": "NEEN FC",
+      "elementId": 85,
+      "playerName": "Van den Berg",
+      "kind": "w",
+      "acquiredGw": 8,
+      "gwsRostered": 0,
       "pointsWhileRostered": 0,
       "pointsPerGw": 0,
       "isHit": false
@@ -7267,18 +7267,6 @@
       "isHit": false
     },
     {
-      "managerId": 1857,
-      "managerName": "i can fix him*",
-      "elementId": 173,
-      "playerName": "Thomas",
-      "kind": "w",
-      "acquiredGw": 5,
-      "gwsRostered": 3,
-      "pointsWhileRostered": 8,
-      "pointsPerGw": 2.6666666666666665,
-      "isHit": false
-    },
-    {
       "managerId": 29975,
       "managerName": "Zacharias United",
       "elementId": 123,
@@ -7765,18 +7753,6 @@
       "managerName": "Patso Ball Fc",
       "elementId": 148,
       "playerName": "Hato",
-      "kind": "w",
-      "acquiredGw": 8,
-      "gwsRostered": 1,
-      "pointsWhileRostered": 6,
-      "pointsPerGw": 6,
-      "isHit": true
-    },
-    {
-      "managerId": 10375,
-      "managerName": "NEEN FC",
-      "elementId": 85,
-      "playerName": "Van den Berg",
       "kind": "w",
       "acquiredGw": 8,
       "gwsRostered": 1,
@@ -8649,18 +8625,6 @@
       "isHit": false
     },
     {
-      "managerId": 10375,
-      "managerName": "NEEN FC",
-      "elementId": 372,
-      "playerName": "Mac Allister",
-      "kind": "f",
-      "acquiredGw": 3,
-      "gwsRostered": 1,
-      "pointsWhileRostered": 1,
-      "pointsPerGw": 1,
-      "isHit": false
-    },
-    {
       "managerId": 1501,
       "managerName": "Set Piece Fc",
       "elementId": 211,
@@ -9357,6 +9321,18 @@
       "isHit": false
     },
     {
+      "managerId": 10375,
+      "managerName": "NEEN FC",
+      "elementId": 372,
+      "playerName": "Mac Allister",
+      "kind": "f",
+      "acquiredGw": 3,
+      "gwsRostered": 0,
+      "pointsWhileRostered": 0,
+      "pointsPerGw": 0,
+      "isHit": false
+    },
+    {
       "managerId": 1857,
       "managerName": "i can fix him*",
       "elementId": 570,
@@ -9457,6 +9433,18 @@
       "managerName": "Mourinho’s Ego FT",
       "elementId": 473,
       "playerName": "Aina",
+      "kind": "w",
+      "acquiredGw": 5,
+      "gwsRostered": 0,
+      "pointsWhileRostered": 0,
+      "pointsPerGw": 0,
+      "isHit": false
+    },
+    {
+      "managerId": 1857,
+      "managerName": "i can fix him*",
+      "elementId": 173,
+      "playerName": "Thomas",
       "kind": "w",
       "acquiredGw": 5,
       "gwsRostered": 0,
@@ -9688,6 +9676,18 @@
       "kind": "w",
       "acquiredGw": 8,
       "gwsRostered": 1,
+      "pointsWhileRostered": 0,
+      "pointsPerGw": 0,
+      "isHit": false
+    },
+    {
+      "managerId": 10375,
+      "managerName": "NEEN FC",
+      "elementId": 85,
+      "playerName": "Van den Berg",
+      "kind": "w",
+      "acquiredGw": 8,
+      "gwsRostered": 0,
       "pointsWhileRostered": 0,
       "pointsPerGw": 0,
       "isHit": false

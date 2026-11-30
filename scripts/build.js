@@ -1,4 +1,5 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -33,7 +34,8 @@ import { computeHistory } from "./stats/history.js";
 import { computeSchedule } from "./stats/schedule.js";
 import { computeMatchupOdds, attachOdds, predictLineups } from "./stats/matchupOdds.js";
 import { gatherOddsInputs } from "./fetch/oddsInputs.js";
-import { fetchRevealedPicks } from "./fetch/predictions.js";
+import { fetchLiveLog, fetchRevealedPicks } from "./fetch/predictions.js";
+import { saveArchive } from "./archive/archive.js";
 import { computePredictions, computePlPredictions, plFixtureKey, plFixturesFor } from "./stats/predictions.js";
 import { computeScheduleSwap } from "./stats/scheduleSwap.js";
 import { buildNarrativeLayer } from "./narrative/index.js";
@@ -62,6 +64,19 @@ function currentSeasonLabelFrom(bootstrap) {
   const startYear = new Date(first.deadline_time).getFullYear();
   const yy = startYear % 100;
   return `${String(yy).padStart(2, "0")}/${String(yy + 1).padStart(2, "0")}`;
+}
+
+// A fingerprint of every data file this build wrote, apart from meta.json itself.
+function dataVersion() {
+  const hash = createHash("sha1");
+  for (const name of readdirSync(DATA_DIR).filter((f) => f.endsWith(".json") && f !== "meta.json" && f !== "code-version.json").sort()) {
+    // expected points drift a little all day; on their own they aren't news
+    const text = readFileSync(join(DATA_DIR, name), "utf-8").replace(/\r/g, "");
+    hash.update(name).update(name === "schedule.json" ? text.replace(/"(ep|expected|\w*Expected|\w*WinPct|drawPct)": ?-?[\d.]+/g, "") : text);
+  }
+  // code changes count too: the next build after a release tells open tabs about it
+  for (const dir of ["js", "js/lib", "js/render", "css"]) for (const name of readdirSync(join(ROOT, dir)).filter((f) => /\.(js|css)$/.test(f)).sort()) hash.update(name).update(readFileSync(join(ROOT, dir, name), "utf-8").replace(/\r/g, ""));
+  return hash.digest("hex").slice(0, 12);
 }
 
 async function gatherLiveRaw() {
@@ -161,6 +176,9 @@ async function main() {
         // the generated shield is used (see js/data.js).
         badge: profile?.badge ?? null,
         titles: history.titleCounts[m.personKey] ?? 0,
+        // whether these files exist, so pages don't request ones that don't
+        hasBadge: existsSync(join(ROOT, "assets", "badges", `${m.personKey}.png`)),
+        hasPhoto: existsSync(join(ROOT, "assets", "managers", `${m.personKey}.jpg`)),
       };
     }),
   });
@@ -198,10 +216,12 @@ async function main() {
   // Win odds are a bonus: any failure here (the classic FPL API being down or
   // changing shape) must never break the hourly data refresh, so the fixtures
   // just go without odds and the site falls back to its form bar.
+  let oddsInputs = null;
   if (!MOCK && !schedule.seasonComplete && schedule.gw != null) {
     try {
       const started = context.matches.some((m) => m.event === schedule.gw && m.started);
       const inputs = await gatherOddsInputs(context, { leagueId: config.LEAGUE_ID, gw: schedule.gw, started });
+      oddsInputs = inputs;
       attachOdds(schedule, computeMatchupOdds(context, inputs));
       schedule.lineups = predictLineups(context, inputs);
       schedule.lineupsMeta = { gw: schedule.gw, source: inputs.source };
@@ -246,6 +266,15 @@ async function main() {
   writeData("pl-predictions.json", plGame);
   writeData("cup.json", cup);
 
+  // Write down what FPL won't remember (injury news, odds, owners, live scores...).
+  if (!MOCK) {
+    await saveArchive({
+      dir: join(DATA_DIR, "archive"), season: currentSeasonLabel, raw, rawTrades: raw.trades.raw, schedule,
+      classicElements: oddsInputs?.classicElements, ownerOf: oddsInputs?.ownerOf,
+      fetchLiveLog: (gw) => fetchLiveLog(predictionsEndpoint, gw),
+    });
+  }
+
   const loreRaw = readJson(join(ROOT, "data", "league-lore.json"));
   const templates = readJson(join(__dirname, "narrative", "templates.json"));
   const { recapsByGw, seasonArcs } = buildNarrativeLayer(context, history, loreRaw, templates, {
@@ -261,6 +290,8 @@ async function main() {
   const draftInfo = raw.leagueDetails?.league?.drafts?.[0];
   writeData("meta.json", {
     lastUpdated: new Date().toISOString(),
+    // changes only when the data does, so open tabs aren't told to refresh for nothing
+    version: dataVersion(),
     currentGw: context.currentGw,
     finishedThroughGw: context.finishedGws[context.finishedGws.length - 1] ?? null,
     leagueName: raw.leagueDetails?.league?.name,

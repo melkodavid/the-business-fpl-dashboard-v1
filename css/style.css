@@ -2492,6 +2492,9 @@ tfoot td { border-top: 2px solid var(--edge-bright); border-bottom: 0; }
   background: linear-gradient(160deg, #1a1d2b, #10121b); border: 1px solid var(--gold); box-shadow: 0 16px 30px -10px rgba(0,0,0,0.9); z-index: 10; }
 .lp-pl:hover .lp-tip, .lp-pl:focus-visible .lp-tip { opacity: 1; transform: translate(-50%, 0); }
 .lp-pl:hover, .lp-pl:focus-visible { z-index: 20; outline: none; }
+/* near the edge of the pitch the note opens inwards, so phones do not cut it off */
+.lp-l .lp-tip { left: 0; } .lp-r .lp-tip { left: auto; right: 0; }
+.lp-l .lp-tip, .lp-r .lp-tip { transform: translateY(8px); } .lp-l:is(:hover, :focus-visible) .lp-tip, .lp-r:is(:hover, :focus-visible) .lp-tip { transform: none; }
 .lp-tip b { display: block; font: 800 14px "Archivo"; } .lp-tip small { display: block; color: #8b95a3; font-size: 11px; margin: 2px 0 6px; }
 .lp-tip-ep { font: 400 22px "Bebas Neue"; letter-spacing: 0.04em; color: var(--gold-bright); } .lp-tip-ep em { font: 600 10px "Archivo"; font-style: normal; letter-spacing: 0.14em; text-transform: uppercase; color: #8b95a3; margin-left: 4px; }
 .hm-bench { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0 0; }

@@ -25,8 +25,8 @@ function crest(m, size = "") {
   const badge = m.badge ?? "";
   const isPath = /\.(png|jpe?g|svg|webp|gif)$/i.test(badge);
   const label = badge && !isPath ? badge : m.abbreviation;
-  const src = isPath ? badge : `assets/badges/${m.personKey}.png`;
-  return `<span class="md-crest ${size}" style="--c:${m.color ?? "#6a2be0"}"><img src="${src}" alt="" loading="lazy" onerror="this.remove()"><b>${label}</b></span>`;
+  const src = isPath ? badge : m.hasBadge === false ? null : `assets/badges/${m.personKey}.png`;
+  return `<span class="md-crest ${size}" style="--c:${m.color ?? "#6a2be0"}">${src ? `<img src="${src}" alt="" loading="lazy" onerror="this.remove()">` : ""}<b>${label}</b></span>`;
 }
 
 function formDots(results) {

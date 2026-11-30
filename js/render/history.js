@@ -178,7 +178,7 @@ export function render(container, data, managers) {
             <td class="text-left">${personDisplay(r.managerKey, r.displayName, managers, titleCounts)}</td>
             <td title="Top-4 finishes">${r.top4}</td>
             <td title="Bottom-3 finishes">${r.bottom3}</td>
-            <td>${r.bestRank}</td>
+            <td>${r.bestRank ?? "-"}</td>
             <td>${r.avgRank}</td>
           </tr>`
         )

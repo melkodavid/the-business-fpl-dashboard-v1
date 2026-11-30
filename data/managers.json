@@ -9,7 +9,9 @@
       "color": "#2f6fed",
       "abbreviation": "LUC",
       "badge": null,
-      "titles": 4
+      "titles": 4,
+      "hasBadge": true,
+      "hasPhoto": true
     },
     {
       "id": 1425,
@@ -20,7 +22,9 @@
       "color": "#9b51e0",
       "abbreviation": "NOA",
       "badge": null,
-      "titles": 0
+      "titles": 0,
+      "hasBadge": true,
+      "hasPhoto": true
     },
     {
       "id": 1471,
@@ -31,7 +35,9 @@
       "color": "#1fa15c",
       "abbreviation": "MAR",
       "badge": "assets/badges/marshall.webp",
-      "titles": 0
+      "titles": 0,
+      "hasBadge": false,
+      "hasPhoto": true
     },
     {
       "id": 1501,
@@ -42,7 +48,9 @@
       "color": "#26a69a",
       "abbreviation": "CAR",
       "badge": null,
-      "titles": 0
+      "titles": 0,
+      "hasBadge": false,
+      "hasPhoto": false
     },
     {
       "id": 1530,
@@ -53,7 +61,9 @@
       "color": "#17b8c4",
       "abbreviation": "MUK",
       "badge": null,
-      "titles": 0
+      "titles": 0,
+      "hasBadge": false,
+      "hasPhoto": true
     },
     {
       "id": 1857,
@@ -64,7 +74,9 @@
       "color": "#f0a623",
       "abbreviation": "DAV",
       "badge": null,
-      "titles": 1
+      "titles": 1,
+      "hasBadge": false,
+      "hasPhoto": true
     },
     {
       "id": 1947,
@@ -75,7 +87,9 @@
       "color": "#7cb518",
       "abbreviation": "GEN",
       "badge": null,
-      "titles": 0
+      "titles": 0,
+      "hasBadge": false,
+      "hasPhoto": true
     },
     {
       "id": 10210,
@@ -86,7 +100,9 @@
       "color": "#e0393f",
       "abbreviation": "IBR",
       "badge": null,
-      "titles": 2
+      "titles": 2,
+      "hasBadge": false,
+      "hasPhoto": true
     },
     {
       "id": 10375,
@@ -97,7 +113,9 @@
       "color": "#e0662f",
       "abbreviation": "ANT",
       "badge": null,
-      "titles": 0
+      "titles": 0,
+      "hasBadge": true,
+      "hasPhoto": true
     },
     {
       "id": 26227,
@@ -108,7 +126,9 @@
       "color": "#e0499b",
       "abbreviation": "PAT",
       "badge": null,
-      "titles": 0
+      "titles": 0,
+      "hasBadge": false,
+      "hasPhoto": true
     },
     {
       "id": 29975,
@@ -119,7 +139,9 @@
       "color": "#ec407a",
       "abbreviation": "ZAC",
       "badge": null,
-      "titles": 0
+      "titles": 0,
+      "hasBadge": false,
+      "hasPhoto": true
     },
     {
       "id": 99786,
@@ -130,7 +152,9 @@
       "color": "#2fb89a",
       "abbreviation": "OST",
       "badge": null,
-      "titles": 0
+      "titles": 0,
+      "hasBadge": false,
+      "hasPhoto": false
     }
   ]
 }

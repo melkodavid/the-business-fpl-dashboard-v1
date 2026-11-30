@@ -130,7 +130,7 @@ export function careerCardFrontHtml(card, managers, { isReigningChampion = false
         <div class="tcg-art">
           ${artHtml(person)}
           ${ribbon ? `<span class="tcg-ribbon">${ribbon}</span>` : ""}
-          <span class="tcg-best" title="Best finish in any season">Best ${ordinal(card.bestRank)}</span>
+          ${card.bestRank ? `<span class="tcg-best" title="Best finish in any season">Best ${ordinal(card.bestRank)}</span>` : ""}
           ${corner}
         </div>
         <div class="tcg-type">

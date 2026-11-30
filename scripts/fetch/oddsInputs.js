@@ -76,6 +76,8 @@ export async function gatherOddsInputs(context, { leagueId, gw, started }) {
     gw,
     ep,
     squads,
+    classicElements: classic.elements, // for the archive (see scripts/archive/archive.js)
+    ownerOf: new Map([...squads].flatMap(([managerId, ids]) => ids.map((id) => [id, managerId]))),
     source: useThis ? "Official FPL expected points (this gameweek)" : "Official FPL expected points (next gameweek)",
   };
 

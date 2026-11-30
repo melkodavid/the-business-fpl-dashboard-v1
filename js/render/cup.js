@@ -23,8 +23,8 @@ function crestHtml(managerId, managers) {
   const badge = m.badge ?? "";
   const isPath = /\.(png|jpe?g|svg|webp|gif)$/i.test(badge);
   const label = badge && !isPath ? badge : m.abbreviation;
-  const src = isPath ? badge : `assets/badges/${m.personKey}.png`;
-  return `<span class="cup-crest" style="--c:${m.color ?? "#3f9c78"}"><img src="${src}" alt="" loading="lazy" onerror="this.remove()"><b>${label}</b></span>`;
+  const src = isPath ? badge : m.hasBadge === false ? null : `assets/badges/${m.personKey}.png`;
+  return `<span class="cup-crest" style="--c:${m.color ?? "#3f9c78"}">${src ? `<img src="${src}" alt="" loading="lazy" onerror="this.remove()">` : ""}<b>${label}</b></span>`;
 }
 function nameHtml(managerId, managers) {
   return `${crestHtml(managerId, managers)}<span class="cup-name">${clubName(managers, managerId)}</span>`;
