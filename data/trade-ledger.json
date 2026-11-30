@@ -116,7 +116,14 @@
               "elementId": 398,
               "playerName": "Foden",
               "points": 24,
-              "positionRipple": null
+              "positionRipple": {
+                "elementId": 454,
+                "playerName": "Elanga",
+                "position": "MID",
+                "acquiredGw": 13,
+                "gwsStarted": 0,
+                "points": 0
+              }
             },
             {
               "elementId": 55,
@@ -1690,7 +1697,14 @@
               "elementId": 502,
               "playerName": "Robertson",
               "points": 0,
-              "positionRipple": null
+              "positionRipple": {
+                "elementId": 389,
+                "playerName": "Matheus N.",
+                "position": "DEF",
+                "acquiredGw": 13,
+                "gwsStarted": 0,
+                "points": 0
+              }
             },
             {
               "elementId": 237,
