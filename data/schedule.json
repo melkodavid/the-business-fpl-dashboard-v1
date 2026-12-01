@@ -15,10 +15,10 @@
       "importance": 2.56,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 55,
+        "homeWinPct": 49,
         "drawPct": 3,
-        "awayWinPct": 42,
-        "homeExpected": 50,
+        "awayWinPct": 48,
+        "homeExpected": 48,
         "awayExpected": 47.9,
         "homeSoFar": null,
         "awaySoFar": null
@@ -953,7 +953,7 @@
     },
     "1857": {
       "formation": "4-3-3",
-      "expected": 50,
+      "expected": 48,
       "captainId": 366,
       "locked": false,
       "xi": [
@@ -976,15 +976,6 @@
           "ep": 6.7
         },
         {
-          "id": 34,
-          "name": "Pau",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Aston Villa",
-          "teamId": 2,
-          "ep": 4.3
-        },
-        {
           "id": 498,
           "name": "Senesi",
           "pos": "DEF",
@@ -992,6 +983,15 @@
           "team": "Spurs",
           "teamId": 19,
           "ep": 2.7
+        },
+        {
+          "id": 91,
+          "name": "Pinnock",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Coventry City",
+          "teamId": 7,
+          "ep": 2.3
         },
         {
           "id": 36,
