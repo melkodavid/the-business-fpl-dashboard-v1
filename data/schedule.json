@@ -37,10 +37,10 @@
       "importance": 2.48,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 55,
+        "homeWinPct": 46,
         "drawPct": 3,
-        "awayWinPct": 42,
-        "homeExpected": 38.3,
+        "awayWinPct": 51,
+        "homeExpected": 35.2,
         "awayExpected": 36.2,
         "homeSoFar": null,
         "awaySoFar": null
@@ -125,10 +125,10 @@
       "importance": 0.77,
       "tag": "Midtable Clash",
       "odds": {
-        "homeWinPct": 64,
+        "homeWinPct": 68,
         "drawPct": 3,
-        "awayWinPct": 33,
-        "homeExpected": 52.3,
+        "awayWinPct": 29,
+        "homeExpected": 53.8,
         "awayExpected": 47,
         "homeSoFar": null,
         "awaySoFar": null
@@ -662,8 +662,8 @@
       ]
     },
     "1501": {
-      "formation": "3-5-2",
-      "expected": 52.3,
+      "formation": "4-4-2",
+      "expected": 53.8,
       "captainId": 79,
       "locked": false,
       "xi": [
@@ -684,6 +684,15 @@
           "team": "Newcastle",
           "teamId": 17,
           "ep": 4.2
+        },
+        {
+          "id": 448,
+          "name": "Burn",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Newcastle",
+          "teamId": 17,
+          "ep": 3.2
         },
         {
           "id": 305,
@@ -740,15 +749,6 @@
           "ep": 3
         },
         {
-          "id": 237,
-          "name": "Ndiaye",
-          "pos": "MID",
-          "type": 3,
-          "team": "Man City",
-          "teamId": 15,
-          "ep": 1.7
-        },
-        {
           "id": 79,
           "name": "Evanilson",
           "pos": "FWD",
@@ -778,15 +778,6 @@
           "ep": 5
         },
         {
-          "id": 173,
-          "name": "Thomas",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Coventry City",
-          "teamId": 7,
-          "ep": 1.3
-        },
-        {
           "id": 229,
           "name": "Tarkowski",
           "pos": "DEF",
@@ -794,6 +785,15 @@
           "team": "Everton",
           "teamId": 9,
           "ep": 0
+        },
+        {
+          "id": 237,
+          "name": "Ndiaye",
+          "pos": "MID",
+          "type": 3,
+          "team": "Man City",
+          "teamId": 15,
+          "ep": 1.7
         },
         {
           "id": 81,
@@ -807,8 +807,8 @@
       ]
     },
     "1530": {
-      "formation": "3-4-3",
-      "expected": 38.3,
+      "formation": "4-4-2",
+      "expected": 35.2,
       "captainId": 52,
       "locked": false,
       "xi": [
@@ -849,6 +849,15 @@
           "ep": 2
         },
         {
+          "id": 151,
+          "name": "Acheampong",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Chelsea",
+          "teamId": 6,
+          "ep": 0.7
+        },
+        {
           "id": 52,
           "name": "Alysson",
           "pos": "MID",
@@ -885,15 +894,6 @@
           "ep": 1.3
         },
         {
-          "id": 108,
-          "name": "Wilson",
-          "pos": "FWD",
-          "type": 4,
-          "team": "Brentford",
-          "teamId": 4,
-          "ep": 3.8
-        },
-        {
           "id": 465,
           "name": "Osula",
           "pos": "FWD",
@@ -923,15 +923,6 @@
           "ep": 2
         },
         {
-          "id": 151,
-          "name": "Acheampong",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Chelsea",
-          "teamId": 6,
-          "ep": 0.7
-        },
-        {
           "id": 6,
           "name": "Saliba",
           "pos": "DEF",
@@ -947,6 +938,15 @@
           "type": 3,
           "team": "Bournemouth",
           "teamId": 3,
+          "ep": 0
+        },
+        {
+          "id": 108,
+          "name": "Wilson",
+          "pos": "FWD",
+          "type": 4,
+          "team": "Brentford",
+          "teamId": 4,
           "ep": 0
         }
       ]
