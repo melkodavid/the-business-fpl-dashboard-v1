@@ -796,57 +796,81 @@
           "key": "pl124",
           "home": 6,
           "away": 8,
-          "score": null,
-          "result": null
+          "score": [
+            2,
+            1
+          ],
+          "result": "H"
         },
         {
           "key": "pl126",
           "home": 11,
           "away": 18,
-          "score": null,
-          "result": null
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
         },
         {
           "key": "pl127",
           "home": 14,
           "away": 20,
-          "score": null,
-          "result": null
+          "score": [
+            2,
+            1
+          ],
+          "result": "H"
         },
         {
           "key": "pl128",
           "home": 15,
           "away": 13,
-          "score": null,
-          "result": null
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
         },
         {
           "key": "pl121",
           "home": 2,
           "away": 9,
-          "score": null,
-          "result": null
+          "score": [
+            2,
+            1
+          ],
+          "result": "H"
         },
         {
           "key": "pl122",
           "home": 3,
           "away": 5,
-          "score": null,
-          "result": null
+          "score": [
+            0,
+            0
+          ],
+          "result": "D"
         },
         {
           "key": "pl123",
           "home": 4,
           "away": 1,
-          "score": null,
-          "result": null
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
         },
         {
           "key": "pl129",
           "home": 17,
           "away": 16,
-          "score": null,
-          "result": null
+          "score": [
+            2,
+            1
+          ],
+          "result": "H"
         },
         {
           "key": "pl130",
@@ -913,15 +937,15 @@
     {
       "personKey": "lu",
       "managerId": 1377,
-      "played": 31,
-      "correct": 13,
+      "played": 39,
+      "correct": 19,
       "weeks": 4,
-      "bestWeek": 5,
+      "bestWeek": 6,
       "perfectWeeks": 0,
-      "streak": 0,
-      "bestStreak": 2,
-      "boldCalls": 2,
-      "boldHits": 1,
+      "streak": 5,
+      "bestStreak": 5,
+      "boldCalls": 4,
+      "boldHits": 2,
       "byWeek": {
         "9": {
           "correct": 4,
@@ -936,12 +960,82 @@
           "total": 10
         },
         "13": {
-          "correct": 0,
-          "total": 1
+          "correct": 6,
+          "total": 9
         }
       },
-      "pct": 41.9,
+      "pct": 48.7,
       "rank": 1
+    },
+    {
+      "personKey": "anthony",
+      "managerId": 10375,
+      "played": 39,
+      "correct": 16,
+      "weeks": 4,
+      "bestWeek": 6,
+      "perfectWeeks": 0,
+      "streak": 1,
+      "bestStreak": 3,
+      "boldCalls": 7,
+      "boldHits": 1,
+      "byWeek": {
+        "9": {
+          "correct": 2,
+          "total": 10
+        },
+        "10": {
+          "correct": 6,
+          "total": 10
+        },
+        "12": {
+          "correct": 4,
+          "total": 10
+        },
+        "13": {
+          "correct": 4,
+          "total": 9
+        }
+      },
+      "pct": 41,
+      "rank": 2
+    },
+    {
+      "personKey": "marshall",
+      "managerId": 1471,
+      "played": 49,
+      "correct": 20,
+      "weeks": 5,
+      "bestWeek": 6,
+      "perfectWeeks": 0,
+      "streak": 1,
+      "bestStreak": 4,
+      "boldCalls": 8,
+      "boldHits": 3,
+      "byWeek": {
+        "9": {
+          "correct": 5,
+          "total": 10
+        },
+        "10": {
+          "correct": 6,
+          "total": 10
+        },
+        "11": {
+          "correct": 3,
+          "total": 10
+        },
+        "12": {
+          "correct": 1,
+          "total": 10
+        },
+        "13": {
+          "correct": 5,
+          "total": 9
+        }
+      },
+      "pct": 40.8,
+      "rank": 3
     },
     {
       "personKey": "carmine",
@@ -962,19 +1056,19 @@
         }
       },
       "pct": 40,
-      "rank": 2
+      "rank": 4
     },
     {
       "personKey": "david",
       "managerId": 1857,
-      "played": 41,
-      "correct": 16,
+      "played": 49,
+      "correct": 19,
       "weeks": 5,
       "bestWeek": 6,
       "perfectWeeks": 0,
       "streak": 0,
       "bestStreak": 3,
-      "boldCalls": 8,
+      "boldCalls": 10,
       "boldHits": 3,
       "byWeek": {
         "9": {
@@ -994,81 +1088,11 @@
           "total": 10
         },
         "13": {
-          "correct": 0,
-          "total": 1
-        }
-      },
-      "pct": 39,
-      "rank": 3
-    },
-    {
-      "personKey": "anthony",
-      "managerId": 10375,
-      "played": 31,
-      "correct": 12,
-      "weeks": 4,
-      "bestWeek": 6,
-      "perfectWeeks": 0,
-      "streak": 0,
-      "bestStreak": 3,
-      "boldCalls": 6,
-      "boldHits": 1,
-      "byWeek": {
-        "9": {
-          "correct": 2,
-          "total": 10
-        },
-        "10": {
-          "correct": 6,
-          "total": 10
-        },
-        "12": {
-          "correct": 4,
-          "total": 10
-        },
-        "13": {
-          "correct": 0,
-          "total": 1
-        }
-      },
-      "pct": 38.7,
-      "rank": 4
-    },
-    {
-      "personKey": "marshall",
-      "managerId": 1471,
-      "played": 41,
-      "correct": 15,
-      "weeks": 5,
-      "bestWeek": 6,
-      "perfectWeeks": 0,
-      "streak": 0,
-      "bestStreak": 4,
-      "boldCalls": 7,
-      "boldHits": 3,
-      "byWeek": {
-        "9": {
-          "correct": 5,
-          "total": 10
-        },
-        "10": {
-          "correct": 6,
-          "total": 10
-        },
-        "11": {
           "correct": 3,
-          "total": 10
-        },
-        "12": {
-          "correct": 1,
-          "total": 10
-        },
-        "13": {
-          "correct": 0,
-          "total": 1
+          "total": 9
         }
       },
-      "pct": 36.6,
+      "pct": 38.8,
       "rank": 5
     }
   ]
