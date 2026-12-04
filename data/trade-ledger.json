@@ -1784,6 +1784,100 @@
           "resultImpact": []
         }
       ]
+    },
+    {
+      "tradeId": 496477,
+      "gw": 14,
+      "sides": [
+        {
+          "managerId": 1471,
+          "received": [
+            {
+              "elementId": 448,
+              "playerName": "Burn",
+              "points": 0
+            },
+            {
+              "elementId": 480,
+              "playerName": "Gibbs-White",
+              "points": 0
+            },
+            {
+              "elementId": 271,
+              "playerName": "Muniz",
+              "points": 0
+            }
+          ],
+          "given": [
+            {
+              "elementId": 504,
+              "playerName": "Vuskovic",
+              "points": 0,
+              "positionRipple": null
+            },
+            {
+              "elementId": 154,
+              "playerName": "Palmer",
+              "points": 0,
+              "positionRipple": null
+            },
+            {
+              "elementId": 492,
+              "playerName": "Awoniyi",
+              "points": 0,
+              "positionRipple": null
+            }
+          ],
+          "gained": 0,
+          "givenUp": 0,
+          "netValue": 0,
+          "resultImpact": []
+        },
+        {
+          "managerId": 1501,
+          "received": [
+            {
+              "elementId": 504,
+              "playerName": "Vuskovic",
+              "points": 0
+            },
+            {
+              "elementId": 154,
+              "playerName": "Palmer",
+              "points": 0
+            },
+            {
+              "elementId": 492,
+              "playerName": "Awoniyi",
+              "points": 0
+            }
+          ],
+          "given": [
+            {
+              "elementId": 448,
+              "playerName": "Burn",
+              "points": 0,
+              "positionRipple": null
+            },
+            {
+              "elementId": 480,
+              "playerName": "Gibbs-White",
+              "points": 0,
+              "positionRipple": null
+            },
+            {
+              "elementId": 271,
+              "playerName": "Muniz",
+              "points": 0,
+              "positionRipple": null
+            }
+          ],
+          "gained": 0,
+          "givenUp": 0,
+          "netValue": 0,
+          "resultImpact": []
+        }
+      ]
     }
   ],
   "leaderboard": [
@@ -1934,6 +2028,25 @@
       ]
     },
     {
+      "managerId": 1471,
+      "managerName": "🥶CPR🥶",
+      "tradeCount": 2,
+      "actual": {
+        "w": 9,
+        "d": 0,
+        "l": 3
+      },
+      "withoutTrades": {
+        "w": 9,
+        "d": 0,
+        "l": 3
+      },
+      "winsDelta": 0,
+      "lossesDelta": 0,
+      "pointsDelta": 0,
+      "flips": []
+    },
+    {
       "managerId": 1947,
       "managerName": "FC General",
       "tradeCount": 2,
@@ -1991,25 +2104,6 @@
         "w": 7,
         "d": 0,
         "l": 5
-      },
-      "winsDelta": 0,
-      "lossesDelta": 0,
-      "pointsDelta": 0,
-      "flips": []
-    },
-    {
-      "managerId": 1471,
-      "managerName": "🥶CPR🥶",
-      "tradeCount": 1,
-      "actual": {
-        "w": 9,
-        "d": 0,
-        "l": 3
-      },
-      "withoutTrades": {
-        "w": 9,
-        "d": 0,
-        "l": 3
       },
       "winsDelta": 0,
       "lossesDelta": 0,
@@ -2111,7 +2205,7 @@
     {
       "managerId": 1501,
       "managerName": "Set Piece Fc",
-      "tradeCount": 2,
+      "tradeCount": 3,
       "actual": {
         "w": 7,
         "d": 0,
