@@ -167,71 +167,85 @@
       "26227": 0,
       "29975": 0,
       "99786": 3
+    },
+    "13": {
+      "1377": 9,
+      "1425": 3,
+      "1471": 2,
+      "1501": 12,
+      "1530": 6,
+      "1857": 5,
+      "1947": 3,
+      "10210": 2,
+      "10375": 8,
+      "26227": 0,
+      "29975": 0,
+      "99786": 3
     }
   },
   "perManager": [
     {
       "managerId": 1377,
       "managerName": "Lu’s Rules FC ****",
-      "benchPointsWasted": 72,
+      "benchPointsWasted": 81,
       "couldHaveWonCount": 1,
       "eligibleLossesOrDraws": 8
     },
     {
       "managerId": 1425,
       "managerName": "Pearl Street Pirates",
-      "benchPointsWasted": 80,
+      "benchPointsWasted": 83,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 5
+      "eligibleLossesOrDraws": 6
     },
     {
       "managerId": 1471,
       "managerName": "🥶CPR🥶",
-      "benchPointsWasted": 65,
+      "benchPointsWasted": 67,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 3
+      "eligibleLossesOrDraws": 4
     },
     {
       "managerId": 1501,
       "managerName": "Set Piece Fc",
-      "benchPointsWasted": 74,
-      "couldHaveWonCount": 1,
-      "eligibleLossesOrDraws": 5
+      "benchPointsWasted": 86,
+      "couldHaveWonCount": 2,
+      "eligibleLossesOrDraws": 6
     },
     {
       "managerId": 1530,
       "managerName": "Muks Militia",
-      "benchPointsWasted": 23,
+      "benchPointsWasted": 29,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 9
+      "eligibleLossesOrDraws": 10
     },
     {
       "managerId": 1857,
       "managerName": "i can fix him*",
-      "benchPointsWasted": 102,
+      "benchPointsWasted": 107,
       "couldHaveWonCount": 0,
       "eligibleLossesOrDraws": 3
     },
     {
       "managerId": 1947,
       "managerName": "FC General",
-      "benchPointsWasted": 82,
+      "benchPointsWasted": 85,
       "couldHaveWonCount": 2,
       "eligibleLossesOrDraws": 5
     },
     {
       "managerId": 10210,
       "managerName": "Syria FC**",
-      "benchPointsWasted": 12,
+      "benchPointsWasted": 14,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 8
+      "eligibleLossesOrDraws": 9
     },
     {
       "managerId": 10375,
       "managerName": "NEEN FC",
-      "benchPointsWasted": 109,
+      "benchPointsWasted": 117,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 4
+      "eligibleLossesOrDraws": 5
     },
     {
       "managerId": 26227,
@@ -245,12 +259,12 @@
       "managerName": "Zacharias United",
       "benchPointsWasted": 44,
       "couldHaveWonCount": 1,
-      "eligibleLossesOrDraws": 7
+      "eligibleLossesOrDraws": 8
     },
     {
       "managerId": 99786,
       "managerName": "Patso Ball Fc",
-      "benchPointsWasted": 121,
+      "benchPointsWasted": 124,
       "couldHaveWonCount": 2,
       "eligibleLossesOrDraws": 7
     }
@@ -311,6 +325,14 @@
       "actualScore": 40,
       "optimalScore": 51,
       "opponentScore": 45
+    },
+    {
+      "gw": 13,
+      "managerId": 1501,
+      "opponentId": 29975,
+      "actualScore": 35,
+      "optimalScore": 43,
+      "opponentScore": 35
     }
   ],
   "topBenchWeeks": [

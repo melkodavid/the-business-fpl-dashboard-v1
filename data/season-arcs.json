@@ -14,7 +14,7 @@
         1377
       ]
     },
-    "gw": 12
+    "gw": 13
   },
   "lifeAfterMark": {
     "type": "lu-post-mark-tracker",
@@ -24,19 +24,19 @@
     "facts": {
       "managerId": 1377,
       "rank": 10,
-      "total": 12
+      "total": 15
     },
-    "gw": 12
+    "gw": 13
   },
   "generationWar": {
     "matrix": {
       "01s|97s": {
         "wins": 7,
         "draws": 0,
-        "losses": 8
+        "losses": 9
       },
       "97s|01s": {
-        "wins": 8,
+        "wins": 9,
         "draws": 0,
         "losses": 7
       },
@@ -51,24 +51,24 @@
         "losses": 2
       },
       "01s|2000s": {
-        "wins": 4,
+        "wins": 5,
         "draws": 0,
-        "losses": 4
+        "losses": 5
       },
       "2000s|01s": {
-        "wins": 4,
+        "wins": 5,
         "draws": 0,
-        "losses": 4
+        "losses": 5
       },
       "ancient|01s": {
-        "wins": 1,
+        "wins": 2,
         "draws": 0,
         "losses": 3
       },
       "01s|ancient": {
         "wins": 3,
         "draws": 0,
-        "losses": 1
+        "losses": 2
       },
       "2000s|97s": {
         "wins": 4,
@@ -92,9 +92,9 @@
       }
     },
     "oneOhOnesVsRest": {
-      "wins": 14,
+      "wins": 15,
       "draws": 0,
-      "losses": 13
+      "losses": 16
     }
   }
 }

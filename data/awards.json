@@ -421,6 +421,42 @@
           "fixtureId": 115
         }
       ]
+    },
+    {
+      "gw": 13,
+      "topScore": {
+        "managerIds": [
+          1947
+        ],
+        "score": 52
+      },
+      "markOfTheWeek": {
+        "managerIds": [
+          1530
+        ],
+        "score": 26
+      },
+      "blowout": {
+        "title": "FC General took Syria FC** behind the bushes",
+        "winnerId": 1947,
+        "loserId": 10210,
+        "margin": 25
+      },
+      "worstLineup": {
+        "managerIds": [
+          1501
+        ],
+        "benchPoints": 12
+      },
+      "fiftyNineClubInstances": [
+        {
+          "gw": 13,
+          "managerId": 1377,
+          "elementId": 167,
+          "playerName": "Delap",
+          "fixtureId": 126
+        }
+      ]
     }
   ],
   "hallOfFame": {
@@ -448,12 +484,16 @@
       {
         "managerId": 10375,
         "count": 1
+      },
+      {
+        "managerId": 1947,
+        "count": 1
       }
     ],
     "markOfTheWeek": [
       {
         "managerId": 1530,
-        "count": 4
+        "count": 5
       },
       {
         "managerId": 29975,
@@ -512,6 +552,10 @@
       {
         "managerId": 29975,
         "count": 1
+      },
+      {
+        "managerId": 1947,
+        "count": 1
       }
     ],
     "worstLineup": [
@@ -532,11 +576,11 @@
         "count": 2
       },
       {
-        "managerId": 1947,
-        "count": 1
+        "managerId": 1501,
+        "count": 2
       },
       {
-        "managerId": 1501,
+        "managerId": 1947,
         "count": 1
       }
     ]
