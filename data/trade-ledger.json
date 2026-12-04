@@ -1892,7 +1892,14 @@
               "elementId": 154,
               "playerName": "Palmer",
               "points": 0,
-              "positionRipple": null
+              "positionRipple": {
+                "elementId": 542,
+                "playerName": "E.Le Fée",
+                "position": "MID",
+                "acquiredGw": 14,
+                "gwsStarted": 0,
+                "points": 0
+              }
             },
             {
               "elementId": 492,
@@ -1930,13 +1937,27 @@
               "elementId": 448,
               "playerName": "Burn",
               "points": 0,
-              "positionRipple": null
+              "positionRipple": {
+                "elementId": 232,
+                "playerName": "O'Brien",
+                "position": "DEF",
+                "acquiredGw": 14,
+                "gwsStarted": 0,
+                "points": 0
+              }
             },
             {
               "elementId": 480,
               "playerName": "Gibbs-White",
               "points": 0,
-              "positionRipple": null
+              "positionRipple": {
+                "elementId": 129,
+                "playerName": "Ayari",
+                "position": "MID",
+                "acquiredGw": 14,
+                "gwsStarted": 0,
+                "points": 0
+              }
             },
             {
               "elementId": 271,
