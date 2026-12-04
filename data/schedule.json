@@ -37,11 +37,11 @@
       "importance": 2.37,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 76,
+        "homeWinPct": 77,
         "drawPct": 2,
-        "awayWinPct": 22,
+        "awayWinPct": 21,
         "homeExpected": 53.9,
-        "awayExpected": 44.2,
+        "awayExpected": 43.5,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -663,7 +663,7 @@
     },
     "1501": {
       "formation": "4-5-1",
-      "expected": 44.2,
+      "expected": 43.5,
       "captainId": 368,
       "locked": false,
       "xi": [
@@ -704,13 +704,13 @@
           "ep": 4.2
         },
         {
-          "id": 506,
-          "name": "Udogie",
+          "id": 647,
+          "name": "Bard",
           "pos": "DEF",
           "type": 2,
-          "team": "Spurs",
-          "teamId": 19,
-          "ep": 2.2
+          "team": "Leeds",
+          "teamId": 13,
+          "ep": 1.5
         },
         {
           "id": 368,
