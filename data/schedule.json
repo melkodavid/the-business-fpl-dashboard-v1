@@ -1068,15 +1068,6 @@
           "ep": 4
         },
         {
-          "id": 328,
-          "name": "Struijk",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Brighton",
-          "teamId": 5,
-          "ep": 1.5
-        },
-        {
           "id": 387,
           "name": "O'Reilly",
           "pos": "DEF",
@@ -1084,6 +1075,15 @@
           "team": "Man City",
           "teamId": 15,
           "ep": 1.2
+        },
+        {
+          "id": 418,
+          "name": "Maguire",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Man Utd",
+          "teamId": 16,
+          "ep": 0.5
         },
         {
           "id": 78,
