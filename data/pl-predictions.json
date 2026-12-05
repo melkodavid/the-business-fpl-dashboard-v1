@@ -992,15 +992,21 @@
           "key": "pl139",
           "home": 18,
           "away": 5,
-          "score": null,
-          "result": null
+          "score": [
+            0,
+            0
+          ],
+          "result": "D"
         },
         {
           "key": "pl133",
           "home": 4,
           "away": 15,
-          "score": null,
-          "result": null
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
         },
         {
           "key": "pl135",
@@ -1102,12 +1108,12 @@
     {
       "personKey": "marshall",
       "managerId": 1471,
-      "played": 55,
-      "correct": 22,
+      "played": 57,
+      "correct": 23,
       "weeks": 6,
       "bestWeek": 6,
       "perfectWeeks": 0,
-      "streak": 2,
+      "streak": 0,
       "bestStreak": 4,
       "boldCalls": 8,
       "boldHits": 3,
@@ -1133,11 +1139,11 @@
           "total": 10
         },
         "14": {
-          "correct": 2,
-          "total": 5
+          "correct": 3,
+          "total": 7
         }
       },
-      "pct": 40,
+      "pct": 40.4,
       "rank": 2
     },
     {
@@ -1164,12 +1170,12 @@
     {
       "personKey": "david",
       "managerId": 1857,
-      "played": 55,
-      "correct": 21,
+      "played": 57,
+      "correct": 22,
       "weeks": 6,
       "bestWeek": 6,
       "perfectWeeks": 0,
-      "streak": 2,
+      "streak": 0,
       "bestStreak": 3,
       "boldCalls": 10,
       "boldHits": 3,
@@ -1195,17 +1201,17 @@
           "total": 10
         },
         "14": {
-          "correct": 2,
-          "total": 5
+          "correct": 3,
+          "total": 7
         }
       },
-      "pct": 38.2,
+      "pct": 38.6,
       "rank": 4
     },
     {
       "personKey": "anthony",
       "managerId": 10375,
-      "played": 45,
+      "played": 47,
       "correct": 17,
       "weeks": 5,
       "bestWeek": 6,
@@ -1233,10 +1239,10 @@
         },
         "14": {
           "correct": 1,
-          "total": 5
+          "total": 7
         }
       },
-      "pct": 37.8,
+      "pct": 36.2,
       "rank": 5
     }
   ]
