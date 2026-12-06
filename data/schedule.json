@@ -18,10 +18,10 @@
         "homeWinPct": 100,
         "drawPct": 0,
         "awayWinPct": 0,
-        "homeExpected": 29.4,
-        "awayExpected": 15.6,
+        "homeExpected": 29.1,
+        "awayExpected": 12.3,
         "homeSoFar": 28,
-        "awaySoFar": 11
+        "awaySoFar": 9
       }
     },
     {
@@ -40,7 +40,7 @@
         "homeWinPct": 1,
         "drawPct": 1,
         "awayWinPct": 98,
-        "homeExpected": 32.1,
+        "homeExpected": 31.7,
         "awayExpected": 40,
         "homeSoFar": 30,
         "awaySoFar": 40
@@ -59,12 +59,12 @@
       "importance": 2.17,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 89,
-        "drawPct": 3,
-        "awayWinPct": 8,
-        "homeExpected": 50.8,
+        "homeWinPct": 50,
+        "drawPct": 8,
+        "awayWinPct": 42,
+        "homeExpected": 43.5,
         "awayExpected": 43,
-        "homeSoFar": 38,
+        "homeSoFar": 34,
         "awaySoFar": 43
       }
     },
@@ -84,9 +84,9 @@
         "homeWinPct": 100,
         "drawPct": 0,
         "awayWinPct": 0,
-        "homeExpected": 58.4,
-        "awayExpected": 18.8,
-        "homeSoFar": 53,
+        "homeExpected": 66.2,
+        "awayExpected": 18.3,
+        "homeSoFar": 61,
         "awaySoFar": 16
       }
     },
@@ -103,10 +103,10 @@
       "importance": 2.04,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 3,
-        "drawPct": 2,
-        "awayWinPct": 95,
-        "homeExpected": 25.6,
+        "homeWinPct": 1,
+        "drawPct": 1,
+        "awayWinPct": 98,
+        "homeExpected": 24.6,
         "awayExpected": 33,
         "homeSoFar": 21,
         "awaySoFar": 33
@@ -129,7 +129,7 @@
         "drawPct": 1,
         "awayWinPct": 97,
         "homeExpected": 30,
-        "awayExpected": 37.4,
+        "awayExpected": 37.3,
         "homeSoFar": 30,
         "awaySoFar": 37
       }
@@ -1182,7 +1182,7 @@
     },
     "10210": {
       "formation": "4-4-2",
-      "expected": 32.2,
+      "expected": 31.6,
       "captainId": 87,
       "locked": true,
       "xi": [
@@ -1214,15 +1214,6 @@
           "ep": 4.8
         },
         {
-          "id": 4,
-          "name": "Gabriel",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Arsenal",
-          "teamId": 1,
-          "ep": 3.2
-        },
-        {
           "id": 233,
           "name": "Mykolenko",
           "pos": "DEF",
@@ -1230,6 +1221,15 @@
           "team": "Everton",
           "teamId": 9,
           "ep": 2.8
+        },
+        {
+          "id": 4,
+          "name": "Gabriel",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Arsenal",
+          "teamId": 1,
+          "ep": 2.6
         },
         {
           "id": 86,
@@ -1327,7 +1327,7 @@
     },
     "10375": {
       "formation": "4-4-2",
-      "expected": 39,
+      "expected": 40.6,
       "captainId": 346,
       "locked": true,
       "xi": [
@@ -1386,6 +1386,15 @@
           "ep": 5.4
         },
         {
+          "id": 512,
+          "name": "Kudus",
+          "pos": "MID",
+          "type": 3,
+          "team": "Spurs",
+          "teamId": 19,
+          "ep": 3.4
+        },
+        {
           "id": 214,
           "name": "Kamada",
           "pos": "MID",
@@ -1402,15 +1411,6 @@
           "team": "Arsenal",
           "teamId": 1,
           "ep": 2.2
-        },
-        {
-          "id": 512,
-          "name": "Kudus",
-          "pos": "MID",
-          "type": 3,
-          "team": "Spurs",
-          "teamId": 19,
-          "ep": 1.8
         },
         {
           "id": 346,
@@ -1617,7 +1617,7 @@
     },
     "29975": {
       "formation": "3-5-2",
-      "expected": 41,
+      "expected": 39.8,
       "captainId": 109,
       "locked": true,
       "xi": [
@@ -1655,16 +1655,7 @@
           "type": 2,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 2.2
-        },
-        {
-          "id": 515,
-          "name": "Maddison",
-          "pos": "MID",
-          "type": 3,
-          "team": "Spurs",
-          "teamId": 19,
-          "ep": 4.4
+          "ep": 1.6
         },
         {
           "id": 16,
@@ -1682,6 +1673,15 @@
           "type": 3,
           "team": "Brentford",
           "teamId": 4,
+          "ep": 3.8
+        },
+        {
+          "id": 515,
+          "name": "Maddison",
+          "pos": "MID",
+          "type": 3,
+          "team": "Spurs",
+          "teamId": 19,
           "ep": 3.8
         },
         {
