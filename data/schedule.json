@@ -15,13 +15,13 @@
       "importance": 2.56,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 100,
-        "drawPct": 0,
-        "awayWinPct": 0,
-        "homeExpected": 29.1,
-        "awayExpected": 12.3,
+        "homeWinPct": 98,
+        "drawPct": 1,
+        "awayWinPct": 1,
+        "homeExpected": 28.2,
+        "awayExpected": 19.7,
         "homeSoFar": 28,
-        "awaySoFar": 9
+        "awaySoFar": 19
       }
     },
     {
@@ -40,9 +40,9 @@
         "homeWinPct": 1,
         "drawPct": 1,
         "awayWinPct": 98,
-        "homeExpected": 31.7,
+        "homeExpected": 31.3,
         "awayExpected": 40,
-        "homeSoFar": 30,
+        "homeSoFar": 31,
         "awaySoFar": 40
       }
     },
@@ -59,12 +59,12 @@
       "importance": 2.17,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 50,
-        "drawPct": 8,
-        "awayWinPct": 42,
-        "homeExpected": 43.5,
+        "homeWinPct": 22,
+        "drawPct": 9,
+        "awayWinPct": 69,
+        "homeExpected": 40.6,
         "awayExpected": 43,
-        "homeSoFar": 34,
+        "homeSoFar": 39,
         "awaySoFar": 43
       }
     },
@@ -84,10 +84,10 @@
         "homeWinPct": 100,
         "drawPct": 0,
         "awayWinPct": 0,
-        "homeExpected": 66.2,
-        "awayExpected": 18.3,
-        "homeSoFar": 61,
-        "awaySoFar": 16
+        "homeExpected": 64.9,
+        "awayExpected": 17.4,
+        "homeSoFar": 64,
+        "awaySoFar": 17
       }
     },
     {
@@ -103,12 +103,12 @@
       "importance": 2.04,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 1,
-        "drawPct": 1,
-        "awayWinPct": 98,
-        "homeExpected": 24.6,
+        "homeWinPct": 10,
+        "drawPct": 6,
+        "awayWinPct": 84,
+        "homeExpected": 28.7,
         "awayExpected": 33,
-        "homeSoFar": 21,
+        "homeSoFar": 28,
         "awaySoFar": 33
       }
     },
@@ -126,10 +126,10 @@
       "tag": "Wooden Spoon Battle",
       "odds": {
         "homeWinPct": 2,
-        "drawPct": 1,
-        "awayWinPct": 97,
+        "drawPct": 2,
+        "awayWinPct": 96,
         "homeExpected": 30,
-        "awayExpected": 37.3,
+        "awayExpected": 37.1,
         "homeSoFar": 30,
         "awaySoFar": 37
       }
@@ -167,7 +167,7 @@
   "lineups": {
     "1377": {
       "formation": "4-5-1",
-      "expected": 33.8,
+      "expected": 34,
       "captainId": 336,
       "locked": true,
       "xi": [
@@ -241,7 +241,7 @@
           "type": 3,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 4
+          "ep": 4.2
         },
         {
           "id": 53,
@@ -424,7 +424,7 @@
           "type": 1,
           "team": "Spurs",
           "teamId": 19,
-          "ep": 3.8
+          "ep": 4.2
         },
         {
           "id": 10,
@@ -457,7 +457,7 @@
     },
     "1471": {
       "formation": "5-3-2",
-      "expected": 48.2,
+      "expected": 48.4,
       "captainId": 271,
       "locked": true,
       "xi": [
@@ -504,7 +504,7 @@
           "type": 2,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 3
+          "ep": 3.2
         },
         {
           "id": 37,
@@ -877,7 +877,7 @@
           "type": 2,
           "team": "Spurs",
           "teamId": 19,
-          "ep": 1.8
+          "ep": 2
         },
         {
           "id": 582,
@@ -1031,7 +1031,7 @@
           "type": 4,
           "team": "Spurs",
           "teamId": 19,
-          "ep": 2.2
+          "ep": 2.4
         }
       ]
     },
@@ -1182,7 +1182,7 @@
     },
     "10210": {
       "formation": "4-4-2",
-      "expected": 31.6,
+      "expected": 33.6,
       "captainId": 87,
       "locked": true,
       "xi": [
@@ -1193,7 +1193,7 @@
           "type": 1,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 2.4
+          "ep": 2.8
         },
         {
           "id": 87,
@@ -1214,6 +1214,15 @@
           "ep": 4.8
         },
         {
+          "id": 4,
+          "name": "Gabriel",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Arsenal",
+          "teamId": 1,
+          "ep": 4
+        },
+        {
           "id": 233,
           "name": "Mykolenko",
           "pos": "DEF",
@@ -1221,15 +1230,6 @@
           "team": "Everton",
           "teamId": 9,
           "ep": 2.8
-        },
-        {
-          "id": 4,
-          "name": "Gabriel",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Arsenal",
-          "teamId": 1,
-          "ep": 2.6
         },
         {
           "id": 86,
@@ -1274,7 +1274,7 @@
           "type": 4,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 0.8
+          "ep": 1
         },
         {
           "id": 464,
@@ -1327,7 +1327,7 @@
     },
     "10375": {
       "formation": "4-4-2",
-      "expected": 40.6,
+      "expected": 41.2,
       "captainId": 346,
       "locked": true,
       "xi": [
@@ -1350,21 +1350,21 @@
           "ep": 5.4
         },
         {
-          "id": 113,
-          "name": "F.Kadıoğlu",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Brighton",
-          "teamId": 5,
-          "ep": 3.6
-        },
-        {
           "id": 112,
           "name": "Van Hecke",
           "pos": "DEF",
           "type": 2,
           "team": "Spurs",
           "teamId": 19,
+          "ep": 3.8
+        },
+        {
+          "id": 113,
+          "name": "F.Kadıoğlu",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Brighton",
+          "teamId": 5,
           "ep": 3.6
         },
         {
@@ -1392,7 +1392,16 @@
           "type": 3,
           "team": "Spurs",
           "teamId": 19,
-          "ep": 3.4
+          "ep": 3.6
+        },
+        {
+          "id": 452,
+          "name": "Bruno G.",
+          "pos": "MID",
+          "type": 3,
+          "team": "Arsenal",
+          "teamId": 1,
+          "ep": 2.4
         },
         {
           "id": 214,
@@ -1402,15 +1411,6 @@
           "team": "Crystal Palace",
           "teamId": 8,
           "ep": 2.4
-        },
-        {
-          "id": 452,
-          "name": "Bruno G.",
-          "pos": "MID",
-          "type": 3,
-          "team": "Arsenal",
-          "teamId": 1,
-          "ep": 2.2
         },
         {
           "id": 346,
@@ -1617,7 +1617,7 @@
     },
     "29975": {
       "formation": "3-5-2",
-      "expected": 39.8,
+      "expected": 40.8,
       "captainId": 109,
       "locked": true,
       "xi": [
@@ -1631,6 +1631,15 @@
           "ep": 5.8
         },
         {
+          "id": 499,
+          "name": "Pedro Porro",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Spurs",
+          "teamId": 19,
+          "ep": 3.8
+        },
+        {
           "id": 580,
           "name": "Araujo",
           "pos": "DEF",
@@ -1640,22 +1649,13 @@
           "ep": 3.6
         },
         {
-          "id": 499,
-          "name": "Pedro Porro",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Spurs",
-          "teamId": 19,
-          "ep": 3.6
-        },
-        {
           "id": 8,
           "name": "Calafiori",
           "pos": "DEF",
           "type": 2,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 1.6
+          "ep": 1.8
         },
         {
           "id": 16,
@@ -1664,16 +1664,7 @@
           "type": 3,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 4.4
-        },
-        {
-          "id": 98,
-          "name": "Janelt",
-          "pos": "MID",
-          "type": 3,
-          "team": "Brentford",
-          "teamId": 4,
-          "ep": 3.8
+          "ep": 4.6
         },
         {
           "id": 515,
@@ -1682,6 +1673,15 @@
           "type": 3,
           "team": "Spurs",
           "teamId": 19,
+          "ep": 4
+        },
+        {
+          "id": 98,
+          "name": "Janelt",
+          "pos": "MID",
+          "type": 3,
+          "team": "Brentford",
+          "teamId": 4,
           "ep": 3.8
         },
         {
@@ -1718,7 +1718,7 @@
           "type": 4,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 3.4
+          "ep": 3.6
         }
       ],
       "bench": [
@@ -1762,7 +1762,7 @@
     },
     "99786": {
       "formation": "4-5-1",
-      "expected": 34.8,
+      "expected": 36.2,
       "captainId": 453,
       "locked": true,
       "xi": [
@@ -1827,7 +1827,7 @@
           "type": 3,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 4.8
+          "ep": 5
         },
         {
           "id": 105,
@@ -1839,6 +1839,15 @@
           "ep": 3.4
         },
         {
+          "id": 13,
+          "name": "Rice",
+          "pos": "MID",
+          "type": 3,
+          "team": "Arsenal",
+          "teamId": 1,
+          "ep": 2.8
+        },
+        {
           "id": 427,
           "name": "Mbeumo",
           "pos": "MID",
@@ -1846,15 +1855,6 @@
           "team": "Man Utd",
           "teamId": 16,
           "ep": 2
-        },
-        {
-          "id": 13,
-          "name": "Rice",
-          "pos": "MID",
-          "type": 3,
-          "team": "Arsenal",
-          "teamId": 1,
-          "ep": 1.6
         },
         {
           "id": 138,
