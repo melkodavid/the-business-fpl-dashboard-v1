@@ -1032,8 +1032,11 @@
           "key": "pl140",
           "home": 19,
           "away": 1,
-          "score": null,
-          "result": null
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
         }
       ],
       "picks": {
@@ -1074,7 +1077,7 @@
           "pl140": "A"
         }
       },
-      "complete": false
+      "complete": true
     }
   ],
   "table": [
@@ -1135,7 +1138,7 @@
     {
       "personKey": "marshall",
       "managerId": 1471,
-      "played": 59,
+      "played": 60,
       "correct": 23,
       "weeks": 6,
       "bestWeek": 6,
@@ -1167,16 +1170,16 @@
         },
         "14": {
           "correct": 3,
-          "total": 9
+          "total": 10
         }
       },
-      "pct": 39,
+      "pct": 38.3,
       "rank": 3
     },
     {
       "personKey": "david",
       "managerId": 1857,
-      "played": 59,
+      "played": 60,
       "correct": 22,
       "weeks": 6,
       "bestWeek": 6,
@@ -1208,16 +1211,16 @@
         },
         "14": {
           "correct": 3,
-          "total": 9
+          "total": 10
         }
       },
-      "pct": 37.3,
+      "pct": 36.7,
       "rank": 4
     },
     {
       "personKey": "anthony",
       "managerId": 10375,
-      "played": 49,
+      "played": 50,
       "correct": 18,
       "weeks": 5,
       "bestWeek": 6,
@@ -1245,10 +1248,10 @@
         },
         "14": {
           "correct": 2,
-          "total": 9
+          "total": 10
         }
       },
-      "pct": 36.7,
+      "pct": 36,
       "rank": 5
     }
   ]
