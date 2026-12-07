@@ -1105,11 +1105,11 @@
           "team": "i can fix him*",
           "manager": "David Melko",
           "managerKey": "david",
-          "w": 10,
+          "w": 11,
           "d": 0,
           "l": 3,
-          "plus": 582,
-          "pts": 30
+          "plus": 615,
+          "pts": 33
         },
         {
           "rank": 2,
@@ -1118,42 +1118,42 @@
           "managerKey": "marshall",
           "w": 9,
           "d": 0,
-          "l": 4,
-          "plus": 571,
+          "l": 5,
+          "plus": 602,
           "pts": 27
         },
         {
           "rank": 3,
-          "team": "FC General",
-          "manager": "Mitch Grice",
-          "managerKey": "mitch",
-          "w": 8,
-          "d": 0,
-          "l": 5,
-          "plus": 539,
-          "pts": 24
-        },
-        {
-          "rank": 4,
           "team": "NEEN FC",
           "manager": "Anthony Palladino",
           "managerKey": "anthony",
-          "w": 8,
+          "w": 9,
           "d": 0,
           "l": 5,
-          "plus": 529,
-          "pts": 24
+          "plus": 593,
+          "pts": 27
+        },
+        {
+          "rank": 4,
+          "team": "FC General",
+          "manager": "Mitch Grice",
+          "managerKey": "mitch",
+          "w": 9,
+          "d": 0,
+          "l": 5,
+          "plus": 582,
+          "pts": 27
         },
         {
           "rank": 5,
           "team": "Set Piece Fc",
           "manager": "Carmine Francella",
           "managerKey": "carmine",
-          "w": 7,
+          "w": 8,
           "d": 1,
           "l": 5,
-          "plus": 600,
-          "pts": 22
+          "plus": 640,
+          "pts": 25
         },
         {
           "rank": 6,
@@ -1162,8 +1162,8 @@
           "managerKey": "noah",
           "w": 7,
           "d": 0,
-          "l": 6,
-          "plus": 564,
+          "l": 7,
+          "plus": 594,
           "pts": 21
         },
         {
@@ -1173,31 +1173,31 @@
           "managerKey": "ostap",
           "w": 6,
           "d": 0,
-          "l": 7,
-          "plus": 546,
+          "l": 8,
+          "plus": 574,
           "pts": 18
         },
         {
           "rank": 8,
+          "team": "Mourinho’s Ego FT",
+          "manager": "Pat Takala",
+          "managerKey": "pat",
+          "w": 6,
+          "d": 0,
+          "l": 8,
+          "plus": 560,
+          "pts": 18
+        },
+        {
+          "rank": 9,
           "team": "Zacharias United",
           "manager": "Zac Collins",
           "managerKey": "zac",
           "w": 5,
           "d": 1,
-          "l": 7,
-          "plus": 462,
-          "pts": 16
-        },
-        {
-          "rank": 9,
-          "team": "Mourinho’s Ego FT",
-          "manager": "Pat Takala",
-          "managerKey": "pat",
-          "w": 5,
-          "d": 0,
           "l": 8,
-          "plus": 531,
-          "pts": 15
+          "plus": 501,
+          "pts": 16
         },
         {
           "rank": 10,
@@ -1206,8 +1206,8 @@
           "managerKey": "lu",
           "w": 5,
           "d": 0,
-          "l": 8,
-          "plus": 512,
+          "l": 9,
+          "plus": 529,
           "pts": 15
         },
         {
@@ -1217,8 +1217,8 @@
           "managerKey": "ibrahim",
           "w": 4,
           "d": 0,
-          "l": 9,
-          "plus": 493,
+          "l": 10,
+          "plus": 515,
           "pts": 12
         },
         {
@@ -1226,11 +1226,11 @@
           "team": "Muks Militia",
           "manager": "Muk P",
           "managerKey": "muk",
-          "w": 3,
+          "w": 4,
           "d": 0,
           "l": 10,
-          "plus": 423,
-          "pts": 9
+          "plus": 466,
+          "pts": 12
         }
       ],
       "isCurrent": true
@@ -1254,11 +1254,11 @@
       "lastPlace": 0,
       "rankSum": 36,
       "bestRank": 1,
-      "pointsForSum": 13757,
+      "pointsForSum": 13774,
       "pointsSum": 572,
       "wSum": 189,
       "dSum": 5,
-      "lSum": 119,
+      "lSum": 120,
       "avgRank": 4
     },
     {
@@ -1271,11 +1271,11 @@
       "lastPlace": 0,
       "rankSum": 38,
       "bestRank": 1,
-      "pointsForSum": 9508,
+      "pointsForSum": 9530,
       "pointsSum": 384,
       "wSum": 127,
       "dSum": 3,
-      "lSum": 110,
+      "lSum": 111,
       "avgRank": 5.4
     },
     {
@@ -1288,9 +1288,9 @@
       "lastPlace": 0,
       "rankSum": 46,
       "bestRank": 1,
-      "pointsForSum": 9558,
-      "pointsSum": 366,
-      "wSum": 120,
+      "pointsForSum": 9591,
+      "pointsSum": 369,
+      "wSum": 121,
       "dSum": 6,
       "lSum": 114,
       "avgRank": 6.6
@@ -1354,14 +1354,14 @@
       "top4": 4,
       "bottom3": 1,
       "lastPlace": 0,
-      "rankSum": 43,
+      "rankSum": 42,
       "bestRank": 2,
-      "pointsForSum": 13275,
-      "pointsSum": 505,
-      "wSum": 166,
+      "pointsForSum": 13339,
+      "pointsSum": 508,
+      "wSum": 167,
       "dSum": 7,
       "lSum": 140,
-      "avgRank": 4.8
+      "avgRank": 4.7
     },
     {
       "managerKey": "carmine",
@@ -1373,9 +1373,9 @@
       "lastPlace": 0,
       "rankSum": 5,
       "bestRank": null,
-      "pointsForSum": 600,
-      "pointsSum": 22,
-      "wSum": 7,
+      "pointsForSum": 640,
+      "pointsSum": 25,
+      "wSum": 8,
       "dSum": 1,
       "lSum": 5,
       "avgRank": 5
@@ -1390,11 +1390,11 @@
       "lastPlace": 0,
       "rankSum": 46,
       "bestRank": 3,
-      "pointsForSum": 12991,
+      "pointsForSum": 13022,
       "pointsSum": 494,
       "wSum": 163,
       "dSum": 5,
-      "lSum": 145,
+      "lSum": 146,
       "avgRank": 5.1
     },
     {
@@ -1405,14 +1405,14 @@
       "top4": 3,
       "bottom3": 0,
       "lastPlace": 0,
-      "rankSum": 41,
+      "rankSum": 42,
       "bestRank": 3,
-      "pointsForSum": 11436,
-      "pointsSum": 431,
-      "wSum": 141,
+      "pointsForSum": 11479,
+      "pointsSum": 434,
+      "wSum": 142,
       "dSum": 8,
       "lSum": 129,
-      "avgRank": 5.1
+      "avgRank": 5.3
     },
     {
       "managerKey": "nolan",
@@ -1441,11 +1441,11 @@
       "lastPlace": 0,
       "rankSum": 43,
       "bestRank": 4,
-      "pointsForSum": 9657,
+      "pointsForSum": 9685,
       "pointsSum": 381,
       "wSum": 124,
       "dSum": 9,
-      "lSum": 107,
+      "lSum": 108,
       "avgRank": 6.1
     },
     {
@@ -1456,14 +1456,14 @@
       "top4": 3,
       "bottom3": 2,
       "lastPlace": 2,
-      "rankSum": 51,
+      "rankSum": 50,
       "bestRank": 2,
-      "pointsForSum": 9913,
-      "pointsSum": 348,
-      "wSum": 113,
+      "pointsForSum": 9942,
+      "pointsSum": 351,
+      "wSum": 114,
       "dSum": 9,
       "lSum": 118,
-      "avgRank": 7.3
+      "avgRank": 7.1
     },
     {
       "managerKey": "krystian",
@@ -1500,23 +1500,6 @@
       "avgRank": 8
     },
     {
-      "managerKey": "zac",
-      "displayName": "Zac Collins",
-      "seasons": 1,
-      "titles": 0,
-      "top4": 0,
-      "bottom3": 0,
-      "lastPlace": 0,
-      "rankSum": 8,
-      "bestRank": null,
-      "pointsForSum": 462,
-      "pointsSum": 16,
-      "wSum": 5,
-      "dSum": 1,
-      "lSum": 7,
-      "avgRank": 8
-    },
-    {
       "managerKey": "muk",
       "displayName": "Marcus",
       "seasons": 6,
@@ -1526,9 +1509,9 @@
       "lastPlace": 0,
       "rankSum": 49,
       "bestRank": 2,
-      "pointsForSum": 7614,
-      "pointsSum": 280,
-      "wSum": 92,
+      "pointsForSum": 7657,
+      "pointsSum": 283,
+      "wSum": 93,
       "dSum": 4,
       "lSum": 106,
       "avgRank": 8.2
@@ -1560,12 +1543,29 @@
       "lastPlace": 2,
       "rankSum": 53,
       "bestRank": 6,
-      "pointsForSum": 7570,
+      "pointsForSum": 7600,
       "pointsSum": 243,
       "wSum": 79,
       "dSum": 6,
-      "lSum": 117,
+      "lSum": 118,
       "avgRank": 8.8
+    },
+    {
+      "managerKey": "zac",
+      "displayName": "Zac Collins",
+      "seasons": 1,
+      "titles": 0,
+      "top4": 0,
+      "bottom3": 0,
+      "lastPlace": 0,
+      "rankSum": 9,
+      "bestRank": null,
+      "pointsForSum": 501,
+      "pointsSum": 16,
+      "wSum": 5,
+      "dSum": 1,
+      "lSum": 8,
+      "avgRank": 9
     },
     {
       "managerKey": "alfonso",
@@ -1644,11 +1644,11 @@
       "top4": 3,
       "bottom3": 2,
       "lastPlace": 2,
-      "rankSum": 51,
+      "rankSum": 50,
       "bestRank": 2,
-      "pointsForSum": 9913,
-      "pointsSum": 348,
-      "wSum": 113,
+      "pointsForSum": 9942,
+      "pointsSum": 351,
+      "wSum": 114,
       "dSum": 9,
       "lSum": 118
     },
@@ -1662,11 +1662,11 @@
       "lastPlace": 2,
       "rankSum": 53,
       "bestRank": 6,
-      "pointsForSum": 7570,
+      "pointsForSum": 7600,
       "pointsSum": 243,
       "wSum": 79,
       "dSum": 6,
-      "lSum": 117
+      "lSum": 118
     },
     {
       "managerKey": "jonpaul",
@@ -1709,10 +1709,10 @@
       "titles": 4,
       "w": 189,
       "d": 5,
-      "l": 119,
-      "wlDiff": 70,
-      "winPct": 60.4,
-      "pointsFor": 13757,
+      "l": 120,
+      "wlDiff": 69,
+      "winPct": 60.2,
+      "pointsFor": 13774,
       "points": 572
     },
     {
@@ -1720,13 +1720,13 @@
       "displayName": "Anthony",
       "seasons": 9,
       "titles": 0,
-      "w": 166,
+      "w": 167,
       "d": 7,
       "l": 140,
-      "wlDiff": 26,
-      "winPct": 53,
-      "pointsFor": 13275,
-      "points": 505
+      "wlDiff": 27,
+      "winPct": 53.2,
+      "pointsFor": 13339,
+      "points": 508
     },
     {
       "managerKey": "marshall",
@@ -1735,10 +1735,10 @@
       "titles": 0,
       "w": 163,
       "d": 5,
-      "l": 145,
-      "wlDiff": 18,
-      "winPct": 52.1,
-      "pointsFor": 12991,
+      "l": 146,
+      "wlDiff": 17,
+      "winPct": 51.9,
+      "pointsFor": 13022,
       "points": 494
     },
     {
@@ -1746,13 +1746,13 @@
       "displayName": "Mitch",
       "seasons": 8,
       "titles": 0,
-      "w": 141,
+      "w": 142,
       "d": 8,
       "l": 129,
-      "wlDiff": 12,
-      "winPct": 50.7,
-      "pointsFor": 11436,
-      "points": 431
+      "wlDiff": 13,
+      "winPct": 50.9,
+      "pointsFor": 11479,
+      "points": 434
     },
     {
       "managerKey": "pasquale",
@@ -1774,10 +1774,10 @@
       "titles": 2,
       "w": 127,
       "d": 3,
-      "l": 110,
-      "wlDiff": 17,
-      "winPct": 52.9,
-      "pointsFor": 9508,
+      "l": 111,
+      "wlDiff": 16,
+      "winPct": 52.7,
+      "pointsFor": 9530,
       "points": 384
     },
     {
@@ -1787,10 +1787,10 @@
       "titles": 0,
       "w": 124,
       "d": 9,
-      "l": 107,
-      "wlDiff": 17,
-      "winPct": 51.7,
-      "pointsFor": 9657,
+      "l": 108,
+      "wlDiff": 16,
+      "winPct": 51.5,
+      "pointsFor": 9685,
       "points": 381
     },
     {
@@ -1798,26 +1798,26 @@
       "displayName": "David",
       "seasons": 7,
       "titles": 1,
-      "w": 120,
+      "w": 121,
       "d": 6,
       "l": 114,
-      "wlDiff": 6,
-      "winPct": 50,
-      "pointsFor": 9558,
-      "points": 366
+      "wlDiff": 7,
+      "winPct": 50.2,
+      "pointsFor": 9591,
+      "points": 369
     },
     {
       "managerKey": "pat",
       "displayName": "Patrick",
       "seasons": 7,
       "titles": 0,
-      "w": 113,
+      "w": 114,
       "d": 9,
       "l": 118,
-      "wlDiff": -5,
-      "winPct": 47.1,
-      "pointsFor": 9913,
-      "points": 348
+      "wlDiff": -4,
+      "winPct": 47.3,
+      "pointsFor": 9942,
+      "points": 351
     },
     {
       "managerKey": "mark",
@@ -1837,13 +1837,13 @@
       "displayName": "Marcus",
       "seasons": 6,
       "titles": 0,
-      "w": 92,
+      "w": 93,
       "d": 4,
       "l": 106,
-      "wlDiff": -14,
-      "winPct": 45.5,
-      "pointsFor": 7614,
-      "points": 280
+      "wlDiff": -13,
+      "winPct": 45.8,
+      "pointsFor": 7657,
+      "points": 283
     },
     {
       "managerKey": "noah",
@@ -1852,10 +1852,10 @@
       "titles": 0,
       "w": 79,
       "d": 6,
-      "l": 117,
-      "wlDiff": -38,
-      "winPct": 39.1,
-      "pointsFor": 7570,
+      "l": 118,
+      "wlDiff": -39,
+      "winPct": 38.9,
+      "pointsFor": 7600,
       "points": 243
     },
     {
@@ -1967,13 +1967,13 @@
       "displayName": "Carmine Francella",
       "seasons": 1,
       "titles": 0,
-      "w": 7,
+      "w": 8,
       "d": 1,
       "l": 5,
-      "wlDiff": 2,
-      "winPct": 53.8,
-      "pointsFor": 600,
-      "points": 22
+      "wlDiff": 3,
+      "winPct": 57.1,
+      "pointsFor": 640,
+      "points": 25
     },
     {
       "managerKey": "zac",
@@ -1982,10 +1982,10 @@
       "titles": 0,
       "w": 5,
       "d": 1,
-      "l": 7,
-      "wlDiff": -2,
-      "winPct": 38.5,
-      "pointsFor": 462,
+      "l": 8,
+      "wlDiff": -3,
+      "winPct": 35.7,
+      "pointsFor": 501,
       "points": 16
     }
   ],

@@ -83,6 +83,27 @@
       "elementId": 167,
       "playerName": "Delap",
       "fixtureId": 126
+    },
+    {
+      "gw": 14,
+      "managerId": 1947,
+      "elementId": 54,
+      "playerName": "Gomes",
+      "fixtureId": 131
+    },
+    {
+      "gw": 14,
+      "managerId": 10210,
+      "elementId": 628,
+      "playerName": "Barcola",
+      "fixtureId": 134
+    },
+    {
+      "gw": 14,
+      "managerId": 26227,
+      "elementId": 166,
+      "playerName": "N.Jackson",
+      "fixtureId": 131
     }
   ],
   "seasonTotals": [
@@ -112,11 +133,11 @@
     },
     {
       "managerId": 1947,
-      "count": 0
+      "count": 1
     },
     {
       "managerId": 10210,
-      "count": 1
+      "count": 2
     },
     {
       "managerId": 10375,
@@ -124,7 +145,7 @@
     },
     {
       "managerId": 26227,
-      "count": 1
+      "count": 2
     },
     {
       "managerId": 29975,

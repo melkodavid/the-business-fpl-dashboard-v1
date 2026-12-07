@@ -457,6 +457,56 @@
           "fixtureId": 126
         }
       ]
+    },
+    {
+      "gw": 14,
+      "topScore": {
+        "managerIds": [
+          10375
+        ],
+        "score": 64
+      },
+      "markOfTheWeek": {
+        "managerIds": [
+          1377
+        ],
+        "score": 17
+      },
+      "blowout": {
+        "title": "NEEN FC took Lu’s Rules FC **** behind the bushes",
+        "winnerId": 10375,
+        "loserId": 1377,
+        "margin": 47
+      },
+      "worstLineup": {
+        "managerIds": [
+          1857
+        ],
+        "benchPoints": 24
+      },
+      "fiftyNineClubInstances": [
+        {
+          "gw": 14,
+          "managerId": 1947,
+          "elementId": 54,
+          "playerName": "Gomes",
+          "fixtureId": 131
+        },
+        {
+          "gw": 14,
+          "managerId": 10210,
+          "elementId": 628,
+          "playerName": "Barcola",
+          "fixtureId": 134
+        },
+        {
+          "gw": 14,
+          "managerId": 26227,
+          "elementId": 166,
+          "playerName": "N.Jackson",
+          "fixtureId": 131
+        }
+      ]
     }
   ],
   "hallOfFame": {
@@ -474,15 +524,15 @@
         "count": 3
       },
       {
+        "managerId": 10375,
+        "count": 2
+      },
+      {
         "managerId": 26227,
         "count": 1
       },
       {
         "managerId": 1377,
-        "count": 1
-      },
-      {
-        "managerId": 10375,
         "count": 1
       },
       {
@@ -500,15 +550,15 @@
         "count": 3
       },
       {
+        "managerId": 1377,
+        "count": 2
+      },
+      {
         "managerId": 26227,
         "count": 2
       },
       {
         "managerId": 10375,
-        "count": 1
-      },
-      {
-        "managerId": 1377,
         "count": 1
       },
       {
@@ -523,7 +573,7 @@
     "blowout": [
       {
         "managerId": 10375,
-        "count": 4
+        "count": 5
       },
       {
         "managerId": 1501,
@@ -564,12 +614,12 @@
         "count": 4
       },
       {
-        "managerId": 99786,
+        "managerId": 1857,
         "count": 3
       },
       {
-        "managerId": 1857,
-        "count": 2
+        "managerId": 99786,
+        "count": 3
       },
       {
         "managerId": 1471,

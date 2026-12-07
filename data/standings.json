@@ -5,16 +5,16 @@
       "managerName": "i can fix him*",
       "shortName": "DM",
       "rank": 1,
-      "played": 13,
-      "won": 10,
+      "played": 14,
+      "won": 11,
       "drawn": 0,
       "lost": 3,
-      "pointsFor": 582,
-      "pointsAgainst": 511,
-      "total": 30,
+      "pointsFor": 615,
+      "pointsAgainst": 539,
+      "total": 33,
       "streak": {
         "type": "W",
-        "count": 4
+        "count": 5
       }
     },
     {
@@ -22,15 +22,32 @@
       "managerName": "🥶CPR🥶",
       "shortName": "MC",
       "rank": 2,
-      "played": 13,
+      "played": 14,
       "won": 9,
       "drawn": 0,
-      "lost": 4,
-      "pointsFor": 571,
-      "pointsAgainst": 518,
+      "lost": 5,
+      "pointsFor": 602,
+      "pointsAgainst": 558,
       "total": 27,
       "streak": {
         "type": "L",
+        "count": 2
+      }
+    },
+    {
+      "managerId": 10375,
+      "managerName": "NEEN FC",
+      "shortName": "AP",
+      "rank": 3,
+      "played": 14,
+      "won": 9,
+      "drawn": 0,
+      "lost": 5,
+      "pointsFor": 593,
+      "pointsAgainst": 483,
+      "total": 27,
+      "streak": {
+        "type": "W",
         "count": 1
       }
     },
@@ -38,34 +55,17 @@
       "managerId": 1947,
       "managerName": "FC General",
       "shortName": "MG",
-      "rank": 3,
-      "played": 13,
-      "won": 8,
+      "rank": 4,
+      "played": 14,
+      "won": 9,
       "drawn": 0,
       "lost": 5,
-      "pointsFor": 539,
-      "pointsAgainst": 488,
-      "total": 24,
+      "pointsFor": 582,
+      "pointsAgainst": 527,
+      "total": 27,
       "streak": {
         "type": "W",
-        "count": 1
-      }
-    },
-    {
-      "managerId": 10375,
-      "managerName": "NEEN FC",
-      "shortName": "AP",
-      "rank": 4,
-      "played": 13,
-      "won": 8,
-      "drawn": 0,
-      "lost": 5,
-      "pointsFor": 529,
-      "pointsAgainst": 466,
-      "total": 24,
-      "streak": {
-        "type": "L",
-        "count": 1
+        "count": 2
       }
     },
     {
@@ -73,15 +73,15 @@
       "managerName": "Set Piece Fc",
       "shortName": "CF",
       "rank": 5,
-      "played": 13,
-      "won": 7,
+      "played": 14,
+      "won": 8,
       "drawn": 1,
       "lost": 5,
-      "pointsFor": 600,
-      "pointsAgainst": 545,
-      "total": 22,
+      "pointsFor": 640,
+      "pointsAgainst": 576,
+      "total": 25,
       "streak": {
-        "type": "D",
+        "type": "W",
         "count": 1
       }
     },
@@ -90,16 +90,16 @@
       "managerName": "Pearl Street Pirates",
       "shortName": "NP",
       "rank": 6,
-      "played": 13,
+      "played": 14,
       "won": 7,
       "drawn": 0,
-      "lost": 6,
-      "pointsFor": 564,
-      "pointsAgainst": 550,
+      "lost": 7,
+      "pointsFor": 594,
+      "pointsAgainst": 593,
       "total": 21,
       "streak": {
         "type": "L",
-        "count": 2
+        "count": 3
       }
     },
     {
@@ -107,32 +107,15 @@
       "managerName": "Patso Ball Fc",
       "shortName": "OT",
       "rank": 7,
-      "played": 13,
+      "played": 14,
       "won": 6,
       "drawn": 0,
-      "lost": 7,
-      "pointsFor": 546,
-      "pointsAgainst": 561,
+      "lost": 8,
+      "pointsFor": 574,
+      "pointsAgainst": 594,
       "total": 18,
       "streak": {
-        "type": "W",
-        "count": 1
-      }
-    },
-    {
-      "managerId": 29975,
-      "managerName": "Zacharias United",
-      "shortName": "ZC",
-      "rank": 8,
-      "played": 13,
-      "won": 5,
-      "drawn": 1,
-      "lost": 7,
-      "pointsFor": 462,
-      "pointsAgainst": 513,
-      "total": 16,
-      "streak": {
-        "type": "D",
+        "type": "L",
         "count": 1
       }
     },
@@ -140,16 +123,33 @@
       "managerId": 26227,
       "managerName": "Mourinho’s Ego FT",
       "shortName": "PT",
-      "rank": 9,
-      "played": 13,
-      "won": 5,
+      "rank": 8,
+      "played": 14,
+      "won": 6,
       "drawn": 0,
       "lost": 8,
-      "pointsFor": 531,
-      "pointsAgainst": 522,
-      "total": 15,
+      "pointsFor": 560,
+      "pointsAgainst": 544,
+      "total": 18,
       "streak": {
         "type": "W",
+        "count": 2
+      }
+    },
+    {
+      "managerId": 29975,
+      "managerName": "Zacharias United",
+      "shortName": "ZC",
+      "rank": 9,
+      "played": 14,
+      "won": 5,
+      "drawn": 1,
+      "lost": 8,
+      "pointsFor": 501,
+      "pointsAgainst": 556,
+      "total": 16,
+      "streak": {
+        "type": "L",
         "count": 1
       }
     },
@@ -158,16 +158,16 @@
       "managerName": "Lu’s Rules FC ****",
       "shortName": "LP",
       "rank": 10,
-      "played": 13,
+      "played": 14,
       "won": 5,
       "drawn": 0,
-      "lost": 8,
-      "pointsFor": 512,
-      "pointsAgainst": 544,
+      "lost": 9,
+      "pointsFor": 529,
+      "pointsAgainst": 608,
       "total": 15,
       "streak": {
-        "type": "W",
-        "count": 2
+        "type": "L",
+        "count": 1
       }
     },
     {
@@ -175,16 +175,16 @@
       "managerName": "Syria FC**",
       "shortName": "IA",
       "rank": 11,
-      "played": 13,
+      "played": 14,
       "won": 4,
       "drawn": 0,
-      "lost": 9,
-      "pointsFor": 493,
-      "pointsAgainst": 559,
+      "lost": 10,
+      "pointsFor": 515,
+      "pointsAgainst": 588,
       "total": 12,
       "streak": {
         "type": "L",
-        "count": 4
+        "count": 5
       }
     },
     {
@@ -192,15 +192,15 @@
       "managerName": "Muks Militia",
       "shortName": "MP",
       "rank": 12,
-      "played": 13,
-      "won": 3,
+      "played": 14,
+      "won": 4,
       "drawn": 0,
       "lost": 10,
-      "pointsFor": 423,
-      "pointsAgainst": 575,
-      "total": 9,
+      "pointsFor": 466,
+      "pointsAgainst": 605,
+      "total": 12,
       "streak": {
-        "type": "L",
+        "type": "W",
         "count": 1
       }
     }

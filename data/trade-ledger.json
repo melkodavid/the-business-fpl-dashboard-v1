@@ -121,8 +121,8 @@
                 "playerName": "Elanga",
                 "position": "MID",
                 "acquiredGw": 13,
-                "gwsStarted": 1,
-                "points": 7
+                "gwsStarted": 2,
+                "points": 9
               }
             },
             {
@@ -156,7 +156,7 @@
             {
               "elementId": 366,
               "playerName": "Wirtz",
-              "points": 77
+              "points": 79
             },
             {
               "elementId": 455,
@@ -168,7 +168,7 @@
             {
               "elementId": 155,
               "playerName": "Enzo",
-              "points": 41,
+              "points": 44,
               "positionRipple": {
                 "elementId": 129,
                 "playerName": "Ayari",
@@ -192,9 +192,9 @@
               }
             }
           ],
-          "gained": 77,
-          "givenUp": 43,
-          "netValue": 34,
+          "gained": 79,
+          "givenUp": 46,
+          "netValue": 33,
           "resultImpact": [
             {
               "gw": 8,
@@ -222,7 +222,7 @@
             {
               "elementId": 155,
               "playerName": "Enzo",
-              "points": 41
+              "points": 44
             },
             {
               "elementId": 208,
@@ -234,7 +234,7 @@
             {
               "elementId": 366,
               "playerName": "Wirtz",
-              "points": 77,
+              "points": 79,
               "positionRipple": {
                 "elementId": 628,
                 "playerName": "Barcola",
@@ -253,14 +253,14 @@
                 "playerName": "Manzambi",
                 "position": "MID",
                 "acquiredGw": 6,
-                "gwsStarted": 8,
-                "points": 38
+                "gwsStarted": 9,
+                "points": 39
               }
             }
           ],
-          "gained": 43,
-          "givenUp": 77,
-          "netValue": -34,
+          "gained": 46,
+          "givenUp": 79,
+          "netValue": -33,
           "resultImpact": [
             {
               "gw": 2,
@@ -306,7 +306,7 @@
             {
               "elementId": 449,
               "playerName": "Hall",
-              "points": 60,
+              "points": 62,
               "positionRipple": {
                 "elementId": 258,
                 "playerName": "Castagne",
@@ -331,8 +331,8 @@
             }
           ],
           "gained": 3,
-          "givenUp": 75,
-          "netValue": -72,
+          "givenUp": 77,
+          "netValue": -74,
           "resultImpact": [
             {
               "gw": 7,
@@ -351,6 +351,15 @@
               "counterfactualScore": 38,
               "counterfactualResult": "W",
               "opponentScore": 35
+            },
+            {
+              "gw": 14,
+              "opponentId": 1947,
+              "actualScore": 39,
+              "actualResult": "L",
+              "counterfactualScore": 43,
+              "counterfactualResult": "D",
+              "opponentScore": 43
             }
           ]
         },
@@ -360,7 +369,7 @@
             {
               "elementId": 449,
               "playerName": "Hall",
-              "points": 60
+              "points": 62
             },
             {
               "elementId": 70,
@@ -396,9 +405,9 @@
               }
             }
           ],
-          "gained": 75,
+          "gained": 77,
           "givenUp": 3,
-          "netValue": 72,
+          "netValue": 74,
           "resultImpact": [
             {
               "gw": 7,
@@ -474,8 +483,8 @@
                 "playerName": "Janelt",
                 "position": "MID",
                 "acquiredGw": 4,
-                "gwsStarted": 9,
-                "points": 31
+                "gwsStarted": 10,
+                "points": 33
               }
             }
           ],
@@ -515,7 +524,7 @@
             {
               "elementId": 391,
               "playerName": "Gvardiol",
-              "points": 43
+              "points": 44
             },
             {
               "elementId": 244,
@@ -532,7 +541,7 @@
             {
               "elementId": 472,
               "playerName": "Murillo",
-              "points": 37,
+              "points": 48,
               "positionRipple": {
                 "elementId": 620,
                 "playerName": "Diouf",
@@ -545,7 +554,7 @@
             {
               "elementId": 67,
               "playerName": "Rayan",
-              "points": 34,
+              "points": 36,
               "positionRipple": {
                 "elementId": 628,
                 "playerName": "Barcola",
@@ -569,9 +578,9 @@
               }
             }
           ],
-          "gained": 43,
-          "givenUp": 77,
-          "netValue": -34,
+          "gained": 44,
+          "givenUp": 90,
+          "netValue": -46,
           "resultImpact": [
             {
               "gw": 9,
@@ -599,12 +608,12 @@
             {
               "elementId": 472,
               "playerName": "Murillo",
-              "points": 37
+              "points": 48
             },
             {
               "elementId": 67,
               "playerName": "Rayan",
-              "points": 34
+              "points": 36
             },
             {
               "elementId": 125,
@@ -616,14 +625,14 @@
             {
               "elementId": 391,
               "playerName": "Gvardiol",
-              "points": 43,
+              "points": 44,
               "positionRipple": {
                 "elementId": 555,
                 "playerName": "Silva",
                 "position": "DEF",
                 "acquiredGw": 3,
-                "gwsStarted": 10,
-                "points": 47
+                "gwsStarted": 11,
+                "points": 48
               }
             },
             {
@@ -646,9 +655,9 @@
               "positionRipple": null
             }
           ],
-          "gained": 77,
-          "givenUp": 43,
-          "netValue": 34,
+          "gained": 90,
+          "givenUp": 44,
+          "netValue": 46,
           "resultImpact": [
             {
               "gw": 7,
@@ -667,6 +676,15 @@
               "counterfactualScore": 42,
               "counterfactualResult": "W",
               "opponentScore": 41
+            },
+            {
+              "gw": 14,
+              "opponentId": 29975,
+              "actualScore": 43,
+              "actualResult": "W",
+              "counterfactualScore": 32,
+              "counterfactualResult": "L",
+              "opponentScore": 39
             }
           ]
         }
@@ -795,7 +813,7 @@
             {
               "elementId": 481,
               "playerName": "Anderson",
-              "points": 39,
+              "points": 40,
               "positionRipple": {
                 "elementId": 377,
                 "playerName": "Munoz",
@@ -820,8 +838,8 @@
             }
           ],
           "gained": 14,
-          "givenUp": 42,
-          "netValue": -28,
+          "givenUp": 43,
+          "netValue": -29,
           "resultImpact": []
         },
         {
@@ -835,7 +853,7 @@
             {
               "elementId": 481,
               "playerName": "Anderson",
-              "points": 39
+              "points": 40
             },
             {
               "elementId": 55,
@@ -884,9 +902,9 @@
               }
             }
           ],
-          "gained": 42,
+          "gained": 43,
           "givenUp": 14,
-          "netValue": 28,
+          "netValue": 29,
           "resultImpact": []
         }
       ]
@@ -901,12 +919,12 @@
             {
               "elementId": 8,
               "playerName": "Calafiori",
-              "points": 36
+              "points": 38
             },
             {
               "elementId": 390,
               "playerName": "Rúben",
-              "points": 20
+              "points": 24
             },
             {
               "elementId": 377,
@@ -916,7 +934,7 @@
             {
               "elementId": 26,
               "playerName": "Havertz",
-              "points": 33
+              "points": 35
             }
           ],
           "given": [
@@ -949,14 +967,14 @@
             {
               "elementId": 426,
               "playerName": "B.Fernandes",
-              "points": 25,
+              "points": 41,
               "positionRipple": {
                 "elementId": 98,
                 "playerName": "Janelt",
                 "position": "MID",
                 "acquiredGw": 4,
-                "gwsStarted": 9,
-                "points": 31
+                "gwsStarted": 10,
+                "points": 33
               }
             },
             {
@@ -973,9 +991,9 @@
               }
             }
           ],
-          "gained": 102,
-          "givenUp": 27,
-          "netValue": 75,
+          "gained": 110,
+          "givenUp": 43,
+          "netValue": 67,
           "resultImpact": [
             {
               "gw": 6,
@@ -1012,6 +1030,15 @@
               "counterfactualScore": 38,
               "counterfactualResult": "W",
               "opponentScore": 35
+            },
+            {
+              "gw": 14,
+              "opponentId": 1947,
+              "actualScore": 39,
+              "actualResult": "L",
+              "counterfactualScore": 56,
+              "counterfactualResult": "W",
+              "opponentScore": 43
             }
           ]
         },
@@ -1031,7 +1058,7 @@
             {
               "elementId": 426,
               "playerName": "B.Fernandes",
-              "points": 25
+              "points": 41
             },
             {
               "elementId": 347,
@@ -1043,7 +1070,7 @@
             {
               "elementId": 8,
               "playerName": "Calafiori",
-              "points": 36,
+              "points": 38,
               "positionRipple": {
                 "elementId": 580,
                 "playerName": "Araujo",
@@ -1056,7 +1083,7 @@
             {
               "elementId": 390,
               "playerName": "Rúben",
-              "points": 20,
+              "points": 24,
               "positionRipple": {
                 "elementId": 204,
                 "playerName": "Mitchell",
@@ -1082,7 +1109,7 @@
             {
               "elementId": 26,
               "playerName": "Havertz",
-              "points": 33,
+              "points": 35,
               "positionRipple": {
                 "elementId": 136,
                 "playerName": "Welbeck",
@@ -1093,9 +1120,9 @@
               }
             }
           ],
-          "gained": 27,
-          "givenUp": 102,
-          "netValue": -75,
+          "gained": 43,
+          "givenUp": 110,
+          "netValue": -67,
           "resultImpact": [
             {
               "gw": 6,
@@ -1138,7 +1165,7 @@
             {
               "elementId": 580,
               "playerName": "Araujo",
-              "points": 31
+              "points": 33
             },
             {
               "elementId": 432,
@@ -1150,7 +1177,7 @@
             {
               "elementId": 201,
               "playerName": "Muñoz",
-              "points": 20,
+              "points": 26,
               "positionRipple": {
                 "elementId": 200,
                 "playerName": "Lacroix",
@@ -1174,9 +1201,9 @@
               }
             }
           ],
-          "gained": 35,
-          "givenUp": 21,
-          "netValue": 14,
+          "gained": 37,
+          "givenUp": 27,
+          "netValue": 10,
           "resultImpact": [
             {
               "gw": 7,
@@ -1195,6 +1222,15 @@
               "counterfactualScore": 37,
               "counterfactualResult": "W",
               "opponentScore": 35
+            },
+            {
+              "gw": 14,
+              "opponentId": 1947,
+              "actualScore": 39,
+              "actualResult": "L",
+              "counterfactualScore": 43,
+              "counterfactualResult": "D",
+              "opponentScore": 43
             }
           ]
         },
@@ -1204,7 +1240,7 @@
             {
               "elementId": 201,
               "playerName": "Muñoz",
-              "points": 20
+              "points": 26
             },
             {
               "elementId": 429,
@@ -1216,7 +1252,7 @@
             {
               "elementId": 580,
               "playerName": "Araujo",
-              "points": 31,
+              "points": 33,
               "positionRipple": {
                 "elementId": 93,
                 "playerName": "Schuster",
@@ -1235,14 +1271,14 @@
                 "playerName": "Gomez",
                 "position": "MID",
                 "acquiredGw": 6,
-                "gwsStarted": 8,
-                "points": 35
+                "gwsStarted": 9,
+                "points": 38
               }
             }
           ],
-          "gained": 21,
-          "givenUp": 35,
-          "netValue": -14,
+          "gained": 27,
+          "givenUp": 37,
+          "netValue": -10,
           "resultImpact": []
         }
       ]
@@ -1257,7 +1293,7 @@
             {
               "elementId": 387,
               "playerName": "O'Reilly",
-              "points": 13
+              "points": 24
             },
             {
               "elementId": 161,
@@ -1269,7 +1305,7 @@
             {
               "elementId": 233,
               "playerName": "Mykolenko",
-              "points": 20,
+              "points": 21,
               "positionRipple": {
                 "elementId": 173,
                 "playerName": "Thomas",
@@ -1282,20 +1318,20 @@
             {
               "elementId": 556,
               "playerName": "M.Sangaré",
-              "points": 16,
+              "points": 18,
               "positionRipple": {
                 "elementId": 78,
                 "playerName": "Kroupi.Jr",
                 "position": "MID",
                 "acquiredGw": 6,
-                "gwsStarted": 4,
-                "points": 5
+                "gwsStarted": 5,
+                "points": 6
               }
             }
           ],
-          "gained": 13,
-          "givenUp": 36,
-          "netValue": -23,
+          "gained": 24,
+          "givenUp": 39,
+          "netValue": -15,
           "resultImpact": []
         },
         {
@@ -1304,19 +1340,19 @@
             {
               "elementId": 233,
               "playerName": "Mykolenko",
-              "points": 20
+              "points": 21
             },
             {
               "elementId": 556,
               "playerName": "M.Sangaré",
-              "points": 16
+              "points": 18
             }
           ],
           "given": [
             {
               "elementId": 387,
               "playerName": "O'Reilly",
-              "points": 13,
+              "points": 24,
               "positionRipple": {
                 "elementId": 204,
                 "playerName": "Mitchell",
@@ -1340,9 +1376,9 @@
               }
             }
           ],
-          "gained": 36,
-          "givenUp": 13,
-          "netValue": 23,
+          "gained": 39,
+          "givenUp": 24,
+          "netValue": 15,
           "resultImpact": [
             {
               "gw": 8,
@@ -1352,6 +1388,15 @@
               "counterfactualScore": 44,
               "counterfactualResult": "L",
               "opponentScore": 45
+            },
+            {
+              "gw": 14,
+              "opponentId": 26227,
+              "actualScore": 22,
+              "actualResult": "L",
+              "counterfactualScore": 33,
+              "counterfactualResult": "W",
+              "opponentScore": 29
             }
           ]
         }
@@ -1377,19 +1422,19 @@
             {
               "elementId": 15,
               "playerName": "Ødegaard",
-              "points": 28
+              "points": 30
             },
             {
               "elementId": 397,
               "playerName": "Semenyo",
-              "points": 2
+              "points": 5
             }
           ],
           "given": [
             {
               "elementId": 4,
               "playerName": "Gabriel",
-              "points": 43,
+              "points": 53,
               "positionRipple": {
                 "elementId": 10,
                 "playerName": "White",
@@ -1402,7 +1447,7 @@
             {
               "elementId": 445,
               "playerName": "Thiaw",
-              "points": 24,
+              "points": 26,
               "positionRipple": {
                 "elementId": 358,
                 "playerName": "Kerkez",
@@ -1415,14 +1460,14 @@
             {
               "elementId": 628,
               "playerName": "Barcola",
-              "points": 30,
+              "points": 28,
               "positionRipple": {
                 "elementId": 336,
                 "playerName": "Okafor",
                 "position": "MID",
                 "acquiredGw": 12,
-                "gwsStarted": 2,
-                "points": 5
+                "gwsStarted": 3,
+                "points": 6
               }
             },
             {
@@ -1432,9 +1477,9 @@
               "positionRipple": null
             }
           ],
-          "gained": 30,
-          "givenUp": 97,
-          "netValue": -67,
+          "gained": 35,
+          "givenUp": 107,
+          "netValue": -72,
           "resultImpact": [
             {
               "gw": 10,
@@ -1453,17 +1498,17 @@
             {
               "elementId": 4,
               "playerName": "Gabriel",
-              "points": 43
+              "points": 53
             },
             {
               "elementId": 445,
               "playerName": "Thiaw",
-              "points": 24
+              "points": 26
             },
             {
               "elementId": 628,
               "playerName": "Barcola",
-              "points": 30
+              "points": 28
             },
             {
               "elementId": 208,
@@ -1487,7 +1532,7 @@
             {
               "elementId": 15,
               "playerName": "Ødegaard",
-              "points": 28,
+              "points": 30,
               "positionRipple": {
                 "elementId": 47,
                 "playerName": "Kamara",
@@ -1500,13 +1545,13 @@
             {
               "elementId": 397,
               "playerName": "Semenyo",
-              "points": 2,
+              "points": 5,
               "positionRipple": null
             }
           ],
-          "gained": 97,
-          "givenUp": 30,
-          "netValue": 67,
+          "gained": 107,
+          "givenUp": 35,
+          "netValue": 72,
           "resultImpact": [
             {
               "gw": 8,
@@ -1536,33 +1581,33 @@
             {
               "elementId": 194,
               "playerName": "Thomas-Asante",
-              "points": 22
+              "points": 24
             }
           ],
           "given": [
             {
               "elementId": 338,
               "playerName": "Ampadu",
-              "points": 25,
+              "points": 27,
               "positionRipple": {
                 "elementId": 183,
                 "playerName": "Rudoni",
                 "position": "MID",
                 "acquiredGw": 8,
-                "gwsStarted": 6,
-                "points": 35
+                "gwsStarted": 7,
+                "points": 43
               }
             },
             {
               "elementId": 125,
               "playerName": "Georginio",
-              "points": 8,
+              "points": 10,
               "positionRipple": null
             }
           ],
-          "gained": 22,
-          "givenUp": 33,
-          "netValue": -11,
+          "gained": 24,
+          "givenUp": 37,
+          "netValue": -13,
           "resultImpact": []
         },
         {
@@ -1571,12 +1616,12 @@
             {
               "elementId": 338,
               "playerName": "Ampadu",
-              "points": 25
+              "points": 27
             },
             {
               "elementId": 125,
               "playerName": "Georginio",
-              "points": 8
+              "points": 10
             }
           ],
           "given": [
@@ -1596,13 +1641,13 @@
             {
               "elementId": 194,
               "playerName": "Thomas-Asante",
-              "points": 22,
+              "points": 24,
               "positionRipple": null
             }
           ],
-          "gained": 33,
-          "givenUp": 22,
-          "netValue": 11,
+          "gained": 37,
+          "givenUp": 24,
+          "netValue": 13,
           "resultImpact": []
         }
       ]
@@ -1635,8 +1680,8 @@
                 "playerName": "Pedro Porro",
                 "position": "DEF",
                 "acquiredGw": 9,
-                "gwsStarted": 4,
-                "points": 18
+                "gwsStarted": 5,
+                "points": 20
               }
             },
             {
@@ -1648,8 +1693,8 @@
                 "playerName": "Madueke",
                 "position": "MID",
                 "acquiredGw": 8,
-                "gwsStarted": 5,
-                "points": 24
+                "gwsStarted": 6,
+                "points": 26
               }
             }
           ],
@@ -1714,8 +1759,8 @@
                 "playerName": "Scott",
                 "position": "MID",
                 "acquiredGw": 8,
-                "gwsStarted": 2,
-                "points": 7
+                "gwsStarted": 3,
+                "points": 8
               }
             }
           ],
@@ -1736,12 +1781,12 @@
             {
               "elementId": 57,
               "playerName": "Petrović",
-              "points": 9
+              "points": 10
             },
             {
               "elementId": 332,
               "playerName": "Justin",
-              "points": 6
+              "points": 7
             },
             {
               "elementId": 214,
@@ -1753,7 +1798,7 @@
             {
               "elementId": 529,
               "playerName": "Roefs",
-              "points": 3,
+              "points": 12,
               "positionRipple": null
             },
             {
@@ -1765,27 +1810,27 @@
                 "playerName": "Matheus N.",
                 "position": "DEF",
                 "acquiredGw": 13,
-                "gwsStarted": 1,
-                "points": 9
+                "gwsStarted": 2,
+                "points": 11
               }
             },
             {
               "elementId": 237,
               "playerName": "Ndiaye",
-              "points": 7,
+              "points": 8,
               "positionRipple": {
                 "elementId": 336,
                 "playerName": "Okafor",
                 "position": "MID",
                 "acquiredGw": 12,
-                "gwsStarted": 2,
-                "points": 5
+                "gwsStarted": 3,
+                "points": 6
               }
             }
           ],
-          "gained": 15,
-          "givenUp": 10,
-          "netValue": 5,
+          "gained": 17,
+          "givenUp": 20,
+          "netValue": -3,
           "resultImpact": []
         },
         {
@@ -1794,7 +1839,7 @@
             {
               "elementId": 529,
               "playerName": "Roefs",
-              "points": 3
+              "points": 12
             },
             {
               "elementId": 502,
@@ -1804,20 +1849,20 @@
             {
               "elementId": 237,
               "playerName": "Ndiaye",
-              "points": 7
+              "points": 8
             }
           ],
           "given": [
             {
               "elementId": 57,
               "playerName": "Petrović",
-              "points": 9,
+              "points": 10,
               "positionRipple": null
             },
             {
               "elementId": 332,
               "playerName": "Justin",
-              "points": 6,
+              "points": 7,
               "positionRipple": {
                 "elementId": 586,
                 "playerName": "Mendy",
@@ -1841,9 +1886,9 @@
               }
             }
           ],
-          "gained": 10,
-          "givenUp": 15,
-          "netValue": -5,
+          "gained": 20,
+          "givenUp": 17,
+          "netValue": 3,
           "resultImpact": [
             {
               "gw": 13,
@@ -1868,30 +1913,30 @@
             {
               "elementId": 448,
               "playerName": "Burn",
-              "points": 0
+              "points": 1
             },
             {
               "elementId": 480,
               "playerName": "Gibbs-White",
-              "points": 0
+              "points": 3
             },
             {
               "elementId": 271,
               "playerName": "Muniz",
-              "points": 0
+              "points": 4
             }
           ],
           "given": [
             {
               "elementId": 504,
               "playerName": "Vuskovic",
-              "points": 0,
+              "points": 9,
               "positionRipple": null
             },
             {
               "elementId": 154,
               "playerName": "Palmer",
-              "points": 0,
+              "points": 5,
               "positionRipple": {
                 "elementId": 542,
                 "playerName": "E.Le Fée",
@@ -1908,9 +1953,9 @@
               "positionRipple": null
             }
           ],
-          "gained": 0,
-          "givenUp": 0,
-          "netValue": 0,
+          "gained": 8,
+          "givenUp": 14,
+          "netValue": -6,
           "resultImpact": []
         },
         {
@@ -1919,12 +1964,12 @@
             {
               "elementId": 504,
               "playerName": "Vuskovic",
-              "points": 0
+              "points": 9
             },
             {
               "elementId": 154,
               "playerName": "Palmer",
-              "points": 0
+              "points": 5
             },
             {
               "elementId": 492,
@@ -1936,39 +1981,39 @@
             {
               "elementId": 448,
               "playerName": "Burn",
-              "points": 0,
+              "points": 1,
               "positionRipple": {
                 "elementId": 232,
                 "playerName": "O'Brien",
                 "position": "DEF",
                 "acquiredGw": 14,
-                "gwsStarted": 0,
+                "gwsStarted": 1,
                 "points": 0
               }
             },
             {
               "elementId": 480,
               "playerName": "Gibbs-White",
-              "points": 0,
+              "points": 3,
               "positionRipple": {
                 "elementId": 129,
                 "playerName": "Ayari",
                 "position": "MID",
                 "acquiredGw": 14,
-                "gwsStarted": 0,
-                "points": 0
+                "gwsStarted": 1,
+                "points": 3
               }
             },
             {
               "elementId": 271,
               "playerName": "Muniz",
-              "points": 0,
+              "points": 4,
               "positionRipple": null
             }
           ],
-          "gained": 0,
-          "givenUp": 0,
-          "netValue": 0,
+          "gained": 14,
+          "givenUp": 8,
+          "netValue": 6,
           "resultImpact": []
         }
       ]
@@ -1978,37 +2023,37 @@
     {
       "managerId": 10210,
       "managerName": "Syria FC**",
-      "netTradeValue": 90
+      "netTradeValue": 87
     },
     {
       "managerId": 1501,
       "managerName": "Set Piece Fc",
-      "netTradeValue": 67
-    },
-    {
-      "managerId": 29975,
-      "managerName": "Zacharias United",
-      "netTradeValue": 36
+      "netTradeValue": 83
     },
     {
       "managerId": 1857,
       "managerName": "i can fix him*",
-      "netTradeValue": 27
+      "netTradeValue": 35
     },
     {
       "managerId": 1947,
       "managerName": "FC General",
-      "netTradeValue": 23
+      "netTradeValue": 33
     },
     {
-      "managerId": 1471,
-      "managerName": "🥶CPR🥶",
-      "netTradeValue": 13
+      "managerId": 29975,
+      "managerName": "Zacharias United",
+      "netTradeValue": 22
     },
     {
       "managerId": 1425,
       "managerName": "Pearl Street Pirates",
-      "netTradeValue": 11
+      "netTradeValue": 13
+    },
+    {
+      "managerId": 1471,
+      "managerName": "🥶CPR🥶",
+      "netTradeValue": 7
     },
     {
       "managerId": 10375,
@@ -2026,86 +2071,34 @@
       "netTradeValue": 0
     },
     {
-      "managerId": 1377,
-      "managerName": "Lu’s Rules FC ****",
-      "netTradeValue": -133
-    },
-    {
       "managerId": 1530,
       "managerName": "Muks Militia",
-      "netTradeValue": -134
+      "netTradeValue": -123
+    },
+    {
+      "managerId": 1377,
+      "managerName": "Lu’s Rules FC ****",
+      "netTradeValue": -157
     }
   ],
   "seasonImpact": [
-    {
-      "managerId": 10210,
-      "managerName": "Syria FC**",
-      "tradeCount": 2,
-      "actual": {
-        "w": 4,
-        "d": 0,
-        "l": 9
-      },
-      "withoutTrades": {
-        "w": 3,
-        "d": 0,
-        "l": 10
-      },
-      "winsDelta": 1,
-      "lossesDelta": -1,
-      "pointsDelta": 3,
-      "flips": [
-        {
-          "gw": 8,
-          "opponentId": 1425,
-          "actualResult": "W",
-          "actualScore": 48,
-          "counterfactualResult": "L",
-          "counterfactualScore": 24,
-          "opponentScore": 45,
-          "tradeIds": [
-            324494,
-            338369
-          ]
-        }
-      ]
-    },
-    {
-      "managerId": 1471,
-      "managerName": "🥶CPR🥶",
-      "tradeCount": 2,
-      "actual": {
-        "w": 9,
-        "d": 0,
-        "l": 4
-      },
-      "withoutTrades": {
-        "w": 9,
-        "d": 0,
-        "l": 4
-      },
-      "winsDelta": 0,
-      "lossesDelta": 0,
-      "pointsDelta": 0,
-      "flips": []
-    },
     {
       "managerId": 1947,
       "managerName": "FC General",
       "tradeCount": 2,
       "actual": {
-        "w": 8,
+        "w": 9,
         "d": 0,
         "l": 5
       },
       "withoutTrades": {
         "w": 8,
         "d": 0,
-        "l": 5
+        "l": 6
       },
-      "winsDelta": 0,
-      "lossesDelta": 0,
-      "pointsDelta": 0,
+      "winsDelta": 1,
+      "lossesDelta": -1,
+      "pointsDelta": 3,
       "flips": [
         {
           "gw": 7,
@@ -2131,6 +2124,65 @@
             155857,
             372907
           ]
+        },
+        {
+          "gw": 14,
+          "opponentId": 29975,
+          "actualResult": "W",
+          "actualScore": 43,
+          "counterfactualResult": "L",
+          "counterfactualScore": 34,
+          "opponentScore": 39,
+          "tradeIds": [
+            155857,
+            372907
+          ]
+        }
+      ]
+    },
+    {
+      "managerId": 10210,
+      "managerName": "Syria FC**",
+      "tradeCount": 2,
+      "actual": {
+        "w": 4,
+        "d": 0,
+        "l": 10
+      },
+      "withoutTrades": {
+        "w": 4,
+        "d": 0,
+        "l": 10
+      },
+      "winsDelta": 0,
+      "lossesDelta": 0,
+      "pointsDelta": 0,
+      "flips": [
+        {
+          "gw": 8,
+          "opponentId": 1425,
+          "actualResult": "W",
+          "actualScore": 48,
+          "counterfactualResult": "L",
+          "counterfactualScore": 24,
+          "opponentScore": 45,
+          "tradeIds": [
+            324494,
+            338369
+          ]
+        },
+        {
+          "gw": 14,
+          "opponentId": 26227,
+          "actualResult": "L",
+          "actualScore": 22,
+          "counterfactualResult": "W",
+          "counterfactualScore": 35,
+          "opponentScore": 29,
+          "tradeIds": [
+            324494,
+            338369
+          ]
         }
       ]
     },
@@ -2141,12 +2193,12 @@
       "actual": {
         "w": 7,
         "d": 0,
-        "l": 6
+        "l": 7
       },
       "withoutTrades": {
         "w": 7,
         "d": 0,
-        "l": 6
+        "l": 7
       },
       "winsDelta": 0,
       "lossesDelta": 0,
@@ -2158,12 +2210,12 @@
       "managerName": "NEEN FC",
       "tradeCount": 0,
       "actual": {
-        "w": 8,
+        "w": 9,
         "d": 0,
         "l": 5
       },
       "withoutTrades": {
-        "w": 8,
+        "w": 9,
         "d": 0,
         "l": 5
       },
@@ -2177,12 +2229,12 @@
       "managerName": "Mourinho’s Ego FT",
       "tradeCount": 0,
       "actual": {
-        "w": 5,
+        "w": 6,
         "d": 0,
         "l": 8
       },
       "withoutTrades": {
-        "w": 5,
+        "w": 6,
         "d": 0,
         "l": 8
       },
@@ -2198,17 +2250,144 @@
       "actual": {
         "w": 6,
         "d": 0,
-        "l": 7
+        "l": 8
       },
       "withoutTrades": {
         "w": 6,
         "d": 0,
-        "l": 7
+        "l": 8
       },
       "winsDelta": 0,
       "lossesDelta": 0,
       "pointsDelta": 0,
       "flips": []
+    },
+    {
+      "managerId": 1471,
+      "managerName": "🥶CPR🥶",
+      "tradeCount": 2,
+      "actual": {
+        "w": 9,
+        "d": 0,
+        "l": 5
+      },
+      "withoutTrades": {
+        "w": 9,
+        "d": 1,
+        "l": 4
+      },
+      "winsDelta": 0,
+      "lossesDelta": 1,
+      "pointsDelta": -1,
+      "flips": [
+        {
+          "gw": 14,
+          "opponentId": 1501,
+          "actualResult": "L",
+          "actualScore": 31,
+          "counterfactualResult": "D",
+          "counterfactualScore": 40,
+          "opponentScore": 40,
+          "tradeIds": [
+            36281,
+            496477
+          ]
+        }
+      ]
+    },
+    {
+      "managerId": 1501,
+      "managerName": "Set Piece Fc",
+      "tradeCount": 3,
+      "actual": {
+        "w": 8,
+        "d": 1,
+        "l": 5
+      },
+      "withoutTrades": {
+        "w": 9,
+        "d": 0,
+        "l": 5
+      },
+      "winsDelta": -1,
+      "lossesDelta": 0,
+      "pointsDelta": -2,
+      "flips": [
+        {
+          "gw": 7,
+          "opponentId": 1947,
+          "actualResult": "L",
+          "actualScore": 34,
+          "counterfactualResult": "W",
+          "counterfactualScore": 38,
+          "opponentScore": 35,
+          "tradeIds": [
+            48518
+          ]
+        },
+        {
+          "gw": 13,
+          "opponentId": 29975,
+          "actualResult": "D",
+          "actualScore": 35,
+          "counterfactualResult": "W",
+          "counterfactualScore": 41,
+          "opponentScore": 35,
+          "tradeIds": [
+            48518,
+            467158
+          ]
+        },
+        {
+          "gw": 14,
+          "opponentId": 1471,
+          "actualResult": "W",
+          "actualScore": 40,
+          "counterfactualResult": "L",
+          "counterfactualScore": 30,
+          "opponentScore": 31,
+          "tradeIds": [
+            48518,
+            467158,
+            496477
+          ]
+        }
+      ]
+    },
+    {
+      "managerId": 1857,
+      "managerName": "i can fix him*",
+      "tradeCount": 4,
+      "actual": {
+        "w": 11,
+        "d": 0,
+        "l": 3
+      },
+      "withoutTrades": {
+        "w": 12,
+        "d": 0,
+        "l": 2
+      },
+      "winsDelta": -1,
+      "lossesDelta": 1,
+      "pointsDelta": -3,
+      "flips": [
+        {
+          "gw": 9,
+          "opponentId": 1947,
+          "actualResult": "L",
+          "actualScore": 30,
+          "counterfactualResult": "W",
+          "counterfactualScore": 50,
+          "opponentScore": 44,
+          "tradeIds": [
+            36917,
+            175698,
+            324494,
+            375593
+          ]
+        }
+      ]
     },
     {
       "managerId": 29975,
@@ -2217,16 +2396,16 @@
       "actual": {
         "w": 5,
         "d": 1,
-        "l": 7
+        "l": 8
       },
       "withoutTrades": {
-        "w": 6,
+        "w": 7,
         "d": 0,
         "l": 7
       },
-      "winsDelta": -1,
-      "lossesDelta": 0,
-      "pointsDelta": -2,
+      "winsDelta": -2,
+      "lossesDelta": 1,
+      "pointsDelta": -5,
       "flips": [
         {
           "gw": 5,
@@ -2275,85 +2454,22 @@
             293087,
             375593
           ]
-        }
-      ]
-    },
-    {
-      "managerId": 1857,
-      "managerName": "i can fix him*",
-      "tradeCount": 4,
-      "actual": {
-        "w": 10,
-        "d": 0,
-        "l": 3
-      },
-      "withoutTrades": {
-        "w": 11,
-        "d": 0,
-        "l": 2
-      },
-      "winsDelta": -1,
-      "lossesDelta": 1,
-      "pointsDelta": -3,
-      "flips": [
-        {
-          "gw": 9,
-          "opponentId": 1947,
-          "actualResult": "L",
-          "actualScore": 30,
-          "counterfactualResult": "W",
-          "counterfactualScore": 50,
-          "opponentScore": 44,
-          "tradeIds": [
-            36917,
-            175698,
-            324494,
-            375593
-          ]
-        }
-      ]
-    },
-    {
-      "managerId": 1501,
-      "managerName": "Set Piece Fc",
-      "tradeCount": 3,
-      "actual": {
-        "w": 7,
-        "d": 1,
-        "l": 5
-      },
-      "withoutTrades": {
-        "w": 9,
-        "d": 0,
-        "l": 4
-      },
-      "winsDelta": -2,
-      "lossesDelta": 1,
-      "pointsDelta": -5,
-      "flips": [
-        {
-          "gw": 7,
-          "opponentId": 1947,
-          "actualResult": "L",
-          "actualScore": 34,
-          "counterfactualResult": "W",
-          "counterfactualScore": 38,
-          "opponentScore": 35,
-          "tradeIds": [
-            48518
-          ]
         },
         {
-          "gw": 13,
-          "opponentId": 29975,
-          "actualResult": "D",
-          "actualScore": 35,
+          "gw": 14,
+          "opponentId": 1947,
+          "actualResult": "L",
+          "actualScore": 39,
           "counterfactualResult": "W",
-          "counterfactualScore": 41,
-          "opponentScore": 35,
+          "counterfactualScore": 66,
+          "opponentScore": 43,
           "tradeIds": [
             48518,
-            467158
+            155002,
+            167473,
+            232186,
+            293087,
+            375593
           ]
         }
       ]
@@ -2365,12 +2481,12 @@
       "actual": {
         "w": 5,
         "d": 0,
-        "l": 8
+        "l": 9
       },
       "withoutTrades": {
         "w": 10,
         "d": 1,
-        "l": 2
+        "l": 3
       },
       "winsDelta": -5,
       "lossesDelta": 6,
@@ -2468,12 +2584,12 @@
       "managerName": "Muks Militia",
       "tradeCount": 5,
       "actual": {
-        "w": 3,
+        "w": 4,
         "d": 0,
         "l": 10
       },
       "withoutTrades": {
-        "w": 8,
+        "w": 9,
         "d": 1,
         "l": 4
       },
