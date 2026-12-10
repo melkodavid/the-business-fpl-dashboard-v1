@@ -125,10 +125,10 @@
       "importance": 0.67,
       "tag": "Midtable Clash",
       "odds": {
-        "homeWinPct": 74,
+        "homeWinPct": 73,
         "drawPct": 2,
-        "awayWinPct": 24,
-        "homeExpected": 46.4,
+        "awayWinPct": 25,
+        "homeExpected": 45.6,
         "awayExpected": 36.9,
         "homeSoFar": null,
         "awaySoFar": null
@@ -1098,7 +1098,7 @@
     },
     "1947": {
       "formation": "3-5-2",
-      "expected": 46.4,
+      "expected": 45.6,
       "captainId": 183,
       "locked": false,
       "xi": [
@@ -1136,7 +1136,7 @@
           "type": 2,
           "team": "Liverpool",
           "teamId": 14,
-          "ep": 3.2
+          "ep": 2.4
         },
         {
           "id": 183,
