@@ -81,10 +81,10 @@
       "importance": 1.93,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 54,
+        "homeWinPct": 61,
         "drawPct": 3,
-        "awayWinPct": 43,
-        "homeExpected": 47.1,
+        "awayWinPct": 36,
+        "homeExpected": 49.6,
         "awayExpected": 45.2,
         "homeSoFar": null,
         "awaySoFar": null
@@ -953,7 +953,7 @@
     },
     "1857": {
       "formation": "4-3-3",
-      "expected": 47.1,
+      "expected": 49.6,
       "captainId": 366,
       "locked": false,
       "xi": [
@@ -965,6 +965,15 @@
           "team": "Newcastle",
           "teamId": 17,
           "ep": 4
+        },
+        {
+          "id": 539,
+          "name": "O'Nien",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Sunderland",
+          "teamId": 20,
+          "ep": 5
         },
         {
           "id": 387,
@@ -992,15 +1001,6 @@
           "team": "Nott'm Forest",
           "teamId": 18,
           "ep": 2.8
-        },
-        {
-          "id": 119,
-          "name": "Costinha",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Brighton",
-          "teamId": 5,
-          "ep": 2.5
         },
         {
           "id": 366,
@@ -1068,13 +1068,13 @@
           "ep": 3.8
         },
         {
-          "id": 36,
-          "name": "Maatsen",
+          "id": 119,
+          "name": "Costinha",
           "pos": "DEF",
           "type": 2,
-          "team": "Aston Villa",
-          "teamId": 2,
-          "ep": 2
+          "team": "Brighton",
+          "teamId": 5,
+          "ep": 2.5
         },
         {
           "id": 69,
