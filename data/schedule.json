@@ -15,12 +15,12 @@
       "importance": 3.51,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 92,
-        "drawPct": 3,
-        "awayWinPct": 5,
-        "homeExpected": 60.1,
+        "homeWinPct": 99,
+        "drawPct": 1,
+        "awayWinPct": 0,
+        "homeExpected": 63.8,
         "awayExpected": 54,
-        "homeSoFar": 58,
+        "homeSoFar": 62,
         "awaySoFar": 54
       }
     },
@@ -37,10 +37,10 @@
       "importance": 3.46,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 26,
+        "homeWinPct": 25,
         "drawPct": 5,
-        "awayWinPct": 69,
-        "homeExpected": 30.8,
+        "awayWinPct": 70,
+        "homeExpected": 30.6,
         "awayExpected": 34.6,
         "homeSoFar": 30,
         "awaySoFar": 18
@@ -59,10 +59,10 @@
       "importance": 2.24,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 5,
-        "drawPct": 2,
-        "awayWinPct": 93,
-        "homeExpected": 27.5,
+        "homeWinPct": 3,
+        "drawPct": 1,
+        "awayWinPct": 96,
+        "homeExpected": 26,
         "awayExpected": 39.6,
         "homeSoFar": 10,
         "awaySoFar": 33
@@ -125,13 +125,13 @@
       "importance": 0.67,
       "tag": "Midtable Clash",
       "odds": {
-        "homeWinPct": 5,
-        "drawPct": 2,
-        "awayWinPct": 93,
-        "homeExpected": 30,
-        "awayExpected": 38.5,
+        "homeWinPct": 0,
+        "drawPct": 0,
+        "awayWinPct": 100,
+        "homeExpected": 28.6,
+        "awayExpected": 42.1,
         "homeSoFar": 23,
-        "awaySoFar": 34
+        "awaySoFar": 38
       }
     }
   ],
@@ -167,7 +167,7 @@
   "lineups": {
     "1377": {
       "formation": "4-5-1",
-      "expected": 38,
+      "expected": 38.8,
       "captainId": 155,
       "locked": true,
       "xi": [
@@ -241,7 +241,7 @@
           "type": 3,
           "team": "Aston Villa",
           "teamId": 2,
-          "ep": 4.2
+          "ep": 5
         },
         {
           "id": 567,
@@ -1466,13 +1466,13 @@
           "type": 3,
           "team": "Aston Villa",
           "teamId": 2,
-          "ep": 1.8
+          "ep": 2
         }
       ]
     },
     "26227": {
       "formation": "5-3-2",
-      "expected": 36.4,
+      "expected": 37.2,
       "captainId": 156,
       "locked": true,
       "xi": [
@@ -1564,7 +1564,7 @@
           "type": 4,
           "team": "Aston Villa",
           "teamId": 2,
-          "ep": 3
+          "ep": 3.8
         },
         {
           "id": 401,
