@@ -1166,8 +1166,11 @@
           "key": "pl144",
           "home": 8,
           "away": 16,
-          "score": null,
-          "result": null
+          "score": [
+            2,
+            1
+          ],
+          "result": "H"
         },
         {
           "key": "pl146",
@@ -1330,12 +1333,12 @@
     {
       "personKey": "david",
       "managerId": 1857,
-      "played": 68,
+      "played": 69,
       "correct": 24,
       "weeks": 7,
       "bestWeek": 6,
       "perfectWeeks": 0,
-      "streak": 1,
+      "streak": 0,
       "bestStreak": 3,
       "boldCalls": 10,
       "boldHits": 3,
@@ -1366,10 +1369,10 @@
         },
         "15": {
           "correct": 2,
-          "total": 8
+          "total": 9
         }
       },
-      "pct": 35.3,
+      "pct": 34.8,
       "rank": 5
     }
   ]

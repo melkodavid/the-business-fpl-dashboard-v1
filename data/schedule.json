@@ -8,8 +8,8 @@
       "awayManagerId": 1471,
       "homeRank": 10,
       "awayRank": 2,
-      "homePoints": 21,
-      "awayPoints": 37,
+      "homePoints": 61,
+      "awayPoints": 54,
       "started": true,
       "finished": false,
       "importance": 3.51,
@@ -30,8 +30,8 @@
       "awayManagerId": 10375,
       "homeRank": 11,
       "awayRank": 3,
-      "homePoints": 22,
-      "awayPoints": 8,
+      "homePoints": 34,
+      "awayPoints": 18,
       "started": true,
       "finished": false,
       "importance": 3.46,
@@ -52,20 +52,20 @@
       "awayManagerId": 99786,
       "homeRank": 12,
       "awayRank": 7,
-      "homePoints": 7,
-      "awayPoints": 19,
+      "homePoints": 29,
+      "awayPoints": 39,
       "started": true,
       "finished": false,
       "importance": 2.24,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 4,
-        "drawPct": 2,
-        "awayWinPct": 94,
-        "homeExpected": 32.2,
-        "awayExpected": 40.6,
-        "homeSoFar": 27,
-        "awaySoFar": 35
+        "homeWinPct": 0,
+        "drawPct": 0,
+        "awayWinPct": 100,
+        "homeExpected": 30.8,
+        "awayExpected": 44,
+        "homeSoFar": 29,
+        "awaySoFar": 39
       }
     },
     {
@@ -74,18 +74,18 @@
       "awayManagerId": 29975,
       "homeRank": 1,
       "awayRank": 9,
-      "homePoints": 29,
-      "awayPoints": 17,
+      "homePoints": 43,
+      "awayPoints": 48,
       "started": true,
       "finished": false,
       "importance": 1.93,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 1,
+        "homeWinPct": 2,
         "drawPct": 1,
-        "awayWinPct": 98,
+        "awayWinPct": 97,
         "homeExpected": 45.2,
-        "awayExpected": 56.7,
+        "awayExpected": 54.8,
         "homeSoFar": 43,
         "awaySoFar": 48
       }
@@ -96,8 +96,8 @@
       "awayManagerId": 1425,
       "homeRank": 5,
       "awayRank": 6,
-      "homePoints": 36,
-      "awayPoints": 19,
+      "homePoints": 47,
+      "awayPoints": 22,
       "started": true,
       "finished": false,
       "importance": 1.17,
@@ -107,7 +107,7 @@
         "drawPct": 0,
         "awayWinPct": 0,
         "homeExpected": 50.8,
-        "awayExpected": 30.5,
+        "awayExpected": 29.4,
         "homeSoFar": 47,
         "awaySoFar": 22
       }
@@ -118,8 +118,8 @@
       "awayManagerId": 26227,
       "homeRank": 4,
       "awayRank": 8,
-      "homePoints": 2,
-      "awayPoints": 21,
+      "homePoints": 27,
+      "awayPoints": 51,
       "started": true,
       "finished": false,
       "importance": 0.67,
@@ -128,10 +128,10 @@
         "homeWinPct": 0,
         "drawPct": 0,
         "awayWinPct": 100,
-        "homeExpected": 31.7,
-        "awayExpected": 52.8,
-        "homeSoFar": 31,
-        "awaySoFar": 51
+        "homeExpected": 27,
+        "awayExpected": 54.8,
+        "homeSoFar": 27,
+        "awaySoFar": 53
       }
     }
   ],
@@ -424,7 +424,7 @@
           "type": 1,
           "team": "Crystal Palace",
           "teamId": 8,
-          "ep": 1.8
+          "ep": 2.4
         },
         {
           "id": 330,
@@ -747,7 +747,7 @@
     },
     "1530": {
       "formation": "4-4-2",
-      "expected": 39.2,
+      "expected": 40.2,
       "captainId": 95,
       "locked": true,
       "xi": [
@@ -806,6 +806,15 @@
           "ep": 7
         },
         {
+          "id": 211,
+          "name": "Yeremy",
+          "pos": "MID",
+          "type": 3,
+          "team": "Crystal Palace",
+          "teamId": 8,
+          "ep": 6
+        },
+        {
           "id": 52,
           "name": "Alysson",
           "pos": "MID",
@@ -815,22 +824,13 @@
           "ep": 6
         },
         {
-          "id": 211,
-          "name": "Yeremy",
-          "pos": "MID",
-          "type": 3,
-          "team": "Crystal Palace",
-          "teamId": 8,
-          "ep": 5.4
-        },
-        {
           "id": 426,
           "name": "B.Fernandes",
           "pos": "MID",
           "type": 3,
           "team": "Man Utd",
           "teamId": 16,
-          "ep": 4.8
+          "ep": 5.2
         },
         {
           "id": 582,
@@ -1037,7 +1037,7 @@
     },
     "1947": {
       "formation": "4-4-2",
-      "expected": 39.9,
+      "expected": 40.1,
       "captainId": 183,
       "locked": true,
       "xi": [
@@ -1075,7 +1075,7 @@
           "type": 2,
           "team": "Crystal Palace",
           "teamId": 8,
-          "ep": 2
+          "ep": 2.2
         },
         {
           "id": 356,
@@ -1472,7 +1472,7 @@
     },
     "26227": {
       "formation": "5-3-2",
-      "expected": 39.8,
+      "expected": 40.2,
       "captainId": 156,
       "locked": true,
       "xi": [
@@ -1504,21 +1504,21 @@
           "ep": 4.8
         },
         {
-          "id": 64,
-          "name": "Smith",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Bournemouth",
-          "teamId": 3,
-          "ep": 3.2
-        },
-        {
           "id": 230,
           "name": "Branthwaite",
           "pos": "DEF",
           "type": 2,
           "team": "Everton",
           "teamId": 9,
+          "ep": 3.6
+        },
+        {
+          "id": 64,
+          "name": "Smith",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Bournemouth",
+          "teamId": 3,
           "ep": 3.2
         },
         {
@@ -1617,7 +1617,7 @@
     },
     "29975": {
       "formation": "4-4-2",
-      "expected": 43.2,
+      "expected": 44.2,
       "captainId": 223,
       "locked": true,
       "xi": [
@@ -1709,7 +1709,7 @@
           "type": 4,
           "team": "Crystal Palace",
           "teamId": 8,
-          "ep": 5.6
+          "ep": 6.6
         },
         {
           "id": 26,
@@ -1762,7 +1762,7 @@
     },
     "99786": {
       "formation": "3-5-2",
-      "expected": 38.8,
+      "expected": 39.8,
       "captainId": 453,
       "locked": true,
       "xi": [
@@ -1830,6 +1830,15 @@
           "ep": 5
         },
         {
+          "id": 427,
+          "name": "Mbeumo",
+          "pos": "MID",
+          "type": 3,
+          "team": "Man Utd",
+          "teamId": 16,
+          "ep": 2.8
+        },
+        {
           "id": 13,
           "name": "Rice",
           "pos": "MID",
@@ -1837,15 +1846,6 @@
           "team": "Arsenal",
           "teamId": 1,
           "ep": 2.6
-        },
-        {
-          "id": 427,
-          "name": "Mbeumo",
-          "pos": "MID",
-          "type": 3,
-          "team": "Man Utd",
-          "teamId": 16,
-          "ep": 1.8
         },
         {
           "id": 138,
