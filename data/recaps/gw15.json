@@ -1,0 +1,88 @@
+{
+  "gw": 15,
+  "headline": {
+    "type": "trade-ex-factor",
+    "personKeys": [
+      "muk",
+      "ostap"
+    ],
+    "text": "The Ex Factor: Anthony drops 10 against Muk P, the manager who let them go.",
+    "facts": {
+      "oldManagerId": 1530,
+      "opponentId": 99786,
+      "elementId": 105,
+      "playerName": "Anthony",
+      "points": 10
+    },
+    "gw": 15
+  },
+  "secondaries": [
+    {
+      "type": "trade-waiver-outscores-r1",
+      "personKeys": [
+        "anthony"
+      ],
+      "text": "A waiver-wire pickup just out-produced the entire first round: Ajayi, 9 points, Anthony Palladino.",
+      "facts": {
+        "managerId": 10375,
+        "elementId": 279,
+        "playerName": "Ajayi",
+        "points": 9,
+        "bestRound1": 7
+      },
+      "gw": 15
+    },
+    {
+      "type": "trade-waiver-outscores-r1",
+      "personKeys": [
+        "ibrahim"
+      ],
+      "text": "Abe's waiver pickup Lewis-Potter (9 pts) outscored every round-1 draft pick this week.",
+      "facts": {
+        "managerId": 10210,
+        "elementId": 86,
+        "playerName": "Lewis-Potter",
+        "points": 9,
+        "bestRound1": 7
+      },
+      "gw": 15
+    },
+    {
+      "type": "table-enter-top4",
+      "personKeys": [
+        "carmine"
+      ],
+      "text": "Carmine Francella climbs into the top 4.",
+      "facts": {
+        "managerId": 1501,
+        "rank": 3
+      },
+      "gw": 15
+    },
+    {
+      "type": "luck-snakebit",
+      "personKeys": [
+        "marshall"
+      ],
+      "text": "Marshall Curtin-Dudzic posts a top-3 score and still loses. Brutal.",
+      "facts": {
+        "managerId": 1471,
+        "opponentId": 1377
+      },
+      "gw": 15
+    },
+    {
+      "type": "generation-sweep",
+      "personKeys": [
+        "ostap",
+        "anthony"
+      ],
+      "text": "The 2000s swept every cross-generation matchup this week, 2-0.",
+      "facts": {
+        "generation": "2000s",
+        "count": 2
+      },
+      "gw": 15
+    }
+  ]
+}

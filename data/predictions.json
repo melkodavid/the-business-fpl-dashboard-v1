@@ -600,37 +600,37 @@
           "key": "1377-1471",
           "home": 1377,
           "away": 1471,
-          "result": null
+          "result": "H"
         },
         {
           "key": "1501-1425",
           "home": 1501,
           "away": 1425,
-          "result": null
+          "result": "H"
         },
         {
           "key": "1530-99786",
           "home": 1530,
           "away": 99786,
-          "result": null
+          "result": "A"
         },
         {
           "key": "1857-29975",
           "home": 1857,
           "away": 29975,
-          "result": null
+          "result": "A"
         },
         {
           "key": "1947-26227",
           "home": 1947,
           "away": 26227,
-          "result": null
+          "result": "A"
         },
         {
           "key": "10210-10375",
           "home": 10210,
           "away": 10375,
-          "result": null
+          "result": "A"
         }
       ],
       "picks": {
@@ -643,7 +643,7 @@
           "1947-26227": "H"
         }
       },
-      "complete": false
+      "complete": true
     }
   ],
   "table": [
@@ -691,9 +691,9 @@
     {
       "personKey": "david",
       "managerId": 1857,
-      "played": 48,
-      "correct": 29,
-      "weeks": 8,
+      "played": 54,
+      "correct": 32,
+      "weeks": 9,
       "bestWeek": 5,
       "perfectWeeks": 0,
       "streak": 1,
@@ -732,9 +732,13 @@
         "14": {
           "correct": 4,
           "total": 6
+        },
+        "15": {
+          "correct": 3,
+          "total": 6
         }
       },
-      "pct": 60.4,
+      "pct": 59.3,
       "rank": 2
     },
     {

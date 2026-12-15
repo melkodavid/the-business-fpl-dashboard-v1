@@ -507,6 +507,34 @@
           "fixtureId": 131
         }
       ]
+    },
+    {
+      "gw": 15,
+      "topScore": {
+        "managerIds": [
+          1377
+        ],
+        "score": 67
+      },
+      "markOfTheWeek": {
+        "managerIds": [
+          1947
+        ],
+        "score": 28
+      },
+      "blowout": {
+        "title": "Mourinho’s Ego FT took FC General behind the bushes",
+        "winnerId": 26227,
+        "loserId": 1947,
+        "margin": 26
+      },
+      "worstLineup": {
+        "managerIds": [
+          10375
+        ],
+        "benchPoints": 17
+      },
+      "fiftyNineClubInstances": []
     }
   ],
   "hallOfFame": {
@@ -524,15 +552,15 @@
         "count": 3
       },
       {
+        "managerId": 1377,
+        "count": 2
+      },
+      {
         "managerId": 10375,
         "count": 2
       },
       {
         "managerId": 26227,
-        "count": 1
-      },
-      {
-        "managerId": 1377,
         "count": 1
       },
       {
@@ -567,6 +595,10 @@
       },
       {
         "managerId": 99786,
+        "count": 1
+      },
+      {
+        "managerId": 1947,
         "count": 1
       }
     ],
@@ -606,12 +638,16 @@
       {
         "managerId": 1947,
         "count": 1
+      },
+      {
+        "managerId": 26227,
+        "count": 1
       }
     ],
     "worstLineup": [
       {
         "managerId": 10375,
-        "count": 4
+        "count": 5
       },
       {
         "managerId": 1857,

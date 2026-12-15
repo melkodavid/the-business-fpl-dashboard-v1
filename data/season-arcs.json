@@ -1,20 +1,16 @@
 {
   "gauntletWatch": {
-    "type": "gauntlet-watch",
+    "type": "gauntlet-progress",
     "personKeys": [
       "carmine"
     ],
     "facts": {
       "managerId": 1501,
-      "startGw": 15,
-      "length": 3,
-      "opponentIds": [
-        1425,
-        1530,
-        1377
-      ]
+      "wins": 1,
+      "played": 1,
+      "length": 3
     },
-    "gw": 14
+    "gw": 15
   },
   "lifeAfterMark": {
     "type": "lu-post-mark-tracker",
@@ -24,19 +20,19 @@
     "facts": {
       "managerId": 1377,
       "rank": 10,
-      "total": 15
+      "total": 18
     },
-    "gw": 14
+    "gw": 15
   },
   "generationWar": {
     "matrix": {
       "01s|97s": {
         "wins": 8,
         "draws": 0,
-        "losses": 10
+        "losses": 11
       },
       "97s|01s": {
-        "wins": 10,
+        "wins": 11,
         "draws": 0,
         "losses": 8
       },
@@ -53,10 +49,10 @@
       "01s|2000s": {
         "wins": 6,
         "draws": 0,
-        "losses": 5
+        "losses": 7
       },
       "2000s|01s": {
-        "wins": 5,
+        "wins": 7,
         "draws": 0,
         "losses": 6
       },
@@ -83,10 +79,10 @@
       "ancient|97s": {
         "wins": 3,
         "draws": 0,
-        "losses": 0
+        "losses": 1
       },
       "97s|ancient": {
-        "wins": 0,
+        "wins": 1,
         "draws": 0,
         "losses": 3
       }
@@ -94,7 +90,7 @@
     "oneOhOnesVsRest": {
       "wins": 17,
       "draws": 0,
-      "losses": 17
+      "losses": 20
     }
   }
 }

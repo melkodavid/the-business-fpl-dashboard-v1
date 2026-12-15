@@ -195,76 +195,90 @@
       "26227": 0,
       "29975": 6,
       "99786": 14
+    },
+    "15": {
+      "1377": 1,
+      "1425": 6,
+      "1471": 0,
+      "1501": 14,
+      "1530": 4,
+      "1857": 9,
+      "1947": 3,
+      "10210": 0,
+      "10375": 17,
+      "26227": 3,
+      "29975": 0,
+      "99786": 10
     }
   },
   "perManager": [
     {
       "managerId": 1377,
       "managerName": "Lu’s Rules FC ****",
-      "benchPointsWasted": 89,
+      "benchPointsWasted": 90,
       "couldHaveWonCount": 1,
       "eligibleLossesOrDraws": 9
     },
     {
       "managerId": 1425,
       "managerName": "Pearl Street Pirates",
-      "benchPointsWasted": 86,
+      "benchPointsWasted": 92,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 7
+      "eligibleLossesOrDraws": 8
     },
     {
       "managerId": 1471,
       "managerName": "🥶CPR🥶",
       "benchPointsWasted": 71,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 5
+      "eligibleLossesOrDraws": 6
     },
     {
       "managerId": 1501,
       "managerName": "Set Piece Fc",
-      "benchPointsWasted": 91,
+      "benchPointsWasted": 105,
       "couldHaveWonCount": 2,
       "eligibleLossesOrDraws": 6
     },
     {
       "managerId": 1530,
       "managerName": "Muks Militia",
-      "benchPointsWasted": 37,
+      "benchPointsWasted": 41,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 10
+      "eligibleLossesOrDraws": 11
     },
     {
       "managerId": 1857,
       "managerName": "i can fix him*",
-      "benchPointsWasted": 131,
+      "benchPointsWasted": 140,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 3
+      "eligibleLossesOrDraws": 4
     },
     {
       "managerId": 1947,
       "managerName": "FC General",
-      "benchPointsWasted": 99,
+      "benchPointsWasted": 102,
       "couldHaveWonCount": 2,
-      "eligibleLossesOrDraws": 5
+      "eligibleLossesOrDraws": 6
     },
     {
       "managerId": 10210,
       "managerName": "Syria FC**",
       "benchPointsWasted": 14,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 10
+      "eligibleLossesOrDraws": 11
     },
     {
       "managerId": 10375,
       "managerName": "NEEN FC",
-      "benchPointsWasted": 122,
+      "benchPointsWasted": 139,
       "couldHaveWonCount": 0,
       "eligibleLossesOrDraws": 5
     },
     {
       "managerId": 26227,
       "managerName": "Mourinho’s Ego FT",
-      "benchPointsWasted": 31,
+      "benchPointsWasted": 34,
       "couldHaveWonCount": 0,
       "eligibleLossesOrDraws": 8
     },
@@ -278,7 +292,7 @@
     {
       "managerId": 99786,
       "managerName": "Patso Ball Fc",
-      "benchPointsWasted": 138,
+      "benchPointsWasted": 148,
       "couldHaveWonCount": 3,
       "eligibleLossesOrDraws": 8
     }
@@ -758,6 +772,62 @@
       "couldHaveWon": false
     },
     {
+      "gw": 15,
+      "managerId": 10375,
+      "benchPoints": 17,
+      "players": [
+        {
+          "elementId": 554,
+          "playerName": "Tzolis",
+          "position": "MID",
+          "points": 9,
+          "scoring": [
+            {
+              "text": "2 assists",
+              "points": 6
+            },
+            {
+              "text": "1 bonus",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "elementId": 33,
+          "playerName": "Mings",
+          "position": "DEF",
+          "points": 6,
+          "scoring": [
+            {
+              "text": "clean sheet",
+              "points": 4
+            }
+          ]
+        },
+        {
+          "elementId": 28,
+          "playerName": "Martinez",
+          "position": "GKP",
+          "points": 2,
+          "scoring": [
+            {
+              "text": "4 saves",
+              "points": 1
+            },
+            {
+              "text": "3 goals conceded",
+              "points": -1
+            }
+          ]
+        }
+      ],
+      "opponentId": 10210,
+      "ownScore": 37,
+      "opponentScore": 35,
+      "result": "W",
+      "couldHaveWon": false
+    },
+    {
       "gw": 10,
       "managerId": 1471,
       "benchPoints": 16,
@@ -862,19 +932,19 @@
       "couldHaveWon": false
     },
     {
-      "gw": 14,
-      "managerId": 1947,
+      "gw": 15,
+      "managerId": 1501,
       "benchPoints": 14,
       "players": [
         {
-          "elementId": 106,
-          "playerName": "Thiago",
+          "elementId": 649,
+          "playerName": "Fernandez-Pardo",
           "position": "FWD",
-          "points": 9,
+          "points": 13,
           "scoring": [
             {
-              "text": "goal",
-              "points": 4
+              "text": "2 goals",
+              "points": 8
             },
             {
               "text": "3 bonus",
@@ -883,81 +953,23 @@
           ]
         },
         {
-          "elementId": 412,
-          "playerName": "Lammens",
+          "elementId": 529,
+          "playerName": "Roefs",
           "position": "GKP",
-          "points": 4,
-          "scoring": [
-            {
-              "text": "6 saves",
-              "points": 2
-            }
-          ]
-        },
-        {
-          "elementId": 202,
-          "playerName": "Richards",
-          "position": "DEF",
           "points": 1,
           "scoring": [
             {
-              "text": "3 goals conceded",
+              "text": "2 goals conceded",
               "points": -1
             }
           ]
         }
       ],
-      "opponentId": 29975,
-      "ownScore": 43,
-      "opponentScore": 39,
+      "opponentId": 1425,
+      "ownScore": 48,
+      "opponentScore": 30,
       "result": "W",
       "couldHaveWon": false
-    },
-    {
-      "gw": 14,
-      "managerId": 99786,
-      "benchPoints": 14,
-      "players": [
-        {
-          "elementId": 571,
-          "playerName": "Tzolakis",
-          "position": "GKP",
-          "points": 11,
-          "scoring": [
-            {
-              "text": "clean sheet",
-              "points": 4
-            },
-            {
-              "text": "3 bonus",
-              "points": 3
-            },
-            {
-              "text": "8 saves",
-              "points": 2
-            }
-          ]
-        },
-        {
-          "elementId": 331,
-          "playerName": "Gudmundsson",
-          "position": "DEF",
-          "points": 2,
-          "scoring": []
-        },
-        {
-          "elementId": 222,
-          "playerName": "Strand Larsen",
-          "position": "FWD",
-          "points": 1,
-          "scoring": []
-        }
-      ],
-      "opponentId": 1857,
-      "ownScore": 28,
-      "opponentScore": 33,
-      "result": "L",
-      "couldHaveWon": true
     }
   ]
 }
