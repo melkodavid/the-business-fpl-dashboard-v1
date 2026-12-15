@@ -1176,8 +1176,11 @@
           "key": "pl146",
           "home": 11,
           "away": 19,
-          "score": null,
-          "result": null
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
         }
       ],
       "picks": {
@@ -1194,7 +1197,7 @@
           "pl146": "A"
         }
       },
-      "complete": false
+      "complete": true
     }
   ],
   "table": [
@@ -1333,7 +1336,7 @@
     {
       "personKey": "david",
       "managerId": 1857,
-      "played": 69,
+      "played": 70,
       "correct": 24,
       "weeks": 7,
       "bestWeek": 6,
@@ -1369,10 +1372,10 @@
         },
         "15": {
           "correct": 2,
-          "total": 9
+          "total": 10
         }
       },
-      "pct": 34.8,
+      "pct": 34.3,
       "rank": 5
     }
   ]
