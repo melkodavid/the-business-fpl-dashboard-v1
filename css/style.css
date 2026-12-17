@@ -3503,3 +3503,43 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
   .ss-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ss-bars li { grid-template-columns: 6.6rem minmax(0, 1fr) 2.2rem 2rem; gap: 0.4rem; font-size: 0.8rem; }
 }
+
+/* Upcoming Fixtures (js/render/fixtures.js). 1 easy (green) - 3 neutral - 5 hard (red). */
+.fx-1 { background: #34d07f; color: #04210f; }
+.fx-2 { background: #2c6e49; color: #fff; }
+.fx-3 { background: #4b515c; color: #fff; }
+.fx-4 { background: #8f3a45; color: #fff; }
+.fx-5 { background: #d12b36; color: #fff; }
+.fx-chip { display: inline-grid; place-items: center; width: 1.7rem; height: 1.7rem; border-radius: 6px; font: 800 0.85rem "Archivo", sans-serif; flex-shrink: 0; }
+.fx-how p { margin: 0 0 0.6rem; max-width: 70ch; font-size: 0.92rem; }
+.fx-how .fx-small { font-size: 0.8rem; color: var(--text-muted); }
+.fx-legend { display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; list-style: none; margin: 0.9rem 0 0; padding: 0.8rem 0 0; border-top: 1px solid var(--border); }
+.fx-legend li { display: flex; align-items: center; gap: 0.5rem; }
+.fx-legend span span, .fx-legend li > span:last-child { display: grid; line-height: 1.25; }
+.fx-legend b { font-size: 0.82rem; }
+.fx-legend small { font-size: 0.72rem; color: var(--text-muted); }
+.fx-grid-card { overflow-x: auto; padding: 6px; }
+.fx-grid { border-collapse: separate; border-spacing: 3px; white-space: normal; }
+.fx-grid th { font-size: 0.66rem; text-align: center; }
+.fx-grid th.text-left { text-align: left; }
+.fx-grid td { border: 0; padding: 0; text-align: center; }
+.fx-name { position: sticky; left: 0; z-index: 1; padding: 0 8px 0 4px !important; background: var(--surface); text-align: left !important; }
+.fx-name .club-name { line-height: 1.15; }
+.fx-cell { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-width: 6.2rem; height: 3.6rem; padding: 4px 6px; border-radius: 6px; font-size: 0.72rem; font-weight: 600; line-height: 1.15; }
+.fx-cell b { font: 400 1.25rem/1 "Bebas Neue", sans-serif; }
+.fx-none { background: rgba(255,255,255,0.04); }
+.fx-short { display: none; }
+.fx-avg { min-width: 2.6rem; font-variant-numeric: tabular-nums; }
+.fx-note { margin: 6px 2px 0; font-size: 0.8rem; color: var(--text-muted); }
+@media (max-width: 760px) {
+  .fx-long { display: none; }
+  .fx-short { display: inline; }
+  .fx-cell { min-width: 2.25rem; height: 3rem; padding: 2px; font-size: 0.66rem; }
+  .fx-grid { border-spacing: 2px; }
+  .fx-name { font-size: 0.76rem; font-weight: 700; max-width: 5rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .fx-grid th { padding: 0.3rem 1px; letter-spacing: 0; }
+  .fx-avg { min-width: 2rem; font-size: 0.8rem; }
+  .fx-ratings td, .fx-ratings th { padding: 0.45rem 0.3rem; font-size: 0.78rem; }
+  .fx-ratings .club-badge { display: none; }
+  .fx-ratings .club-name { display: inline-block; max-width: 8rem; white-space: normal; line-height: 1.15; }
+}

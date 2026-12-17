@@ -6,6 +6,7 @@ import { onIdentityChange } from "./identity.js";
 import { mountIdentitySwitcher } from "./identitySwitcher.js";
 import { render as renderLanding } from "./render/landing.js";
 import { render as renderSchedule } from "./render/schedule.js";
+import { render as renderFixtures } from "./render/fixtures.js";
 import { render as renderSeasonStory } from "./render/seasonStory.js";
 import { render as renderCards } from "./render/cards.js";
 import { render as renderStandings } from "./render/standings.js";
@@ -33,6 +34,7 @@ import { render as renderTickets } from "./render/tickets.js";
 const ROUTES = {
   landing: renderLanding,
   schedule: renderSchedule,
+  fixtures: renderFixtures,
   recaps: renderSeasonStory,
   cards: renderCards,
   standings: renderStandings,
