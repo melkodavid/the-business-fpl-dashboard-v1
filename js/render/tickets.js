@@ -15,6 +15,12 @@ const TYPES = {
 };
 const PRIORITIES = { nice: "Nice to have", want: "Want it", need: "Need it" };
 const FILTERS = [["open", "Open"], ["New", "New"], ["Planned", "Planned"], ["In progress", "In progress"], ["Done", "Done"], ["Won't do", "Won't do"], ["all", "All"]];
+const STAGES = ["New", "Planned", "In progress", "Done"]; // a "Won't do" ticket sits outside the journey
+const stageTrack = (status) => {
+  const at = STAGES.indexOf(status);
+  if (at < 0) return "";
+  return `<ol class="tk-track" aria-label="Stage: ${status}">${STAGES.map((s, i) => `<li class="${i < at ? "is-past" : i === at ? "is-now" : ""}"${i === at ? ' aria-current="step"' : ""}>${s}</li>`).join("")}</ol>`;
+};
 const isOpen = (t) => t.status !== "Done" && t.status !== "Won't do";
 const statusClass = (s) => s.toLowerCase().replace(/[^a-z]+/g, "-");
 const ticketNo = (id) => `#${String(id).padStart(3, "0")}`;
@@ -51,6 +57,7 @@ function ticketHtml(t, managers, me) {
       </header>
       <h3 class="tk-title">${escapeHtml(t.title)}</h3>
       ${t.details ? `<p class="tk-details">${escapeHtml(t.details)}</p>` : ""}
+      ${stageTrack(t.status)}
       ${t.reply ? `<div class="tk-reply"><b>From the commissioner</b><p>${escapeHtml(t.reply)}</p></div>` : ""}
       <footer class="tk-card-foot">
         <span class="tk-meta">${escapeHtml(personName(managers, t.person))} · ${agoText(t.createdAt)} · ${PRIORITIES[t.priority] ?? ""}</span>

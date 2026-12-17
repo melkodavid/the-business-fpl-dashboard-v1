@@ -3242,6 +3242,18 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
 .tk-title { margin: 0 0 4px; font: 700 1.02rem/1.35 "Archivo", sans-serif; }
 .tk-st-done .tk-title { text-decoration: line-through; text-decoration-color: rgba(0,255,133,0.5); }
 .tk-details { margin: 0 0 6px; color: var(--text-muted); font-size: 0.88rem; line-height: 1.5; white-space: pre-line; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+/* stage tracker: four steps, the ones reached are filled, the current one is
+   in the status colour. Still: it's a status, not a show. */
+.tk-track { list-style: none; margin: 8px 0 4px; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.tk-track li { padding-top: 7px; position: relative; font: 700 0.6rem "Archivo", sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); opacity: 0.55; }
+.tk-track li::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; border-radius: 3px; background: rgba(255,255,255,0.14); }
+.tk-track li.is-past, .tk-track li.is-now { opacity: 1; }
+.tk-track li.is-past::before { background: rgba(255,255,255,0.45); }
+.tk-track li.is-now { color: var(--text); }
+.tk-st-new .tk-track li.is-now::before { background: #8cc8ff; }
+.tk-st-planned .tk-track li.is-now::before { background: var(--gold-bright); }
+.tk-st-in-progress .tk-track li.is-now::before { background: #b98cf5; }
+.tk-st-done .tk-track li.is-now::before { background: var(--lime); }
 .tk-reply { margin: 8px 0 6px; padding: 8px 12px; border-left: 2px solid var(--gold); background: rgba(201,166,96,0.08); border-radius: 0 8px 8px 0; }
 .tk-reply b { display: block; font: 800 0.62rem "Archivo", sans-serif; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 2px; }
 .tk-reply p { margin: 0; font: italic 600 1rem/1.4 "Cormorant Garamond", Georgia, serif; color: var(--gold-bright); white-space: pre-line; }

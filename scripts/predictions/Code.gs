@@ -274,8 +274,46 @@ var NOTIFY_ON_NEW_TICKET = true; // email the sheet's owner when a ticket comes 
 function ticketSheet_() {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
   var sh = ss.getSheetByName(TICKET_SHEET) || ss.insertSheet(TICKET_SHEET);
-  if (sh.getLastRow() === 0) sh.appendRow(TICKET_HEADER);
+  if (sh.getLastRow() === 0) { sh.appendRow(TICKET_HEADER); ticketDropdown_(sh); }
   return sh;
+}
+
+// The status column (H) as a dropdown, tinted to match the site's pills. The
+// list is the only thing that can go in the cell, so a typo can never leave a
+// ticket stuck on "New". Run setUpTicketDropdown once for tickets that already
+// exist; new tickets re-apply it themselves.
+var TICKET_STATUS_COL = 8;
+var TICKET_STATUS_COLORS = { "New": ["#dbeeff", "#0b4f8a"], "Planned": ["#fbefcf", "#7a5a00"], "In progress": ["#e8d9ff", "#4b2a8a"], "Done": ["#d3f5df", "#0d6b34"], "Won't do": ["#e6e6e6", "#555555"] };
+
+function ticketDropdown_(sh) {
+  var rows = Math.max(sh.getMaxRows() - 1, 1);
+  var range = sh.getRange(2, TICKET_STATUS_COL, rows, 1);
+  range.setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(TICKET_STATUSES, true).setAllowInvalid(false)
+    .setHelpText("Pick where this ticket is at").build());
+  var rules = sh.getConditionalFormatRules().filter(function (r) {
+    var ranges = r.getRanges();
+    return !(ranges.length === 1 && ranges[0].getColumn() === TICKET_STATUS_COL && ranges[0].getRow() === 2);
+  });
+  TICKET_STATUSES.forEach(function (s) {
+    rules.push(SpreadsheetApp.newConditionalFormatRule().whenTextEqualTo(s)
+      .setBackground(TICKET_STATUS_COLORS[s][0]).setFontColor(TICKET_STATUS_COLORS[s][1]).setRanges([range]).build());
+  });
+  sh.setConditionalFormatRules(rules);
+  sh.setColumnWidth(TICKET_STATUS_COL, 110);
+}
+
+// Run this once from the editor (pick it in the function list, press Run).
+function setUpTicketDropdown() { ticketDropdown_(ticketSheet_()); }
+
+// Picking a new status (or typing a reply) stamps the updatedAt column. A
+// simple trigger: it runs by itself, nothing to switch on.
+function onEdit(e) {
+  try {
+    var sh = e && e.range && e.range.getSheet();
+    if (!sh || sh.getName() !== TICKET_SHEET || e.range.getRow() < 2) return;
+    var col = e.range.getColumn();
+    if (col === TICKET_STATUS_COL || col === 9) sh.getRange(e.range.getRow(), 11).setValue(new Date());
+  } catch (err) { /* a nicety only */ }
 }
 
 // Plain text in, plain text stored: control characters stripped (newlines kept
@@ -324,6 +362,7 @@ function newTicket_(body) {
   }
   var id = rows.reduce(function (max, r) { return Math.max(max, Number(r[0]) || 0); }, 0) + 1;
   sh.appendRow([id, now, person, type, priority, title, details, "New", "", "", now]);
+  try { ticketDropdown_(sh); } catch (err) { /* the ticket is saved either way */ }
 
   if (NOTIFY_ON_NEW_TICKET) {
     try {

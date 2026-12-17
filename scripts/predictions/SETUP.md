@@ -68,8 +68,10 @@ request, and "me too" other people's tickets. Each ticket is a row in a
 **Tickets** tab that the script creates in this sheet the first time someone
 files one. To use it as your to-do list:
 
-- Change a ticket's **status** column to one of: `New`, `Planned`,
-  `In progress`, `Done`, `Won't do`. The site shows it on the ticket.
+- Pick a ticket's **status** from the dropdown in that column: `New`,
+  `Planned`, `In progress`, `Done`, `Won't do`. The site shows it as a pill and a
+  four-step tracker on the ticket. (Dropdown missing on old rows? Run
+  `setUpTicketDropdown` once from the editor.)
 - Type into the **reply** column and it appears on the ticket as
   "From the commissioner".
 - You get an email for every new ticket. To turn that off, set
