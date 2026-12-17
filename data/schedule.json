@@ -37,11 +37,11 @@
       "importance": 2.56,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 47,
+        "homeWinPct": 50,
         "drawPct": 3,
-        "awayWinPct": 50,
+        "awayWinPct": 47,
         "homeExpected": 40.4,
-        "awayExpected": 41,
+        "awayExpected": 39.9,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -228,7 +228,7 @@
   "lineups": {
     "1377": {
       "formation": "4-4-2",
-      "expected": 41,
+      "expected": 39.9,
       "captainId": 15,
       "locked": false,
       "xi": [
@@ -314,15 +314,6 @@
           "ep": 3.4
         },
         {
-          "id": 553,
-          "name": "Isidor",
-          "pos": "FWD",
-          "type": 4,
-          "team": "Sunderland",
-          "teamId": 20,
-          "ep": 3.4
-        },
-        {
           "id": 167,
           "name": "Delap",
           "pos": "FWD",
@@ -330,6 +321,15 @@
           "team": "Nott'm Forest",
           "teamId": 18,
           "ep": 3.2
+        },
+        {
+          "id": 553,
+          "name": "Isidor",
+          "pos": "FWD",
+          "type": 4,
+          "team": "Sunderland",
+          "teamId": 20,
+          "ep": 2.3
         }
       ],
       "bench": [
