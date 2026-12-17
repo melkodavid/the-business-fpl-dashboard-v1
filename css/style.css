@@ -3527,11 +3527,11 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
 .fx-meter { display: flex; align-items: flex-end; gap: 2px; text-shadow: none; }
 .fx-meter i { display: block; width: 6px; height: var(--h); border-radius: 1px; background: rgba(255,255,255,.13); transform-origin: bottom; }
 .fx-tile .fx-meter { height: 26px; padding: 3px 4px; border-radius: 4px; background: rgba(5,5,7,.72); }
-/* bars surge in one after another, then all move in step so the staircase keeps its shape */
-.fx-meter i.on { background: rgb(var(--g)); animation: fx-rise .45s ease-out calc(var(--i) * 60ms) backwards, fx-bounce var(--dur) ease-in-out 1.05s infinite alternate; }
+.fx-meter i.on { background: rgb(var(--g)); }
+/* only the big card moves; the table and legend stay still. Its bars surge in one after another, then move in step. */
+.fx-board .fx-meter i.on { animation: fx-rise .45s ease-out calc(var(--i) * 60ms) backwards, fx-bounce var(--dur) ease-in-out 1.05s infinite alternate; }
 .fx-tile:is(.fx-1, .fx-5) .fx-meter i.on { background: #fff; box-shadow: 0 0 5px 1px rgb(var(--g)); }
 .fx-board .fx-meter i.on { box-shadow: 0 0 10px rgba(var(--g), .7); }
-.fx-grid .fx-tile.fx-5 { animation: fx-shake 2.6s linear infinite; }
 @keyframes fx-rise { from { transform: scaleY(0); } to { transform: scaleY(1); } }
 @keyframes fx-bounce { from { transform: scaleY(1); } to { transform: scaleY(var(--lo)); } }
 @keyframes fx-shake { 0%, 78%, 100% { transform: translateX(0); } 81% { transform: translateX(-2px) rotate(-.6deg); } 85% { transform: translateX(2px) rotate(.6deg); } 89% { transform: translateX(-1.5px); } 93% { transform: translateX(1.5px); } }
@@ -3594,6 +3594,5 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
 .fx-plain b { font: 400 5rem/1 "Bebas Neue", sans-serif; }
 .fx[data-look="numbers"] .fx-plain { display: flex; }
 .fx[data-look="numbers"] :is(.fx-board, .fx-only-pulse, .fx-tile .fx-meter) { display: none; }
-.fx[data-look="numbers"] .fx-grid .fx-tile { animation: none; }
 .fx[data-look="numbers"] .fx-read b { font-size: 1.45rem; }
-@media (prefers-reduced-motion: reduce) { .fx-meter i, .fx-meter i.on, .fx-grid .fx-tile.fx-5, .fx-board.fx-5 { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .fx-board .fx-meter i.on, .fx-board.fx-5 { animation: none; } }
