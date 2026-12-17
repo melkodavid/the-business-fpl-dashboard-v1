@@ -9,7 +9,7 @@ and no build step, so GitHub Pages can serve the repo directly.
 
 ## Season rollover checklist
 
-Run through this at the start of each new season, before the first real Action run.
+Run through this at the start of each new season, before the first real Action run. The end-of-season steps (backup included) are in [`END_OF_SEASON.md`](END_OF_SEASON.md).
 
 **First, keep last season's history** (lineups, points and results are already
 saved in `data/archive/{season}/`):
