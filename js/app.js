@@ -6,8 +6,7 @@ import { onIdentityChange } from "./identity.js";
 import { mountIdentitySwitcher } from "./identitySwitcher.js";
 import { render as renderLanding } from "./render/landing.js";
 import { render as renderSchedule } from "./render/schedule.js";
-import { render as renderRecaps } from "./render/recaps.js";
-import { render as renderMySeason } from "./render/mySeason.js";
+import { render as renderSeasonStory } from "./render/seasonStory.js";
 import { render as renderCards } from "./render/cards.js";
 import { render as renderStandings } from "./render/standings.js";
 import { render as renderVsAverage } from "./render/vsAverage.js";
@@ -34,8 +33,7 @@ import { render as renderTickets } from "./render/tickets.js";
 const ROUTES = {
   landing: renderLanding,
   schedule: renderSchedule,
-  recaps: renderRecaps,
-  "my-season": renderMySeason,
+  recaps: renderSeasonStory,
   cards: renderCards,
   standings: renderStandings,
   "vs-average": renderVsAverage,
@@ -60,13 +58,16 @@ const ROUTES = {
   tickets: renderTickets,
 };
 const DEFAULT_ROUTE = "landing";
+// old addresses that now live somewhere else
+const MOVED = { "my-season": "recaps" };
 
 const app = document.getElementById("app");
 const nav = document.getElementById("site-nav");
 const navToggle = document.getElementById("nav-toggle");
 
 function currentRoute() {
-  const hash = location.hash.replace("#", "");
+  const asked = location.hash.replace("#", "");
+  const hash = MOVED[asked] ?? asked;
   return ROUTES[hash] ? hash : DEFAULT_ROUTE;
 }
 

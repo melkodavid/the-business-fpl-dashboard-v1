@@ -137,7 +137,7 @@ export function render(container, data, managers) {
          <span class="md-kicker">Story of the week · GW${recap.gw}</span>
          <h2>${recap.headline.text}</h2>
          ${recap.secondaries?.length ? `<ul>${recap.secondaries.slice(0, 4).map((s) => `<li>${s.text}</li>`).join("")}</ul>` : ""}
-         <a href="#recaps">Full Season Story archive &rarr;</a>
+         <a href="#recaps">More in Season Story &rarr;</a>
        </section>`
     : "";
 

@@ -167,7 +167,7 @@ data/
 cache/events/             committed per-finished-GW raw API cache
 test/                     node:test suite (test/narrative/ covers the recap engine)
 index.html, css/, js/     frontend (js/render/schedule.js, taleOfTheTape.js,
-                           recapSection.js, recaps.js, seasonArcWidgets.js are
+                           recapSection.js, seasonStory.js, seasonArcWidgets.js are
                            the narrative layer's frontend half)
 ```
 

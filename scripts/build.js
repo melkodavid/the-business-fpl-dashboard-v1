@@ -38,6 +38,7 @@ import { fetchLiveLog, fetchRevealedPicks } from "./fetch/predictions.js";
 import { saveArchive } from "./archive/archive.js";
 import { computePredictions, computePlPredictions, plFixtureKey, plFixturesFor } from "./stats/predictions.js";
 import { computeScheduleSwap } from "./stats/scheduleSwap.js";
+import { computeSeasonStory } from "./stats/seasonStory.js";
 import { buildNarrativeLayer } from "./narrative/index.js";
 import { writeRecapArchive } from "./narrative/archive.js";
 
@@ -204,6 +205,7 @@ async function main() {
   writeData("trade-ledger.json", tradeLedger);
   writeData("waiver-hit-rate.json", waiverHitRate);
   writeData("schedule-swap.json", computeScheduleSwap(context));
+  writeData("season-story.json", computeSeasonStory(context));
   writeData("form-guide.json", computeFormGuide(context));
   const schedule = computeSchedule(context);
   // When this gameweek's lineups lock (the FPL deadline) -- for countdowns.

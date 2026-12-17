@@ -251,7 +251,7 @@ export function render(container, data, managers) {
       // Order matters: location.hash updates synchronously (the hashchange *event* fires later),
       // so setting it first means setIdentity()'s synchronous dispatch re-renders straight into
       // the personalised page -- one clean render, no flash of the landing page.
-      location.hash = "#my-season";
+      location.hash = "#recaps";
       setIdentity(key);
     }
     if (reduced()) { navigate(); return; }

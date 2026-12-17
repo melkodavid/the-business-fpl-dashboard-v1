@@ -1,0 +1,825 @@
+{
+  "gws": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "perManager": [
+    {
+      "managerId": 1377,
+      "topPlayers": [
+        {
+          "playerName": "Konsa",
+          "position": "DEF",
+          "points": 59,
+          "games": 11
+        },
+        {
+          "playerName": "Manzambi",
+          "position": "MID",
+          "points": 50,
+          "games": 10
+        },
+        {
+          "playerName": "Enzo",
+          "position": "MID",
+          "points": 48,
+          "games": 14
+        },
+        {
+          "playerName": "Gvardiol",
+          "position": "DEF",
+          "points": 47,
+          "games": 13
+        },
+        {
+          "playerName": "Delap",
+          "position": "FWD",
+          "points": 46,
+          "games": 13
+        }
+      ],
+      "against": [
+        {
+          "playerName": "Rogers",
+          "position": "MID",
+          "points": 18,
+          "games": 2
+        },
+        {
+          "playerName": "Barry",
+          "position": "FWD",
+          "points": 16,
+          "games": 1
+        },
+        {
+          "playerName": "Caicedo",
+          "position": "MID",
+          "points": 16,
+          "games": 1
+        },
+        {
+          "playerName": "Schade",
+          "position": "MID",
+          "points": 15,
+          "games": 1
+        },
+        {
+          "playerName": "Isak",
+          "position": "FWD",
+          "points": 15,
+          "games": 2
+        }
+      ]
+    },
+    {
+      "managerId": 1425,
+      "topPlayers": [
+        {
+          "playerName": "Tavernier",
+          "position": "MID",
+          "points": 81,
+          "games": 15
+        },
+        {
+          "playerName": "Bogle",
+          "position": "DEF",
+          "points": 75,
+          "games": 14
+        },
+        {
+          "playerName": "Jacquet",
+          "position": "DEF",
+          "points": 67,
+          "games": 15
+        },
+        {
+          "playerName": "Cunha",
+          "position": "MID",
+          "points": 62,
+          "games": 14
+        },
+        {
+          "playerName": "Guéhi",
+          "position": "DEF",
+          "points": 51,
+          "games": 13
+        }
+      ],
+      "against": [
+        {
+          "playerName": "Gabriel",
+          "position": "DEF",
+          "points": 25,
+          "games": 2
+        },
+        {
+          "playerName": "Palmer",
+          "position": "MID",
+          "points": 22,
+          "games": 3
+        },
+        {
+          "playerName": "Matheus N.",
+          "position": "DEF",
+          "points": 18,
+          "games": 2
+        },
+        {
+          "playerName": "Havertz",
+          "position": "FWD",
+          "points": 17,
+          "games": 2
+        },
+        {
+          "playerName": "B.Fernandes",
+          "position": "MID",
+          "points": 16,
+          "games": 1
+        }
+      ]
+    },
+    {
+      "managerId": 1471,
+      "topPlayers": [
+        {
+          "playerName": "Trafford",
+          "position": "GK",
+          "points": 77,
+          "games": 15
+        },
+        {
+          "playerName": "Vuskovic",
+          "position": "DEF",
+          "points": 76,
+          "games": 12
+        },
+        {
+          "playerName": "Hill",
+          "position": "DEF",
+          "points": 75,
+          "games": 14
+        },
+        {
+          "playerName": "Rogers",
+          "position": "MID",
+          "points": 74,
+          "games": 15
+        },
+        {
+          "playerName": "Palmer",
+          "position": "MID",
+          "points": 53,
+          "games": 13
+        }
+      ],
+      "against": [
+        {
+          "playerName": "Tavernier",
+          "position": "MID",
+          "points": 20,
+          "games": 2
+        },
+        {
+          "playerName": "Barnes",
+          "position": "MID",
+          "points": 18,
+          "games": 2
+        },
+        {
+          "playerName": "Gabriel",
+          "position": "DEF",
+          "points": 17,
+          "games": 2
+        },
+        {
+          "playerName": "Hinshelwood",
+          "position": "MID",
+          "points": 16,
+          "games": 1
+        },
+        {
+          "playerName": "Delap",
+          "position": "FWD",
+          "points": 16,
+          "games": 2
+        }
+      ]
+    },
+    {
+      "managerId": 1501,
+      "topPlayers": [
+        {
+          "playerName": "Evanilson",
+          "position": "FWD",
+          "points": 80,
+          "games": 15
+        },
+        {
+          "playerName": "Hall",
+          "position": "DEF",
+          "points": 68,
+          "games": 14
+        },
+        {
+          "playerName": "Gibbs-White",
+          "position": "MID",
+          "points": 62,
+          "games": 12
+        },
+        {
+          "playerName": "Tarkowski",
+          "position": "DEF",
+          "points": 55,
+          "games": 12
+        },
+        {
+          "playerName": "Szoboszlai",
+          "position": "MID",
+          "points": 54,
+          "games": 12
+        }
+      ],
+      "against": [
+        {
+          "playerName": "B.Fernandes",
+          "position": "MID",
+          "points": 25,
+          "games": 2
+        },
+        {
+          "playerName": "Kayode",
+          "position": "DEF",
+          "points": 22,
+          "games": 2
+        },
+        {
+          "playerName": "Bogle",
+          "position": "DEF",
+          "points": 21,
+          "games": 2
+        },
+        {
+          "playerName": "Jacquet",
+          "position": "DEF",
+          "points": 17,
+          "games": 2
+        },
+        {
+          "playerName": "Van Hecke",
+          "position": "DEF",
+          "points": 15,
+          "games": 1
+        }
+      ]
+    },
+    {
+      "managerId": 1530,
+      "topPlayers": [
+        {
+          "playerName": "B.Fernandes",
+          "position": "MID",
+          "points": 44,
+          "games": 11
+        },
+        {
+          "playerName": "Gomez",
+          "position": "MID",
+          "points": 38,
+          "games": 9
+        },
+        {
+          "playerName": "Alysson",
+          "position": "MID",
+          "points": 30,
+          "games": 5
+        },
+        {
+          "playerName": "Muñoz",
+          "position": "DEF",
+          "points": 27,
+          "games": 10
+        },
+        {
+          "playerName": "Osula",
+          "position": "FWD",
+          "points": 26,
+          "games": 9
+        }
+      ],
+      "against": [
+        {
+          "playerName": "Kostoulas",
+          "position": "FWD",
+          "points": 18,
+          "games": 2
+        },
+        {
+          "playerName": "Cunha",
+          "position": "MID",
+          "points": 17,
+          "games": 2
+        },
+        {
+          "playerName": "Bogle",
+          "position": "DEF",
+          "points": 16,
+          "games": 2
+        },
+        {
+          "playerName": "Konsa",
+          "position": "DEF",
+          "points": 14,
+          "games": 1
+        },
+        {
+          "playerName": "Tarkowski",
+          "position": "DEF",
+          "points": 14,
+          "games": 1
+        }
+      ]
+    },
+    {
+      "managerId": 1857,
+      "topPlayers": [
+        {
+          "playerName": "Haaland",
+          "position": "FWD",
+          "points": 101,
+          "games": 15
+        },
+        {
+          "playerName": "Muharemović",
+          "position": "DEF",
+          "points": 78,
+          "games": 14
+        },
+        {
+          "playerName": "Wirtz",
+          "position": "MID",
+          "points": 77,
+          "games": 14
+        },
+        {
+          "playerName": "Barry",
+          "position": "FWD",
+          "points": 66,
+          "games": 14
+        },
+        {
+          "playerName": "Anderson",
+          "position": "MID",
+          "points": 48,
+          "games": 13
+        }
+      ],
+      "against": [
+        {
+          "playerName": "Lewis-Potter",
+          "position": "MID",
+          "points": 16,
+          "games": 1
+        },
+        {
+          "playerName": "Barnes",
+          "position": "MID",
+          "points": 14,
+          "games": 2
+        },
+        {
+          "playerName": "Delap",
+          "position": "FWD",
+          "points": 13,
+          "games": 1
+        },
+        {
+          "playerName": "Mateta",
+          "position": "FWD",
+          "points": 13,
+          "games": 1
+        },
+        {
+          "playerName": "Gakpo",
+          "position": "MID",
+          "points": 12,
+          "games": 1
+        }
+      ]
+    },
+    {
+      "managerId": 1947,
+      "topPlayers": [
+        {
+          "playerName": "Groß",
+          "position": "MID",
+          "points": 92,
+          "games": 15
+        },
+        {
+          "playerName": "Dewsbury-Hall",
+          "position": "MID",
+          "points": 71,
+          "games": 15
+        },
+        {
+          "playerName": "Virgil",
+          "position": "DEF",
+          "points": 56,
+          "games": 14
+        },
+        {
+          "playerName": "Silva",
+          "position": "DEF",
+          "points": 50,
+          "games": 12
+        },
+        {
+          "playerName": "Rudoni",
+          "position": "MID",
+          "points": 45,
+          "games": 8
+        }
+      ],
+      "against": [
+        {
+          "playerName": "N.Jackson",
+          "position": "FWD",
+          "points": 20,
+          "games": 2
+        },
+        {
+          "playerName": "McBurnie",
+          "position": "FWD",
+          "points": 17,
+          "games": 2
+        },
+        {
+          "playerName": "De Cuyper",
+          "position": "DEF",
+          "points": 15,
+          "games": 1
+        },
+        {
+          "playerName": "Mateta",
+          "position": "FWD",
+          "points": 13,
+          "games": 1
+        },
+        {
+          "playerName": "Dunk",
+          "position": "DEF",
+          "points": 13,
+          "games": 2
+        }
+      ]
+    },
+    {
+      "managerId": 10210,
+      "topPlayers": [
+        {
+          "playerName": "Raya",
+          "position": "GK",
+          "points": 70,
+          "games": 15
+        },
+        {
+          "playerName": "Lewis-Potter",
+          "position": "MID",
+          "points": 61,
+          "games": 14
+        },
+        {
+          "playerName": "Gabriel",
+          "position": "DEF",
+          "points": 55,
+          "games": 9
+        },
+        {
+          "playerName": "Ajer",
+          "position": "DEF",
+          "points": 52,
+          "games": 10
+        },
+        {
+          "playerName": "Semenyo",
+          "position": "MID",
+          "points": 36,
+          "games": 6
+        }
+      ],
+      "against": [
+        {
+          "playerName": "Groß",
+          "position": "MID",
+          "points": 16,
+          "games": 2
+        },
+        {
+          "playerName": "Justin",
+          "position": "DEF",
+          "points": 15,
+          "games": 2
+        },
+        {
+          "playerName": "Wirtz",
+          "position": "MID",
+          "points": 14,
+          "games": 1
+        },
+        {
+          "playerName": "Thomas-Asante",
+          "position": "FWD",
+          "points": 13,
+          "games": 1
+        },
+        {
+          "playerName": "Calvert-Lewin",
+          "position": "FWD",
+          "points": 12,
+          "games": 2
+        }
+      ]
+    },
+    {
+      "managerId": 10375,
+      "topPlayers": [
+        {
+          "playerName": "Calvert-Lewin",
+          "position": "FWD",
+          "points": 72,
+          "games": 15
+        },
+        {
+          "playerName": "McBurnie",
+          "position": "FWD",
+          "points": 71,
+          "games": 13
+        },
+        {
+          "playerName": "Isak",
+          "position": "FWD",
+          "points": 65,
+          "games": 13
+        },
+        {
+          "playerName": "Van Hecke",
+          "position": "DEF",
+          "points": 55,
+          "games": 10
+        },
+        {
+          "playerName": "Bruno G.",
+          "position": "MID",
+          "points": 38,
+          "games": 11
+        }
+      ],
+      "against": [
+        {
+          "playerName": "Haaland",
+          "position": "FWD",
+          "points": 21,
+          "games": 2
+        },
+        {
+          "playerName": "Gvardiol",
+          "position": "DEF",
+          "points": 18,
+          "games": 3
+        },
+        {
+          "playerName": "Dewsbury-Hall",
+          "position": "MID",
+          "points": 17,
+          "games": 2
+        },
+        {
+          "playerName": "Raya",
+          "position": "GK",
+          "points": 16,
+          "games": 2
+        },
+        {
+          "playerName": "Scott",
+          "position": "MID",
+          "points": 15,
+          "games": 2
+        }
+      ]
+    },
+    {
+      "managerId": 26227,
+      "topPlayers": [
+        {
+          "playerName": "N.Jackson",
+          "position": "FWD",
+          "points": 79,
+          "games": 14
+        },
+        {
+          "playerName": "Neto",
+          "position": "MID",
+          "points": 71,
+          "games": 15
+        },
+        {
+          "playerName": "Cherki",
+          "position": "MID",
+          "points": 57,
+          "games": 15
+        },
+        {
+          "playerName": "Suzuki",
+          "position": "GK",
+          "points": 48,
+          "games": 14
+        },
+        {
+          "playerName": "Branthwaite",
+          "position": "DEF",
+          "points": 43,
+          "games": 11
+        }
+      ],
+      "against": [
+        {
+          "playerName": "Groß",
+          "position": "MID",
+          "points": 27,
+          "games": 2
+        },
+        {
+          "playerName": "M.Sangaré",
+          "position": "MID",
+          "points": 16,
+          "games": 2
+        },
+        {
+          "playerName": "Muharemović",
+          "position": "DEF",
+          "points": 14,
+          "games": 2
+        },
+        {
+          "playerName": "Kostoulas",
+          "position": "FWD",
+          "points": 12,
+          "games": 1
+        },
+        {
+          "playerName": "Calafiori",
+          "position": "DEF",
+          "points": 12,
+          "games": 2
+        }
+      ]
+    },
+    {
+      "managerId": 29975,
+      "topPlayers": [
+        {
+          "playerName": "Verbruggen",
+          "position": "GK",
+          "points": 82,
+          "games": 15
+        },
+        {
+          "playerName": "Calafiori",
+          "position": "DEF",
+          "points": 43,
+          "games": 12
+        },
+        {
+          "playerName": "Havertz",
+          "position": "FWD",
+          "points": 41,
+          "games": 12
+        },
+        {
+          "playerName": "Janelt",
+          "position": "MID",
+          "points": 36,
+          "games": 11
+        },
+        {
+          "playerName": "Mateta",
+          "position": "FWD",
+          "points": 35,
+          "games": 6
+        }
+      ],
+      "against": [
+        {
+          "playerName": "Gibbs-White",
+          "position": "MID",
+          "points": 21,
+          "games": 2
+        },
+        {
+          "playerName": "Murillo",
+          "position": "DEF",
+          "points": 19,
+          "games": 2
+        },
+        {
+          "playerName": "White",
+          "position": "DEF",
+          "points": 18,
+          "games": 3
+        },
+        {
+          "playerName": "A.Becker",
+          "position": "GK",
+          "points": 15,
+          "games": 2
+        },
+        {
+          "playerName": "Haaland",
+          "position": "FWD",
+          "points": 15,
+          "games": 2
+        }
+      ]
+    },
+    {
+      "managerId": 99786,
+      "topPlayers": [
+        {
+          "playerName": "Barnes",
+          "position": "MID",
+          "points": 80,
+          "games": 15
+        },
+        {
+          "playerName": "De Cuyper",
+          "position": "DEF",
+          "points": 68,
+          "games": 13
+        },
+        {
+          "playerName": "Rice",
+          "position": "MID",
+          "points": 63,
+          "games": 14
+        },
+        {
+          "playerName": "Mbeumo",
+          "position": "MID",
+          "points": 60,
+          "games": 15
+        },
+        {
+          "playerName": "Kayode",
+          "position": "DEF",
+          "points": 58,
+          "games": 14
+        }
+      ],
+      "against": [
+        {
+          "playerName": "Boscagli",
+          "position": "DEF",
+          "points": 23,
+          "games": 3
+        },
+        {
+          "playerName": "Szoboszlai",
+          "position": "MID",
+          "points": 18,
+          "games": 2
+        },
+        {
+          "playerName": "Semenyo",
+          "position": "MID",
+          "points": 17,
+          "games": 1
+        },
+        {
+          "playerName": "Neto",
+          "position": "MID",
+          "points": 15,
+          "games": 1
+        },
+        {
+          "playerName": "Gibbs-White",
+          "position": "MID",
+          "points": 15,
+          "games": 2
+        }
+      ]
+    }
+  ]
+}
