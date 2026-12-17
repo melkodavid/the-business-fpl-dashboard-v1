@@ -3507,11 +3507,11 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
 /* Upcoming Fixtures (js/render/fixtures.js): glass tiles with a "Stadium Pulse"
    meter. Each rating sets its colour (--g), bounce speed and depth; 1 and 5 are
    filled, 2 and 4 outlined, so neighbours don't rely on shade alone. */
-.fx-1 { --g: 20, 255, 140; --dur: 1.9s; --lo: .94; }
-.fx-2 { --g: 60, 215, 130; --dur: 1.4s; --lo: .88; }
-.fx-3 { --g: 170, 188, 212; --dur: 1s; --lo: .8; }
-.fx-4 { --g: 255, 75, 100; --dur: .7s; --lo: .72; }
-.fx-5 { --g: 250, 15, 45; --dur: .34s; --lo: .66; }
+.fx-1 { --g: 20, 255, 140; --dur: 2s; --lo: .95; }
+.fx-2 { --g: 60, 215, 130; --dur: 1.6s; --lo: .92; }
+.fx-3 { --g: 170, 188, 212; --dur: 1.2s; --lo: .89; }
+.fx-4 { --g: 255, 75, 100; --dur: .9s; --lo: .86; }
+.fx-5 { --g: 250, 15, 45; --dur: .6s; --lo: .82; }
 
 .fx-tile, .fx-chip { position: relative; isolation: isolate; overflow: hidden; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.55); }
 .fx-tile::before { content: ""; position: absolute; z-index: -1; inset: 0 0 45% 0; background: radial-gradient(ellipse 72% 78% at 50% -8%, rgba(255,255,255,.28), rgba(255,255,255,.08) 55%, transparent 100%); }
@@ -3524,11 +3524,11 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
 .fx-read b { font: 400 1.3rem/1 "Bebas Neue", sans-serif; }
 .fx-chip { display: inline-grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 9px; font: 800 0.85rem "Archivo", sans-serif; flex-shrink: 0; }
 
-.fx-meter { display: flex; align-items: flex-end; gap: 1.5px; text-shadow: none; }
-.fx-meter i { display: block; width: 4px; height: var(--h); border-radius: 1px; background: rgba(255,255,255,.13); transform-origin: bottom; }
-.fx-tile .fx-meter { height: 26px; padding: 2px 3px; border-radius: 4px; background: rgba(5,5,7,.72); }
-.fx-meter i.on { background: rgb(var(--g)); animation: fx-rise .45s ease-out calc(var(--i) * 70ms) backwards; }
-.fx-meter i.live { animation: fx-rise .45s ease-out calc(var(--i) * 70ms) backwards, fx-bounce var(--dur) ease-in-out calc(var(--i) * 70ms + .45s) infinite alternate; }
+.fx-meter { display: flex; align-items: flex-end; gap: 2px; text-shadow: none; }
+.fx-meter i { display: block; width: 6px; height: var(--h); border-radius: 1px; background: rgba(255,255,255,.13); transform-origin: bottom; }
+.fx-tile .fx-meter { height: 26px; padding: 3px 4px; border-radius: 4px; background: rgba(5,5,7,.72); }
+/* bars surge in one after another, then all move in step so the staircase keeps its shape */
+.fx-meter i.on { background: rgb(var(--g)); animation: fx-rise .45s ease-out calc(var(--i) * 60ms) backwards, fx-bounce var(--dur) ease-in-out 1.05s infinite alternate; }
 .fx-tile:is(.fx-1, .fx-5) .fx-meter i.on { background: #fff; box-shadow: 0 0 5px 1px rgb(var(--g)); }
 .fx-board .fx-meter i.on { box-shadow: 0 0 10px rgba(var(--g), .7); }
 .fx-grid .fx-tile.fx-5 { animation: fx-shake 2.6s linear infinite; }
@@ -3577,8 +3577,8 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
   .fx-grid .fx-tile { min-width: 2.25rem; padding: 3px 1px; border-radius: 10px; gap: 2px; font-size: 0.66rem; }
   .fx-grid .fx-read { flex-direction: column; align-items: center; gap: 1px; }
   .fx-grid .fx-read b { order: -1; font-size: 1.1rem; }
-  .fx-grid .fx-meter { gap: 1px; padding: 2px 1px; height: 22px; }
-  .fx-grid .fx-meter i { width: 2px; border-radius: 0; height: calc(var(--h) * .85); }
+  .fx-grid .fx-meter { gap: 1px; padding: 2px; height: 22px; }
+  .fx-grid .fx-meter i { width: 4px; height: calc(var(--h) - 2px); }
   .fx-name { font-size: 0.76rem; font-weight: 700; max-width: 5rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .fx-grid th { padding: 0.3rem 1px; letter-spacing: 0; }
   .fx-avg { min-width: 2rem; font-size: 0.8rem; }
@@ -3596,4 +3596,4 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
 .fx[data-look="numbers"] :is(.fx-board, .fx-only-pulse, .fx-tile .fx-meter) { display: none; }
 .fx[data-look="numbers"] .fx-grid .fx-tile { animation: none; }
 .fx[data-look="numbers"] .fx-read b { font-size: 1.45rem; }
-@media (prefers-reduced-motion: reduce) { .fx-meter i, .fx-meter i.on, .fx-meter i.live, .fx-grid .fx-tile.fx-5, .fx-board.fx-5 { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .fx-meter i, .fx-meter i.on, .fx-grid .fx-tile.fx-5, .fx-board.fx-5 { animation: none; } }

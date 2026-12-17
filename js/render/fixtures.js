@@ -3,7 +3,7 @@
 import { escapeHtml, rankChipHtml, signed } from "../format.js";
 import { getIdentity } from "../identity.js";
 import { openIdentityPanel } from "../identitySwitcher.js";
-import { meterHtml, meterBars } from "../lib/pulse.js";
+import { meterHtml, bigBars } from "../lib/pulse.js";
 import { EDGE, LABELS, ratingFor, ratingRanges, fixtureRuns } from "../lib/fdr.js";
 
 // Stadium Pulse or plain numbers: each person's choice is remembered on their device.
@@ -15,7 +15,7 @@ const saveLook = (look) => { lookThisVisit = look; try { localStorage.setItem(LO
 
 const chip = (rating) => `<span class="fx-chip fx-${rating}">${rating}</span>`;
 const plain = (managers, id) => managers.name(id).replace(/\s*\*+$/, "");
-const reading = (rating) => `<span class="fx-read">${meterHtml(rating, 20)}<b>${rating}</b></span>`;
+const reading = (rating) => `<span class="fx-read">${meterHtml(rating)}<b>${rating}</b></span>`;
 
 // The next match, meme-sized: the viewer's own, or the toughest one going if we
 // don't know who's looking.
@@ -35,7 +35,7 @@ function pulseCardHtml(runs, gw, formGuide, span, managers, myId) {
     <div class="fx-pulse">
       <div class="fx-plain fx-tile fx-${f.rating}"><b>${f.rating}</b><span>out of 5</span></div>
       <div class="fx-board fx-${f.rating}">
-        <div class="fx-screen"><span class="fx-meter" aria-hidden="true">${meterBars(f.rating, 90)}</span></div>
+        <div class="fx-screen"><span class="fx-meter" aria-hidden="true">${bigBars(f.rating, 90)}</span></div>
         <div class="fx-title">&lsaquo; STADIUM PULSE &rsaquo;</div>
         <span class="fx-rank">GW${gw} · TOUGHNESS: ${f.rating} / 5</span>
       </div>
@@ -133,7 +133,7 @@ export async function render(container, data, managers) {
       ${recent.length
         ? `<p>A fixture's rating is how well <b>your opponent has been scoring lately</b>: their average over the last ${recent.length} gameweek${recent.length === 1 ? "" : "s"} (${span}), compared with the league average of <b>${formGuide.leagueAvgPoints}</b> points over the same weeks. <b>League position doesn't come into it.</b></p>
            <p>Less than ${EDGE.small} point either side of the league average is a 3. From ${EDGE.small} point above or below it’s a 4 or a 2, and from ${EDGE.big} points it’s a 5 or a 1.</p>
-           <p class="fx-small">Ratings are recalculated after every gameweek, so a fixture a few weeks away can change colour before you get there. <span class="fx-only-pulse">The bars are the same rating: two for each point.</span></p>`
+           <p class="fx-small">Ratings are recalculated after every gameweek, so a fixture a few weeks away can change colour before you get there. <span class="fx-only-pulse">The bars show the same rating.</span></p>`
         : `<p>No gameweek has finished yet, so every opponent is a 3 for now. After that, ratings follow each team's average score over the last five gameweeks.</p>`}
       ${legendHtml(recent.length ? ratingRanges(formGuide.leagueAvgPoints) : null)}
     </div>
