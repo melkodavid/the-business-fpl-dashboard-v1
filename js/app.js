@@ -10,6 +10,7 @@ import { render as renderRecaps } from "./render/recaps.js";
 import { render as renderMySeason } from "./render/mySeason.js";
 import { render as renderCards } from "./render/cards.js";
 import { render as renderStandings } from "./render/standings.js";
+import { render as renderVsAverage } from "./render/vsAverage.js";
 import { render as renderAllPlay } from "./render/allPlay.js";
 import { render as renderH2H } from "./render/h2hGrid.js";
 import { render as renderAwards } from "./render/awards.js";
@@ -26,6 +27,7 @@ import { render as renderHistory } from "./render/history.js";
 import { render as renderCup } from "./render/cup.js";
 import { render as renderPredictions } from "./render/predictions.js";
 import { render as renderScheduleSwap } from "./render/scheduleSwap.js";
+import { render as renderIfTable } from "./render/ifTable.js";
 import { render as renderLive } from "./render/live.js";
 import { render as renderTickets } from "./render/tickets.js";
 
@@ -36,6 +38,7 @@ const ROUTES = {
   "my-season": renderMySeason,
   cards: renderCards,
   standings: renderStandings,
+  "vs-average": renderVsAverage,
   "all-play": renderAllPlay,
   h2h: renderH2H,
   awards: renderAwards,
@@ -52,6 +55,7 @@ const ROUTES = {
   cup: renderCup,
   predictions: renderPredictions,
   "schedule-swap": renderScheduleSwap,
+  "if-table": renderIfTable,
   live: renderLive,
   tickets: renderTickets,
 };
