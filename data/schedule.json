@@ -37,11 +37,11 @@
       "importance": 2.56,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 50,
+        "homeWinPct": 49,
         "drawPct": 3,
-        "awayWinPct": 47,
+        "awayWinPct": 48,
         "homeExpected": 40.4,
-        "awayExpected": 39.9,
+        "awayExpected": 40.1,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -59,10 +59,10 @@
       "importance": 2.32,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 47,
+        "homeWinPct": 45,
         "drawPct": 3,
-        "awayWinPct": 50,
-        "homeExpected": 47.9,
+        "awayWinPct": 52,
+        "homeExpected": 47,
         "awayExpected": 48.4,
         "homeSoFar": null,
         "awaySoFar": null
@@ -81,10 +81,10 @@
       "importance": 2.17,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 87,
+        "homeWinPct": 85,
         "drawPct": 2,
-        "awayWinPct": 11,
-        "homeExpected": 48.6,
+        "awayWinPct": 13,
+        "homeExpected": 47.5,
         "awayExpected": 32.2,
         "homeSoFar": null,
         "awaySoFar": null
@@ -103,11 +103,11 @@
       "importance": 2.05,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 54,
+        "homeWinPct": 63,
         "drawPct": 3,
-        "awayWinPct": 43,
+        "awayWinPct": 34,
         "homeExpected": 45,
-        "awayExpected": 43.2,
+        "awayExpected": 39.9,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -228,7 +228,7 @@
   "lineups": {
     "1377": {
       "formation": "4-4-2",
-      "expected": 39.9,
+      "expected": 40.1,
       "captainId": 15,
       "locked": false,
       "xi": [
@@ -251,15 +251,6 @@
           "ep": 3.6
         },
         {
-          "id": 332,
-          "name": "Justin",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Leeds",
-          "teamId": 13,
-          "ep": 3.4
-        },
-        {
           "id": 391,
           "name": "Gvardiol",
           "pos": "DEF",
@@ -267,6 +258,15 @@
           "team": "Man City",
           "teamId": 15,
           "ep": 3.4
+        },
+        {
+          "id": 332,
+          "name": "Justin",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Leeds",
+          "teamId": 13,
+          "ep": 2.5
         },
         {
           "id": 389,
@@ -314,6 +314,15 @@
           "ep": 3.4
         },
         {
+          "id": 553,
+          "name": "Isidor",
+          "pos": "FWD",
+          "type": 4,
+          "team": "Sunderland",
+          "teamId": 20,
+          "ep": 3.4
+        },
+        {
           "id": 167,
           "name": "Delap",
           "pos": "FWD",
@@ -321,15 +330,6 @@
           "team": "Nott'm Forest",
           "teamId": 18,
           "ep": 3.2
-        },
-        {
-          "id": 553,
-          "name": "Isidor",
-          "pos": "FWD",
-          "type": 4,
-          "team": "Sunderland",
-          "teamId": 20,
-          "ep": 2.3
         }
       ],
       "bench": [
@@ -517,8 +517,8 @@
       ]
     },
     "1471": {
-      "formation": "5-3-2",
-      "expected": 47.9,
+      "formation": "5-4-1",
+      "expected": 47,
       "captainId": 60,
       "locked": false,
       "xi": [
@@ -604,6 +604,15 @@
           "ep": 3.4
         },
         {
+          "id": 454,
+          "name": "Elanga",
+          "pos": "MID",
+          "type": 3,
+          "team": "Newcastle",
+          "teamId": 17,
+          "ep": 1.8
+        },
+        {
           "id": 271,
           "name": "Muniz",
           "pos": "FWD",
@@ -611,15 +620,6 @@
           "team": "Fulham",
           "teamId": 10,
           "ep": 5.8
-        },
-        {
-          "id": 170,
-          "name": "Emegha",
-          "pos": "FWD",
-          "type": 4,
-          "team": "Chelsea",
-          "teamId": 6,
-          "ep": 2.7
         }
       ],
       "bench": [
@@ -631,15 +631,6 @@
           "team": "Liverpool",
           "teamId": 14,
           "ep": 0
-        },
-        {
-          "id": 454,
-          "name": "Elanga",
-          "pos": "MID",
-          "type": 3,
-          "team": "Newcastle",
-          "teamId": 17,
-          "ep": 1.8
         },
         {
           "id": 542,
@@ -658,6 +649,15 @@
           "team": "Fulham",
           "teamId": 10,
           "ep": 0.8
+        },
+        {
+          "id": 170,
+          "name": "Emegha",
+          "pos": "FWD",
+          "type": 4,
+          "team": "Chelsea",
+          "teamId": 6,
+          "ep": 0
         }
       ]
     },
@@ -1387,9 +1387,9 @@
       ]
     },
     "10375": {
-      "formation": "3-4-3",
-      "expected": 43.2,
-      "captainId": 346,
+      "formation": "3-5-2",
+      "expected": 39.9,
+      "captainId": 279,
       "locked": false,
       "xi": [
         {
@@ -1435,7 +1435,7 @@
           "type": 3,
           "team": "Chelsea",
           "teamId": 6,
-          "ep": 3.8
+          "ep": 5
         },
         {
           "id": 452,
@@ -1465,22 +1465,22 @@
           "ep": 2.6
         },
         {
+          "id": 554,
+          "name": "Tzolis",
+          "pos": "MID",
+          "type": 3,
+          "team": "Arsenal",
+          "teamId": 1,
+          "ep": 2.4
+        },
+        {
           "id": 346,
           "name": "Calvert-Lewin",
           "pos": "FWD",
           "type": 4,
           "team": "Leeds",
           "teamId": 13,
-          "ep": 6.6
-        },
-        {
-          "id": 295,
-          "name": "McBurnie",
-          "pos": "FWD",
-          "type": 4,
-          "team": "Hull City",
-          "teamId": 11,
-          "ep": 5.2
+          "ep": 4.9
         },
         {
           "id": 379,
@@ -1521,13 +1521,13 @@
           "ep": 1.2
         },
         {
-          "id": 554,
-          "name": "Tzolis",
-          "pos": "MID",
-          "type": 3,
-          "team": "Arsenal",
-          "teamId": 1,
-          "ep": 2.4
+          "id": 295,
+          "name": "McBurnie",
+          "pos": "FWD",
+          "type": 4,
+          "team": "Hull City",
+          "teamId": 11,
+          "ep": 0
         }
       ]
     },
@@ -1823,7 +1823,7 @@
     },
     "99786": {
       "formation": "4-5-1",
-      "expected": 48.6,
+      "expected": 47.5,
       "captainId": 453,
       "locked": false,
       "xi": [
@@ -1852,7 +1852,7 @@
           "type": 2,
           "team": "Leeds",
           "teamId": 13,
-          "ep": 4.4
+          "ep": 3.3
         },
         {
           "id": 115,
