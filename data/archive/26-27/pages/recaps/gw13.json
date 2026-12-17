@@ -1,0 +1,87 @@
+{
+  "gw": 13,
+  "headline": {
+    "type": "streak",
+    "personKeys": [
+      "david"
+    ],
+    "text": "David Melko has won 4 straight.",
+    "facts": {
+      "managerId": 1857,
+      "streakType": "W",
+      "length": 4
+    },
+    "gw": 13
+  },
+  "secondaries": [
+    {
+      "type": "lineup-could-have-won",
+      "personKeys": [
+        "carmine"
+      ],
+      "text": "The perfect XI would have given Carmine Francella 43, and the win. Instead, 35.",
+      "facts": {
+        "gw": 13,
+        "managerId": 1501,
+        "opponentId": 29975,
+        "actualScore": 35,
+        "optimalScore": 43,
+        "opponentScore": 35
+      },
+      "gw": 13
+    },
+    {
+      "type": "streak-break",
+      "personKeys": [
+        "pat"
+      ],
+      "text": "A win at last for Pat Takala, after 5 straight losses.",
+      "facts": {
+        "managerId": 26227,
+        "brokenLength": 5
+      },
+      "gw": 13
+    },
+    {
+      "type": "family-cousin-clash",
+      "personKeys": [
+        "lu",
+        "noah"
+      ],
+      "text": "Ernesto vs. Tongar: The Sperm Derby. Lu Palladino vs. Noah Palladino this week.",
+      "facts": {
+        "homeManagerId": 1377,
+        "awayManagerId": 1425,
+        "homePoints": 45,
+        "awayPoints": 30,
+        "relation": "cousin"
+      },
+      "gw": 13
+    },
+    {
+      "type": "streak",
+      "personKeys": [
+        "ibrahim"
+      ],
+      "text": "4 and counting: Ibrahim Abdulnour's losing run goes on.",
+      "facts": {
+        "managerId": 10210,
+        "streakType": "L",
+        "length": 4
+      },
+      "gw": 13
+    },
+    {
+      "type": "table-enter-top4",
+      "personKeys": [
+        "mitch"
+      ],
+      "text": "Top 4 watch: Mitch Grice is in.",
+      "facts": {
+        "managerId": 1947,
+        "rank": 3
+      },
+      "gw": 13
+    }
+  ]
+}

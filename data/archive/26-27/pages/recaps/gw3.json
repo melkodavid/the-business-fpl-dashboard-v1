@@ -1,0 +1,84 @@
+{
+  "gw": 3,
+  "headline": {
+    "type": "lineup-could-have-won",
+    "personKeys": [
+      "ostap"
+    ],
+    "text": "Ostap Tsymbalista's bench had the answer. The lineup didn't use it.",
+    "facts": {
+      "gw": 3,
+      "managerId": 99786,
+      "opponentId": 1857,
+      "actualScore": 46,
+      "optimalScore": 55,
+      "opponentScore": 53
+    },
+    "gw": 3
+  },
+  "secondaries": [
+    {
+      "type": "streak",
+      "personKeys": [
+        "david"
+      ],
+      "text": "David Melko makes it 3 on the bounce -- won every one.",
+      "facts": {
+        "managerId": 1857,
+        "streakType": "W",
+        "length": 3
+      },
+      "gw": 3
+    },
+    {
+      "type": "streak",
+      "personKeys": [
+        "noah"
+      ],
+      "text": "The winning streak reaches 3 for Noah Palladino.",
+      "facts": {
+        "managerId": 1425,
+        "streakType": "W",
+        "length": 3
+      },
+      "gw": 3
+    },
+    {
+      "type": "table-enter-top4",
+      "personKeys": [
+        "pat"
+      ],
+      "text": "Top 4 watch: Pat Takala is in.",
+      "facts": {
+        "managerId": 26227,
+        "rank": 4
+      },
+      "gw": 3
+    },
+    {
+      "type": "table-exit-top4",
+      "personKeys": [
+        "ibrahim"
+      ],
+      "text": "The top 4 has a vacancy: Ibrahim Abdulnour falls to 6.",
+      "facts": {
+        "managerId": 10210,
+        "rank": 6
+      },
+      "gw": 3
+    },
+    {
+      "type": "trade-value-flip",
+      "personKeys": [
+        "david"
+      ],
+      "text": "David Melko's trade luck just flipped -- this one's a net -7.",
+      "facts": {
+        "managerId": 1857,
+        "tradeId": 175698,
+        "netValue": -7
+      },
+      "gw": 3
+    }
+  ]
+}

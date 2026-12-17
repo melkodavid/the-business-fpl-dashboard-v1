@@ -1,0 +1,85 @@
+{
+  "gw": 14,
+  "headline": {
+    "type": "record-blowout",
+    "personKeys": [
+      "anthony",
+      "lu"
+    ],
+    "text": "Anthony Palladino sends Lu home early -- a 47-point demolition.",
+    "facts": {
+      "winnerId": 10375,
+      "loserId": 1377,
+      "margin": 47
+    },
+    "gw": 14
+  },
+  "secondaries": [
+    {
+      "type": "record-low-win",
+      "personKeys": [
+        "pat"
+      ],
+      "text": "Pat Takala wins with 29, the lowest winning score of the season.",
+      "facts": {
+        "managerId": 26227,
+        "score": 29
+      },
+      "gw": 14
+    },
+    {
+      "type": "record-low-gw",
+      "personKeys": [
+        "lu"
+      ],
+      "text": "New season low: Lu Palladino manages just 17.",
+      "facts": {
+        "managerId": 1377,
+        "score": 17
+      },
+      "gw": 14
+    },
+    {
+      "type": "bridesmaid-costly-loss",
+      "personKeys": [
+        "marshall"
+      ],
+      "text": "Big game, wrong result for Marshall Curtin-Dudzic. The bridesmaid curse says hello.",
+      "facts": {
+        "managerId": 1471,
+        "gw": 14,
+        "importance": 2.55
+      },
+      "gw": 14
+    },
+    {
+      "type": "lineup-could-have-won",
+      "personKeys": [
+        "ostap"
+      ],
+      "text": "Ostap Tsymbalista's bench had the answer. The lineup didn't use it.",
+      "facts": {
+        "gw": 14,
+        "managerId": 99786,
+        "opponentId": 1857,
+        "actualScore": 28,
+        "optimalScore": 38,
+        "opponentScore": 33
+      },
+      "gw": 14
+    },
+    {
+      "type": "trade-value-flip",
+      "personKeys": [
+        "marshall"
+      ],
+      "text": "Marshall Curtin-Dudzic's trade record just changed direction.",
+      "facts": {
+        "managerId": 1471,
+        "tradeId": 496477,
+        "netValue": -6
+      },
+      "gw": 14
+    }
+  ]
+}

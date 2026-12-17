@@ -1,0 +1,229 @@
+{
+  "status": "in_progress",
+  "awaitingRound": null,
+  "seeds": [
+    {
+      "managerId": 1377,
+      "seed": 1,
+      "basis": "last-season",
+      "lastSeasonRank": 1
+    },
+    {
+      "managerId": 1530,
+      "seed": 2,
+      "basis": "last-season",
+      "lastSeasonRank": 2
+    },
+    {
+      "managerId": 10375,
+      "seed": 3,
+      "basis": "last-season",
+      "lastSeasonRank": 4
+    },
+    {
+      "managerId": 1471,
+      "seed": 4,
+      "basis": "last-season",
+      "lastSeasonRank": 5
+    },
+    {
+      "managerId": 1947,
+      "seed": 5,
+      "basis": "last-season",
+      "lastSeasonRank": 6
+    },
+    {
+      "managerId": 10210,
+      "seed": 6,
+      "basis": "last-season",
+      "lastSeasonRank": 7
+    },
+    {
+      "managerId": 1425,
+      "seed": 7,
+      "basis": "last-season",
+      "lastSeasonRank": 8
+    },
+    {
+      "managerId": 1857,
+      "seed": 8,
+      "basis": "last-season",
+      "lastSeasonRank": 9
+    },
+    {
+      "managerId": 99786,
+      "seed": 9,
+      "basis": "last-season",
+      "lastSeasonRank": 10
+    },
+    {
+      "managerId": 26227,
+      "seed": 10,
+      "basis": "last-season",
+      "lastSeasonRank": 12
+    },
+    {
+      "managerId": 1501,
+      "seed": 11,
+      "basis": "new",
+      "lastSeasonRank": null
+    },
+    {
+      "managerId": 29975,
+      "seed": 12,
+      "basis": "new",
+      "lastSeasonRank": null
+    }
+  ],
+  "seedingSnapshotGw": 8,
+  "seedingBasis": {
+    "type": "last-season",
+    "label": "25/26"
+  },
+  "rounds": {
+    "round1": {
+      "gws": [
+        9
+      ],
+      "draw": [
+        {
+          "matchId": "r1-1",
+          "managerAId": 29975,
+          "managerBId": 99786,
+          "method": "manual"
+        },
+        {
+          "matchId": "r1-2",
+          "managerAId": 1501,
+          "managerBId": 1425,
+          "method": "manual"
+        },
+        {
+          "matchId": "r1-3",
+          "managerAId": 1947,
+          "managerBId": 1857,
+          "method": "manual"
+        },
+        {
+          "matchId": "r1-4",
+          "managerAId": 10210,
+          "managerBId": 26227,
+          "method": "manual"
+        }
+      ],
+      "results": [
+        {
+          "matchId": "r1-1",
+          "managerAId": 29975,
+          "managerBId": 99786,
+          "method": "manual",
+          "scoreA": 41,
+          "scoreB": 44,
+          "winnerId": 99786,
+          "replays": []
+        },
+        {
+          "matchId": "r1-2",
+          "managerAId": 1501,
+          "managerBId": 1425,
+          "method": "manual",
+          "scoreA": 39,
+          "scoreB": 29,
+          "winnerId": 1501,
+          "replays": []
+        },
+        {
+          "matchId": "r1-3",
+          "managerAId": 1947,
+          "managerBId": 1857,
+          "method": "manual",
+          "scoreA": 44,
+          "scoreB": 30,
+          "winnerId": 1947,
+          "replays": []
+        },
+        {
+          "matchId": "r1-4",
+          "managerAId": 10210,
+          "managerBId": 26227,
+          "method": "manual",
+          "scoreA": 38,
+          "scoreB": 40,
+          "winnerId": 26227,
+          "replays": []
+        }
+      ],
+      "legs": {
+        "9": {
+          "1377": 39,
+          "1425": 29,
+          "1471": 50,
+          "1501": 39,
+          "1530": 31,
+          "1857": 30,
+          "1947": 44,
+          "10210": 38,
+          "10375": 58,
+          "26227": 40,
+          "29975": 41,
+          "99786": 44
+        }
+      }
+    },
+    "round2": {
+      "gws": [
+        18,
+        19
+      ],
+      "draw": [
+        {
+          "matchId": "r2-1",
+          "managerAId": 10375,
+          "managerBId": 99786,
+          "method": "manual"
+        },
+        {
+          "matchId": "r2-2",
+          "managerAId": 1377,
+          "managerBId": 1501,
+          "method": "manual"
+        },
+        {
+          "matchId": "r2-3",
+          "managerAId": 1471,
+          "managerBId": 1947,
+          "method": "manual"
+        },
+        {
+          "matchId": "r2-4",
+          "managerAId": 1530,
+          "managerBId": 26227,
+          "method": "manual"
+        }
+      ],
+      "results": null,
+      "planned": null,
+      "legs": {}
+    },
+    "round3": {
+      "gws": [
+        27,
+        28
+      ],
+      "draw": null,
+      "results": null,
+      "planned": null,
+      "legs": {}
+    },
+    "round4": {
+      "gws": [
+        36
+      ],
+      "draw": null,
+      "results": null,
+      "legs": {}
+    }
+  },
+  "champion": null,
+  "_mock": false
+}

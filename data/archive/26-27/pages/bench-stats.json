@@ -1,0 +1,975 @@
+{
+  "perGw": {
+    "1": {
+      "1377": 2,
+      "1425": 11,
+      "1471": 2,
+      "1501": 5,
+      "1530": 1,
+      "1857": 12,
+      "1947": 5,
+      "10210": 0,
+      "10375": 1,
+      "26227": 0,
+      "29975": 3,
+      "99786": 1
+    },
+    "2": {
+      "1377": 3,
+      "1425": 2,
+      "1471": 5,
+      "1501": 3,
+      "1530": 0,
+      "1857": 10,
+      "1947": 2,
+      "10210": 0,
+      "10375": 5,
+      "26227": 11,
+      "29975": 0,
+      "99786": 13
+    },
+    "3": {
+      "1377": 2,
+      "1425": 9,
+      "1471": 0,
+      "1501": 2,
+      "1530": 2,
+      "1857": 5,
+      "1947": 8,
+      "10210": 1,
+      "10375": 8,
+      "26227": 3,
+      "29975": 2,
+      "99786": 12
+    },
+    "4": {
+      "1377": 14,
+      "1425": 13,
+      "1471": 1,
+      "1501": 5,
+      "1530": 0,
+      "1857": 14,
+      "1947": 4,
+      "10210": 0,
+      "10375": 15,
+      "26227": 6,
+      "29975": 7,
+      "99786": 7
+    },
+    "5": {
+      "1377": 2,
+      "1425": 1,
+      "1471": 6,
+      "1501": 3,
+      "1530": 0,
+      "1857": 12,
+      "1947": 13,
+      "10210": 0,
+      "10375": 4,
+      "26227": 0,
+      "29975": 3,
+      "99786": 32
+    },
+    "6": {
+      "1377": 5,
+      "1425": 9,
+      "1471": 2,
+      "1501": 2,
+      "1530": 2,
+      "1857": 1,
+      "1947": 6,
+      "10210": 0,
+      "10375": 12,
+      "26227": 0,
+      "29975": 0,
+      "99786": 3
+    },
+    "7": {
+      "1377": 13,
+      "1425": 2,
+      "1471": 1,
+      "1501": 3,
+      "1530": 3,
+      "1857": 11,
+      "1947": 6,
+      "10210": 2,
+      "10375": 26,
+      "26227": 0,
+      "29975": 7,
+      "99786": 10
+    },
+    "8": {
+      "1377": 11,
+      "1425": 1,
+      "1471": 0,
+      "1501": 7,
+      "1530": 1,
+      "1857": 7,
+      "1947": 19,
+      "10210": 0,
+      "10375": 7,
+      "26227": 0,
+      "29975": 10,
+      "99786": 10
+    },
+    "9": {
+      "1377": 2,
+      "1425": 4,
+      "1471": 20,
+      "1501": 9,
+      "1530": 3,
+      "1857": 8,
+      "1947": 7,
+      "10210": 1,
+      "10375": 4,
+      "26227": 9,
+      "29975": 4,
+      "99786": 7
+    },
+    "10": {
+      "1377": 9,
+      "1425": 9,
+      "1471": 16,
+      "1501": 9,
+      "1530": 2,
+      "1857": 5,
+      "1947": 7,
+      "10210": 2,
+      "10375": 6,
+      "26227": 2,
+      "29975": 8,
+      "99786": 9
+    },
+    "11": {
+      "1377": 5,
+      "1425": 11,
+      "1471": 5,
+      "1501": 18,
+      "1530": 4,
+      "1857": 5,
+      "1947": 2,
+      "10210": 3,
+      "10375": 9,
+      "26227": 0,
+      "29975": 0,
+      "99786": 14
+    },
+    "12": {
+      "1377": 4,
+      "1425": 8,
+      "1471": 7,
+      "1501": 8,
+      "1530": 5,
+      "1857": 12,
+      "1947": 3,
+      "10210": 3,
+      "10375": 12,
+      "26227": 0,
+      "29975": 0,
+      "99786": 3
+    },
+    "13": {
+      "1377": 9,
+      "1425": 3,
+      "1471": 2,
+      "1501": 12,
+      "1530": 6,
+      "1857": 5,
+      "1947": 3,
+      "10210": 2,
+      "10375": 8,
+      "26227": 0,
+      "29975": 0,
+      "99786": 3
+    },
+    "14": {
+      "1377": 8,
+      "1425": 3,
+      "1471": 4,
+      "1501": 5,
+      "1530": 8,
+      "1857": 24,
+      "1947": 14,
+      "10210": 0,
+      "10375": 5,
+      "26227": 0,
+      "29975": 6,
+      "99786": 14
+    },
+    "15": {
+      "1377": 1,
+      "1425": 6,
+      "1471": 0,
+      "1501": 14,
+      "1530": 4,
+      "1857": 9,
+      "1947": 3,
+      "10210": 0,
+      "10375": 17,
+      "26227": 3,
+      "29975": 0,
+      "99786": 10
+    }
+  },
+  "perManager": [
+    {
+      "managerId": 1377,
+      "managerName": "Lu’s Rules FC ****",
+      "benchPointsWasted": 90,
+      "couldHaveWonCount": 1,
+      "eligibleLossesOrDraws": 9
+    },
+    {
+      "managerId": 1425,
+      "managerName": "Pearl Street Pirates",
+      "benchPointsWasted": 92,
+      "couldHaveWonCount": 0,
+      "eligibleLossesOrDraws": 8
+    },
+    {
+      "managerId": 1471,
+      "managerName": "🥶CPR🥶",
+      "benchPointsWasted": 71,
+      "couldHaveWonCount": 0,
+      "eligibleLossesOrDraws": 6
+    },
+    {
+      "managerId": 1501,
+      "managerName": "Set Piece Fc",
+      "benchPointsWasted": 105,
+      "couldHaveWonCount": 2,
+      "eligibleLossesOrDraws": 6
+    },
+    {
+      "managerId": 1530,
+      "managerName": "Muks Militia",
+      "benchPointsWasted": 41,
+      "couldHaveWonCount": 0,
+      "eligibleLossesOrDraws": 11
+    },
+    {
+      "managerId": 1857,
+      "managerName": "i can fix him*",
+      "benchPointsWasted": 140,
+      "couldHaveWonCount": 0,
+      "eligibleLossesOrDraws": 4
+    },
+    {
+      "managerId": 1947,
+      "managerName": "FC General",
+      "benchPointsWasted": 102,
+      "couldHaveWonCount": 2,
+      "eligibleLossesOrDraws": 6
+    },
+    {
+      "managerId": 10210,
+      "managerName": "Syria FC**",
+      "benchPointsWasted": 14,
+      "couldHaveWonCount": 0,
+      "eligibleLossesOrDraws": 11
+    },
+    {
+      "managerId": 10375,
+      "managerName": "NEEN FC",
+      "benchPointsWasted": 139,
+      "couldHaveWonCount": 0,
+      "eligibleLossesOrDraws": 5
+    },
+    {
+      "managerId": 26227,
+      "managerName": "Mourinho’s Ego FT",
+      "benchPointsWasted": 34,
+      "couldHaveWonCount": 0,
+      "eligibleLossesOrDraws": 8
+    },
+    {
+      "managerId": 29975,
+      "managerName": "Zacharias United",
+      "benchPointsWasted": 50,
+      "couldHaveWonCount": 1,
+      "eligibleLossesOrDraws": 9
+    },
+    {
+      "managerId": 99786,
+      "managerName": "Patso Ball Fc",
+      "benchPointsWasted": 148,
+      "couldHaveWonCount": 3,
+      "eligibleLossesOrDraws": 8
+    }
+  ],
+  "couldHaveWonInstances": [
+    {
+      "gw": 3,
+      "managerId": 99786,
+      "opponentId": 1857,
+      "actualScore": 46,
+      "optimalScore": 55,
+      "opponentScore": 53
+    },
+    {
+      "gw": 7,
+      "managerId": 29975,
+      "opponentId": 1377,
+      "actualScore": 45,
+      "optimalScore": 52,
+      "opponentScore": 46
+    },
+    {
+      "gw": 8,
+      "managerId": 1501,
+      "opponentId": 1857,
+      "actualScore": 40,
+      "optimalScore": 45,
+      "opponentScore": 43
+    },
+    {
+      "gw": 8,
+      "managerId": 1947,
+      "opponentId": 1471,
+      "actualScore": 38,
+      "optimalScore": 55,
+      "opponentScore": 41
+    },
+    {
+      "gw": 10,
+      "managerId": 1377,
+      "opponentId": 1857,
+      "actualScore": 50,
+      "optimalScore": 56,
+      "opponentScore": 52
+    },
+    {
+      "gw": 10,
+      "managerId": 1947,
+      "opponentId": 1530,
+      "actualScore": 35,
+      "optimalScore": 42,
+      "opponentScore": 39
+    },
+    {
+      "gw": 11,
+      "managerId": 99786,
+      "opponentId": 1425,
+      "actualScore": 40,
+      "optimalScore": 51,
+      "opponentScore": 45
+    },
+    {
+      "gw": 13,
+      "managerId": 1501,
+      "opponentId": 29975,
+      "actualScore": 35,
+      "optimalScore": 43,
+      "opponentScore": 35
+    },
+    {
+      "gw": 14,
+      "managerId": 99786,
+      "opponentId": 1857,
+      "actualScore": 28,
+      "optimalScore": 38,
+      "opponentScore": 33
+    }
+  ],
+  "topBenchWeeks": [
+    {
+      "gw": 5,
+      "managerId": 99786,
+      "benchPoints": 32,
+      "players": [
+        {
+          "elementId": 552,
+          "playerName": "Brobbey",
+          "position": "FWD",
+          "points": 17,
+          "scoring": [
+            {
+              "text": "3 goals",
+              "points": 12
+            },
+            {
+              "text": "3 bonus",
+              "points": 3
+            }
+          ]
+        },
+        {
+          "elementId": 571,
+          "playerName": "Tzolakis",
+          "position": "GKP",
+          "points": 6,
+          "scoring": [
+            {
+              "text": "penalty save",
+              "points": 5
+            },
+            {
+              "text": "3 saves",
+              "points": 1
+            },
+            {
+              "text": "2 goals conceded",
+              "points": -1
+            },
+            {
+              "text": "yellow card",
+              "points": -1
+            }
+          ]
+        },
+        {
+          "elementId": 115,
+          "playerName": "De Cuyper",
+          "position": "DEF",
+          "points": 6,
+          "scoring": [
+            {
+              "text": "clean sheet",
+              "points": 4
+            },
+            {
+              "text": "1 bonus",
+              "points": 1
+            },
+            {
+              "text": "yellow card",
+              "points": -1
+            }
+          ]
+        },
+        {
+          "elementId": 214,
+          "playerName": "Kamada",
+          "position": "MID",
+          "points": 3,
+          "scoring": [
+            {
+              "text": "clean sheet",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "opponentId": 10210,
+      "ownScore": 43,
+      "opponentScore": 37,
+      "result": "W",
+      "couldHaveWon": false
+    },
+    {
+      "gw": 7,
+      "managerId": 10375,
+      "benchPoints": 26,
+      "players": [
+        {
+          "elementId": 379,
+          "playerName": "Isak",
+          "position": "FWD",
+          "points": 9,
+          "scoring": [
+            {
+              "text": "goal",
+              "points": 4
+            },
+            {
+              "text": "3 bonus",
+              "points": 3
+            }
+          ]
+        },
+        {
+          "elementId": 37,
+          "playerName": "Lindelöf",
+          "position": "DEF",
+          "points": 9,
+          "scoring": [
+            {
+              "text": "clean sheet",
+              "points": 4
+            },
+            {
+              "text": "defensive contribution",
+              "points": 2
+            },
+            {
+              "text": "1 bonus",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "elementId": 28,
+          "playerName": "Martinez",
+          "position": "GKP",
+          "points": 8,
+          "scoring": [
+            {
+              "text": "clean sheet",
+              "points": 4
+            },
+            {
+              "text": "4 saves",
+              "points": 1
+            },
+            {
+              "text": "1 bonus",
+              "points": 1
+            }
+          ]
+        }
+      ],
+      "opponentId": 1425,
+      "ownScore": 43,
+      "opponentScore": 37,
+      "result": "W",
+      "couldHaveWon": false
+    },
+    {
+      "gw": 14,
+      "managerId": 1857,
+      "benchPoints": 24,
+      "players": [
+        {
+          "elementId": 387,
+          "playerName": "O'Reilly",
+          "position": "DEF",
+          "points": 11,
+          "scoring": [
+            {
+              "text": "clean sheet",
+              "points": 4
+            },
+            {
+              "text": "assist",
+              "points": 3
+            },
+            {
+              "text": "2 bonus",
+              "points": 2
+            }
+          ]
+        },
+        {
+          "elementId": 157,
+          "playerName": "Estêvão",
+          "position": "MID",
+          "points": 8,
+          "scoring": [
+            {
+              "text": "goal",
+              "points": 5
+            },
+            {
+              "text": "2 bonus",
+              "points": 2
+            }
+          ]
+        },
+        {
+          "elementId": 350,
+          "playerName": "A.Becker",
+          "position": "GKP",
+          "points": 3,
+          "scoring": [
+            {
+              "text": "7 saves",
+              "points": 2
+            },
+            {
+              "text": "3 goals conceded",
+              "points": -1
+            }
+          ]
+        },
+        {
+          "elementId": 526,
+          "playerName": "Solanke",
+          "position": "FWD",
+          "points": 2,
+          "scoring": []
+        }
+      ],
+      "opponentId": 99786,
+      "ownScore": 33,
+      "opponentScore": 28,
+      "result": "W",
+      "couldHaveWon": false
+    },
+    {
+      "gw": 9,
+      "managerId": 1471,
+      "benchPoints": 20,
+      "players": [
+        {
+          "elementId": 492,
+          "playerName": "Awoniyi",
+          "position": "FWD",
+          "points": 9,
+          "scoring": [
+            {
+              "text": "goal",
+              "points": 4
+            },
+            {
+              "text": "3 bonus",
+              "points": 3
+            }
+          ]
+        },
+        {
+          "elementId": 557,
+          "playerName": "Penders",
+          "position": "GKP",
+          "points": 6,
+          "scoring": [
+            {
+              "text": "clean sheet",
+              "points": 4
+            },
+            {
+              "text": "3 saves",
+              "points": 1
+            },
+            {
+              "text": "yellow card",
+              "points": -1
+            }
+          ]
+        },
+        {
+          "elementId": 5,
+          "playerName": "J.Timber",
+          "position": "DEF",
+          "points": 5,
+          "scoring": [
+            {
+              "text": "clean sheet",
+              "points": 4
+            },
+            {
+              "text": "yellow card",
+              "points": -1
+            }
+          ]
+        }
+      ],
+      "opponentId": 26227,
+      "ownScore": 50,
+      "opponentScore": 40,
+      "result": "W",
+      "couldHaveWon": false
+    },
+    {
+      "gw": 8,
+      "managerId": 1947,
+      "benchPoints": 19,
+      "players": [
+        {
+          "elementId": 67,
+          "playerName": "Rayan",
+          "position": "MID",
+          "points": 10,
+          "scoring": [
+            {
+              "text": "goal",
+              "points": 5
+            },
+            {
+              "text": "defensive contribution",
+              "points": 2
+            },
+            {
+              "text": "clean sheet",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "elementId": 555,
+          "playerName": "Silva",
+          "position": "DEF",
+          "points": 8,
+          "scoring": [
+            {
+              "text": "clean sheet",
+              "points": 4
+            },
+            {
+              "text": "defensive contribution",
+              "points": 2
+            }
+          ]
+        },
+        {
+          "elementId": 412,
+          "playerName": "Lammens",
+          "position": "GKP",
+          "points": 1,
+          "scoring": [
+            {
+              "text": "3 goals conceded",
+              "points": -1
+            }
+          ]
+        }
+      ],
+      "opponentId": 1471,
+      "ownScore": 38,
+      "opponentScore": 41,
+      "result": "L",
+      "couldHaveWon": true
+    },
+    {
+      "gw": 11,
+      "managerId": 1501,
+      "benchPoints": 18,
+      "players": [
+        {
+          "elementId": 271,
+          "playerName": "Muniz",
+          "position": "FWD",
+          "points": 8,
+          "scoring": [
+            {
+              "text": "goal",
+              "points": 4
+            },
+            {
+              "text": "2 bonus",
+              "points": 2
+            }
+          ]
+        },
+        {
+          "elementId": 82,
+          "playerName": "Kelleher",
+          "position": "GKP",
+          "points": 6,
+          "scoring": [
+            {
+              "text": "clean sheet",
+              "points": 4
+            }
+          ]
+        },
+        {
+          "elementId": 332,
+          "playerName": "Justin",
+          "position": "DEF",
+          "points": 4,
+          "scoring": [
+            {
+              "text": "defensive contribution",
+              "points": 2
+            }
+          ]
+        }
+      ],
+      "opponentId": 26227,
+      "ownScore": 43,
+      "opponentScore": 30,
+      "result": "W",
+      "couldHaveWon": false
+    },
+    {
+      "gw": 15,
+      "managerId": 10375,
+      "benchPoints": 17,
+      "players": [
+        {
+          "elementId": 554,
+          "playerName": "Tzolis",
+          "position": "MID",
+          "points": 9,
+          "scoring": [
+            {
+              "text": "2 assists",
+              "points": 6
+            },
+            {
+              "text": "1 bonus",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "elementId": 33,
+          "playerName": "Mings",
+          "position": "DEF",
+          "points": 6,
+          "scoring": [
+            {
+              "text": "clean sheet",
+              "points": 4
+            }
+          ]
+        },
+        {
+          "elementId": 28,
+          "playerName": "Martinez",
+          "position": "GKP",
+          "points": 2,
+          "scoring": [
+            {
+              "text": "4 saves",
+              "points": 1
+            },
+            {
+              "text": "3 goals conceded",
+              "points": -1
+            }
+          ]
+        }
+      ],
+      "opponentId": 10210,
+      "ownScore": 37,
+      "opponentScore": 35,
+      "result": "W",
+      "couldHaveWon": false
+    },
+    {
+      "gw": 10,
+      "managerId": 1471,
+      "benchPoints": 16,
+      "players": [
+        {
+          "elementId": 542,
+          "playerName": "E.Le Fée",
+          "position": "MID",
+          "points": 11,
+          "scoring": [
+            {
+              "text": "goal",
+              "points": 5
+            },
+            {
+              "text": "3 bonus",
+              "points": 3
+            },
+            {
+              "text": "clean sheet",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "elementId": 557,
+          "playerName": "Penders",
+          "position": "GKP",
+          "points": 2,
+          "scoring": []
+        },
+        {
+          "elementId": 492,
+          "playerName": "Awoniyi",
+          "position": "FWD",
+          "points": 2,
+          "scoring": []
+        },
+        {
+          "elementId": 582,
+          "playerName": "Madjo",
+          "position": "FWD",
+          "points": 1,
+          "scoring": []
+        }
+      ],
+      "opponentId": 10375,
+      "ownScore": 45,
+      "opponentScore": 30,
+      "result": "W",
+      "couldHaveWon": false
+    },
+    {
+      "gw": 4,
+      "managerId": 10375,
+      "benchPoints": 15,
+      "players": [
+        {
+          "elementId": 384,
+          "playerName": "Donnarumma",
+          "position": "GKP",
+          "points": 7,
+          "scoring": [
+            {
+              "text": "clean sheet",
+              "points": 4
+            },
+            {
+              "text": "3 saves",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "elementId": 452,
+          "playerName": "Bruno G.",
+          "position": "MID",
+          "points": 7,
+          "scoring": [
+            {
+              "text": "goal",
+              "points": 5
+            },
+            {
+              "text": "1 bonus",
+              "points": 1
+            }
+          ]
+        },
+        {
+          "elementId": 631,
+          "playerName": "Mbaye",
+          "position": "MID",
+          "points": 1,
+          "scoring": []
+        }
+      ],
+      "opponentId": 10210,
+      "ownScore": 34,
+      "opponentScore": 24,
+      "result": "W",
+      "couldHaveWon": false
+    },
+    {
+      "gw": 15,
+      "managerId": 1501,
+      "benchPoints": 14,
+      "players": [
+        {
+          "elementId": 649,
+          "playerName": "Fernandez-Pardo",
+          "position": "FWD",
+          "points": 13,
+          "scoring": [
+            {
+              "text": "2 goals",
+              "points": 8
+            },
+            {
+              "text": "3 bonus",
+              "points": 3
+            }
+          ]
+        },
+        {
+          "elementId": 529,
+          "playerName": "Roefs",
+          "position": "GKP",
+          "points": 1,
+          "scoring": [
+            {
+              "text": "2 goals conceded",
+              "points": -1
+            }
+          ]
+        }
+      ],
+      "opponentId": 1425,
+      "ownScore": 48,
+      "opponentScore": 30,
+      "result": "W",
+      "couldHaveWon": false
+    }
+  ]
+}

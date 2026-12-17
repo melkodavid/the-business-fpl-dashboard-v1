@@ -1,0 +1,88 @@
+{
+  "gw": 5,
+  "headline": {
+    "type": "streak",
+    "personKeys": [
+      "mitch"
+    ],
+    "text": "3-game winning streak for Mitch Grice.",
+    "facts": {
+      "managerId": 1947,
+      "streakType": "W",
+      "length": 3
+    },
+    "gw": 5
+  },
+  "secondaries": [
+    {
+      "type": "streak",
+      "personKeys": [
+        "anthony"
+      ],
+      "text": "Still going: Anthony Palladino is on a 3-game winning streak.",
+      "facts": {
+        "managerId": 10375,
+        "streakType": "W",
+        "length": 3
+      },
+      "gw": 5
+    },
+    {
+      "type": "lineup-59-club",
+      "personKeys": [
+        "marshall"
+      ],
+      "text": "Marshall Curtin-Dudzic gets the 59 Club treatment: J.Timber off at the hour, minus one.",
+      "facts": {
+        "gw": 5,
+        "managerId": 1471,
+        "elementId": 5,
+        "playerName": "J.Timber",
+        "fixtureId": 42
+      },
+      "gw": 5
+    },
+    {
+      "type": "lu-post-mark-tracker",
+      "personKeys": [
+        "lu"
+      ],
+      "text": "Checking in on Life After Mark: Lu Palladino is 11.",
+      "facts": {
+        "managerId": 1377,
+        "rank": 11,
+        "total": 3
+      },
+      "gw": 5
+    },
+    {
+      "type": "gauntlet-progress",
+      "personKeys": [
+        "carmine"
+      ],
+      "text": "Still in the gauntlet: Carmine Francella stands at 1 from 2 against the family.",
+      "facts": {
+        "managerId": 1501,
+        "wins": 1,
+        "played": 2,
+        "length": 3
+      },
+      "gw": 5
+    },
+    {
+      "type": "lineup-59-club",
+      "personKeys": [
+        "anthony"
+      ],
+      "text": "Pulled at 59. Bruno G. joins the club, courtesy of Neen.",
+      "facts": {
+        "gw": 5,
+        "managerId": 10375,
+        "elementId": 452,
+        "playerName": "Bruno G.",
+        "fixtureId": 42
+      },
+      "gw": 5
+    }
+  ]
+}

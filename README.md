@@ -9,7 +9,18 @@ and no build step, so GitHub Pages can serve the repo directly.
 
 ## Season rollover checklist
 
-Run through this at the start of each new season, before the first real Action run:
+Run through this at the start of each new season, before the first real Action run.
+
+**First, keep last season's history** (lineups, points and results are already
+saved in `data/archive/{season}/`):
+
+- Add last season's final table and champion to `data/history-seasons.json`
+  (copy them from `data/archive/{season}/pages/history.json`). Without this the
+  History page forgets that season.
+- In the league's Google Sheet, rename the **Predictions** tab (and **LiveLog**,
+  if there is one) to include the season, e.g. `Predictions 26-27`. Picks are
+  filed by gameweek number only, so next season's would otherwise overwrite
+  them. The script makes fresh tabs by itself.
 
 1. **Verify returning managers' `personKey`s are unchanged.** `personKey` is derived
    automatically from each manager's FPL account first name (lowercased — see

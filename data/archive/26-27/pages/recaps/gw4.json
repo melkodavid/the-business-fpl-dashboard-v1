@@ -1,0 +1,81 @@
+{
+  "gw": 4,
+  "headline": {
+    "type": "record-blowout",
+    "personKeys": [
+      "ostap",
+      "muk"
+    ],
+    "text": "Call it what it is: Ostap Tsymbalista won by 33, and Muk P was there for it.",
+    "facts": {
+      "winnerId": 99786,
+      "loserId": 1530,
+      "margin": 33
+    },
+    "gw": 4
+  },
+  "secondaries": [
+    {
+      "type": "bridesmaid-costly-loss",
+      "personKeys": [
+        "pat"
+      ],
+      "text": "Pat Takala drops a big one. We've seen this story before.",
+      "facts": {
+        "managerId": 26227,
+        "gw": 4,
+        "importance": 2.56
+      },
+      "gw": 4
+    },
+    {
+      "type": "luck-snakebit",
+      "personKeys": [
+        "carmine"
+      ],
+      "text": "Snakebit: Carmine Francella had one of the best scores this week and lost anyway.",
+      "facts": {
+        "managerId": 1501,
+        "opponentId": 1425
+      },
+      "gw": 4
+    },
+    {
+      "type": "record-high-loss",
+      "personKeys": [
+        "carmine"
+      ],
+      "text": "Harsh: Carmine Francella puts up 55 and goes home with nothing.",
+      "facts": {
+        "managerId": 1501,
+        "score": 55
+      },
+      "gw": 4
+    },
+    {
+      "type": "luck-robbery",
+      "personKeys": [
+        "anthony"
+      ],
+      "text": "Neen shouldn't have won this one. But here we are.",
+      "facts": {
+        "managerId": 10375,
+        "opponentId": 10210
+      },
+      "gw": 4
+    },
+    {
+      "type": "generation-sweep",
+      "personKeys": [
+        "ostap",
+        "anthony"
+      ],
+      "text": "The 2000s swept every cross-generation matchup this week, 2-0.",
+      "facts": {
+        "generation": "2000s",
+        "count": 2
+      },
+      "gw": 4
+    }
+  ]
+}

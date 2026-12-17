@@ -3448,8 +3448,8 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
   .nav-wide:hover .nav-group-links, .nav-wide:focus-within .nav-group-links, .nav-wide[open] .nav-group-links { display: grid; grid-template-columns: repeat(2, max-content); align-items: start; column-gap: 0.4rem; padding-bottom: 0.4rem; }
   .nav-wide .nav-group-links a { padding-top: 0.55rem; padding-bottom: 0.55rem; }
 }
-@media (min-width: 1100px) {
-  .nav-wide:hover .nav-group-links, .nav-wide:focus-within .nav-group-links, .nav-wide[open] .nav-group-links { grid-template-columns: repeat(4, max-content); }
+@media (min-width: 980px) {
+  .nav-wide:hover .nav-group-links, .nav-wide:focus-within .nav-group-links, .nav-wide[open] .nav-group-links { grid-template-columns: repeat(3, max-content); }
 }
 
 /* Season Story (js/render/seasonStory.js). */

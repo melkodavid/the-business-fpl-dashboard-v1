@@ -1,0 +1,75 @@
+{
+  "gw": 2,
+  "headline": {
+    "type": "trade-ex-factor",
+    "personKeys": [
+      "zac",
+      "carmine"
+    ],
+    "text": "Zac Collins cut Hall loose. Hall just scored 11 against them.",
+    "facts": {
+      "oldManagerId": 29975,
+      "opponentId": 1501,
+      "elementId": 449,
+      "playerName": "Hall",
+      "points": 11
+    },
+    "gw": 2
+  },
+  "secondaries": [
+    {
+      "type": "table-new-leader",
+      "personKeys": [
+        "carmine",
+        "noah"
+      ],
+      "text": "Top spot belongs to Carmine Francella now. Noah Palladino will want it back.",
+      "facts": {
+        "newLeaderId": 1501,
+        "previousLeaderId": 1425
+      },
+      "gw": 2
+    },
+    {
+      "type": "family-cousin-clash",
+      "personKeys": [
+        "lu",
+        "noah"
+      ],
+      "text": "Ernesto vs. Tongar: The Sperm Derby. Lu vs. Noah Palladino -- which seed will prevail?",
+      "facts": {
+        "homeManagerId": 1377,
+        "awayManagerId": 1425,
+        "homePoints": 30,
+        "awayPoints": 32,
+        "relation": "cousin"
+      },
+      "gw": 2
+    },
+    {
+      "type": "lu-post-mark-tracker",
+      "personKeys": [
+        "lu"
+      ],
+      "text": "The Life After Mark tracker: Lu Palladino, rank 10.",
+      "facts": {
+        "managerId": 1377,
+        "rank": 10,
+        "total": 0
+      },
+      "gw": 2
+    },
+    {
+      "type": "generation-sweep",
+      "personKeys": [
+        "pat"
+      ],
+      "text": "97s vs. everyone else this week: 97s wins all 1.",
+      "facts": {
+        "generation": "97s",
+        "count": 1
+      },
+      "gw": 2
+    }
+  ]
+}

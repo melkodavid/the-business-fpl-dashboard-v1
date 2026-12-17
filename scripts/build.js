@@ -36,6 +36,7 @@ import { computeMatchupOdds, attachOdds, predictLineups } from "./stats/matchupO
 import { gatherOddsInputs } from "./fetch/oddsInputs.js";
 import { fetchLiveLog, fetchRevealedPicks } from "./fetch/predictions.js";
 import { saveArchive } from "./archive/archive.js";
+import { saveSeasonRecord } from "./archive/seasonRecord.js";
 import { computePredictions, computePlPredictions, plFixtureKey, plFixturesFor } from "./stats/predictions.js";
 import { computeScheduleSwap } from "./stats/scheduleSwap.js";
 import { computeSeasonStory } from "./stats/seasonStory.js";
@@ -304,6 +305,10 @@ async function main() {
     draftCompleted: Boolean(draftInfo?.draft_completed),
     mock: MOCK,
   });
+
+  // Last, so the copies of the stats pages are this build's. Lineups, points and
+  // results can't be fetched again once FPL resets for a new season.
+  if (!MOCK) saveSeasonRecord({ dir: join(DATA_DIR, "archive"), season: currentSeasonLabel, raw, dataDir: DATA_DIR });
 
   console.log(`Build complete (${MOCK ? "mock" : "live"} data). Finished GWs: ${context.finishedGws.join(", ")}`);
 }

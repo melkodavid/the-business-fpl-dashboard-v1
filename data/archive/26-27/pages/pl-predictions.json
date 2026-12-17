@@ -1,0 +1,1382 @@
+{
+  "enabled": true,
+  "gw": 16,
+  "deadline": "2026-12-19T11:00:00Z",
+  "teams": {
+    "1": {
+      "name": "Arsenal",
+      "short": "ARS",
+      "code": 3
+    },
+    "2": {
+      "name": "Aston Villa",
+      "short": "AVL",
+      "code": 7
+    },
+    "3": {
+      "name": "Bournemouth",
+      "short": "BOU",
+      "code": 91
+    },
+    "4": {
+      "name": "Brentford",
+      "short": "BRE",
+      "code": 94
+    },
+    "5": {
+      "name": "Brighton",
+      "short": "BHA",
+      "code": 36
+    },
+    "6": {
+      "name": "Chelsea",
+      "short": "CHE",
+      "code": 8
+    },
+    "7": {
+      "name": "Coventry City",
+      "short": "COV",
+      "code": 9
+    },
+    "8": {
+      "name": "Crystal Palace",
+      "short": "CRY",
+      "code": 31
+    },
+    "9": {
+      "name": "Everton",
+      "short": "EVE",
+      "code": 11
+    },
+    "10": {
+      "name": "Fulham",
+      "short": "FUL",
+      "code": 54
+    },
+    "11": {
+      "name": "Hull City",
+      "short": "HUL",
+      "code": 88
+    },
+    "12": {
+      "name": "Ipswich Town",
+      "short": "IPS",
+      "code": 40
+    },
+    "13": {
+      "name": "Leeds",
+      "short": "LEE",
+      "code": 2
+    },
+    "14": {
+      "name": "Liverpool",
+      "short": "LIV",
+      "code": 14
+    },
+    "15": {
+      "name": "Man City",
+      "short": "MCI",
+      "code": 43
+    },
+    "16": {
+      "name": "Man Utd",
+      "short": "MUN",
+      "code": 1
+    },
+    "17": {
+      "name": "Newcastle",
+      "short": "NEW",
+      "code": 4
+    },
+    "18": {
+      "name": "Nott'm Forest",
+      "short": "NFO",
+      "code": 17
+    },
+    "19": {
+      "name": "Spurs",
+      "short": "TOT",
+      "code": 6
+    },
+    "20": {
+      "name": "Sunderland",
+      "short": "SUN",
+      "code": 56
+    }
+  },
+  "fixtures": [
+    {
+      "key": "pl153",
+      "home": 4,
+      "away": 17,
+      "kickoff": "2026-12-19T12:30:00Z"
+    },
+    {
+      "key": "pl152",
+      "home": 3,
+      "away": 7,
+      "kickoff": "2026-12-19T15:00:00Z"
+    },
+    {
+      "key": "pl156",
+      "home": 13,
+      "away": 10,
+      "kickoff": "2026-12-19T15:00:00Z"
+    },
+    {
+      "key": "pl158",
+      "home": 15,
+      "away": 11,
+      "kickoff": "2026-12-19T15:00:00Z"
+    },
+    {
+      "key": "pl157",
+      "home": 14,
+      "away": 19,
+      "kickoff": "2026-12-19T17:30:00Z"
+    },
+    {
+      "key": "pl154",
+      "home": 5,
+      "away": 12,
+      "kickoff": "2026-12-20T14:00:00Z"
+    },
+    {
+      "key": "pl159",
+      "home": 18,
+      "away": 9,
+      "kickoff": "2026-12-20T14:00:00Z"
+    },
+    {
+      "key": "pl160",
+      "home": 20,
+      "away": 8,
+      "kickoff": "2026-12-20T14:00:00Z"
+    },
+    {
+      "key": "pl151",
+      "home": 1,
+      "away": 16,
+      "kickoff": "2026-12-20T16:30:00Z"
+    },
+    {
+      "key": "pl155",
+      "home": 6,
+      "away": 2,
+      "kickoff": "2026-12-21T20:00:00Z"
+    }
+  ],
+  "weeks": [
+    {
+      "gw": 9,
+      "fixtures": [
+        {
+          "key": "pl84",
+          "home": 6,
+          "away": 16,
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl82",
+          "home": 3,
+          "away": 13,
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl83",
+          "home": 4,
+          "away": 18,
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl85",
+          "home": 7,
+          "away": 20,
+          "score": [
+            3,
+            1
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl86",
+          "home": 11,
+          "away": 12,
+          "score": [
+            2,
+            2
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl88",
+          "home": 15,
+          "away": 5,
+          "score": [
+            0,
+            1
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl90",
+          "home": 19,
+          "away": 8,
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl81",
+          "home": 2,
+          "away": 10,
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl87",
+          "home": 14,
+          "away": 1,
+          "score": [
+            0,
+            1
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl89",
+          "home": 17,
+          "away": 9,
+          "score": [
+            0,
+            1
+          ],
+          "result": "A"
+        }
+      ],
+      "picks": {
+        "david": {
+          "pl84": "H",
+          "pl82": "D",
+          "pl83": "D",
+          "pl85": "H",
+          "pl86": "H",
+          "pl88": "H",
+          "pl90": "H",
+          "pl81": "H",
+          "pl87": "D",
+          "pl89": "D"
+        },
+        "anthony": {
+          "pl84": "D",
+          "pl82": "H",
+          "pl83": "A",
+          "pl85": "A",
+          "pl86": "H",
+          "pl88": "H",
+          "pl90": "H",
+          "pl81": "H",
+          "pl87": "H",
+          "pl89": "H"
+        },
+        "lu": {
+          "pl84": "H",
+          "pl82": "H",
+          "pl83": "A",
+          "pl85": "A",
+          "pl88": "H",
+          "pl90": "H",
+          "pl81": "H",
+          "pl86": "H",
+          "pl87": "D",
+          "pl89": "A"
+        },
+        "marshall": {
+          "pl84": "H",
+          "pl82": "D",
+          "pl83": "H",
+          "pl85": "A",
+          "pl86": "D",
+          "pl88": "H",
+          "pl90": "H",
+          "pl81": "H",
+          "pl87": "D",
+          "pl89": "A"
+        }
+      },
+      "complete": true
+    },
+    {
+      "gw": 10,
+      "fixtures": [
+        {
+          "key": "pl94",
+          "home": 9,
+          "away": 7,
+          "score": [
+            3,
+            1
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl97",
+          "home": 13,
+          "away": 19,
+          "score": [
+            1,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl91",
+          "home": 1,
+          "away": 11,
+          "score": [
+            1,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl95",
+          "home": 10,
+          "away": 17,
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl99",
+          "home": 18,
+          "away": 15,
+          "score": [
+            3,
+            1
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl92",
+          "home": 5,
+          "away": 4,
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl93",
+          "home": 8,
+          "away": 14,
+          "score": [
+            1,
+            3
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl96",
+          "home": 12,
+          "away": 3,
+          "score": [
+            1,
+            2
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl100",
+          "home": 20,
+          "away": 6,
+          "score": [
+            1,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl98",
+          "home": 16,
+          "away": 2,
+          "score": [
+            4,
+            4
+          ],
+          "result": "D"
+        }
+      ],
+      "picks": {
+        "lu": {
+          "pl94": "H",
+          "pl97": "A",
+          "pl91": "H",
+          "pl95": "H",
+          "pl99": "A",
+          "pl92": "D",
+          "pl93": "A",
+          "pl96": "A",
+          "pl100": "A",
+          "pl98": "A"
+        },
+        "david": {
+          "pl94": "H",
+          "pl97": "D",
+          "pl91": "H",
+          "pl95": "A",
+          "pl99": "A",
+          "pl92": "D",
+          "pl93": "A",
+          "pl96": "A",
+          "pl100": "A",
+          "pl98": "A"
+        },
+        "anthony": {
+          "pl94": "H",
+          "pl97": "A",
+          "pl91": "H",
+          "pl95": "D",
+          "pl99": "D",
+          "pl92": "H",
+          "pl93": "A",
+          "pl96": "A",
+          "pl100": "A",
+          "pl98": "A"
+        },
+        "marshall": {
+          "pl94": "H",
+          "pl97": "H",
+          "pl91": "H",
+          "pl95": "H",
+          "pl99": "A",
+          "pl92": "H",
+          "pl93": "A",
+          "pl96": "A",
+          "pl100": "A",
+          "pl98": "A"
+        }
+      },
+      "complete": true
+    },
+    {
+      "gw": 11,
+      "fixtures": [
+        {
+          "key": "pl108",
+          "home": 15,
+          "away": 10,
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl101",
+          "home": 2,
+          "away": 20,
+          "score": [
+            0,
+            0
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl102",
+          "home": 3,
+          "away": 18,
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl104",
+          "home": 6,
+          "away": 13,
+          "score": [
+            1,
+            4
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl105",
+          "home": 7,
+          "away": 8,
+          "score": [
+            3,
+            2
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl110",
+          "home": 19,
+          "away": 12,
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl109",
+          "home": 17,
+          "away": 1,
+          "score": [
+            2,
+            2
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl106",
+          "home": 11,
+          "away": 5,
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl107",
+          "home": 14,
+          "away": 16,
+          "score": [
+            4,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl103",
+          "home": 4,
+          "away": 9,
+          "score": [
+            4,
+            0
+          ],
+          "result": "H"
+        }
+      ],
+      "picks": {
+        "marshall": {
+          "pl108": "H",
+          "pl101": "H",
+          "pl102": "H",
+          "pl104": "H",
+          "pl105": "D",
+          "pl110": "D",
+          "pl109": "A",
+          "pl106": "A",
+          "pl107": "H",
+          "pl103": "H"
+        },
+        "david": {
+          "pl108": "H",
+          "pl101": "H",
+          "pl102": "D",
+          "pl104": "D",
+          "pl105": "H",
+          "pl110": "H",
+          "pl109": "A",
+          "pl106": "A",
+          "pl107": "H",
+          "pl103": "A"
+        }
+      },
+      "complete": true
+    },
+    {
+      "gw": 12,
+      "fixtures": [
+        {
+          "key": "pl119",
+          "home": 18,
+          "away": 6,
+          "score": [
+            3,
+            2
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl117",
+          "home": 13,
+          "away": 7,
+          "score": [
+            3,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl118",
+          "home": 16,
+          "away": 4,
+          "score": [
+            0,
+            4
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl116",
+          "home": 12,
+          "away": 2,
+          "score": [
+            2,
+            2
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl114",
+          "home": 9,
+          "away": 14,
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl112",
+          "home": 5,
+          "away": 17,
+          "score": [
+            0,
+            1
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl113",
+          "home": 8,
+          "away": 11,
+          "score": [
+            2,
+            3
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl115",
+          "home": 10,
+          "away": 3,
+          "score": [
+            1,
+            2
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl120",
+          "home": 20,
+          "away": 19,
+          "score": [
+            0,
+            2
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl111",
+          "home": 1,
+          "away": 15,
+          "score": [
+            2,
+            2
+          ],
+          "result": "D"
+        }
+      ],
+      "picks": {
+        "lu": {
+          "pl119": "D",
+          "pl117": "H",
+          "pl118": "A",
+          "pl116": "A",
+          "pl114": "H",
+          "pl112": "H",
+          "pl113": "A",
+          "pl115": "A",
+          "pl120": "D",
+          "pl111": "D"
+        },
+        "anthony": {
+          "pl119": "D",
+          "pl117": "H",
+          "pl118": "A",
+          "pl116": "A",
+          "pl114": "A",
+          "pl112": "H",
+          "pl113": "A",
+          "pl115": "D",
+          "pl120": "A",
+          "pl111": "H"
+        },
+        "carmine": {
+          "pl119": "D",
+          "pl117": "D",
+          "pl118": "A",
+          "pl116": "D",
+          "pl114": "A",
+          "pl112": "H",
+          "pl113": "A",
+          "pl115": "D",
+          "pl120": "H",
+          "pl111": "D"
+        },
+        "david": {
+          "pl119": "D",
+          "pl117": "H",
+          "pl118": "A",
+          "pl116": "D",
+          "pl114": "A",
+          "pl112": "H",
+          "pl113": "D",
+          "pl115": "A",
+          "pl120": "A",
+          "pl111": "D"
+        },
+        "marshall": {
+          "pl119": "A",
+          "pl117": "H",
+          "pl118": "D",
+          "pl116": "A",
+          "pl114": "A",
+          "pl112": "H",
+          "pl113": "D",
+          "pl115": "D",
+          "pl120": "H",
+          "pl111": "H"
+        }
+      },
+      "complete": true
+    },
+    {
+      "gw": 13,
+      "fixtures": [
+        {
+          "key": "pl125",
+          "home": 7,
+          "away": 12,
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl124",
+          "home": 6,
+          "away": 8,
+          "score": [
+            2,
+            1
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl126",
+          "home": 11,
+          "away": 18,
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl127",
+          "home": 14,
+          "away": 20,
+          "score": [
+            2,
+            1
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl128",
+          "home": 15,
+          "away": 13,
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl121",
+          "home": 2,
+          "away": 9,
+          "score": [
+            2,
+            1
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl122",
+          "home": 3,
+          "away": 5,
+          "score": [
+            0,
+            0
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl123",
+          "home": 4,
+          "away": 1,
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl129",
+          "home": 17,
+          "away": 16,
+          "score": [
+            2,
+            1
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl130",
+          "home": 19,
+          "away": 10,
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
+        }
+      ],
+      "picks": {
+        "marshall": {
+          "pl125": "D",
+          "pl124": "H",
+          "pl126": "A",
+          "pl127": "H",
+          "pl128": "D",
+          "pl121": "H",
+          "pl122": "D",
+          "pl123": "A",
+          "pl129": "H",
+          "pl130": "H"
+        },
+        "david": {
+          "pl125": "D",
+          "pl124": "H",
+          "pl126": "A",
+          "pl127": "H",
+          "pl128": "H",
+          "pl121": "D",
+          "pl122": "H",
+          "pl123": "A",
+          "pl129": "D",
+          "pl130": "H"
+        },
+        "lu": {
+          "pl125": "A",
+          "pl124": "H",
+          "pl126": "A",
+          "pl127": "D",
+          "pl128": "H",
+          "pl121": "H",
+          "pl122": "D",
+          "pl123": "D",
+          "pl129": "H",
+          "pl130": "H"
+        },
+        "anthony": {
+          "pl125": "A",
+          "pl124": "H",
+          "pl126": "A",
+          "pl127": "H",
+          "pl128": "H",
+          "pl121": "D",
+          "pl122": "A",
+          "pl123": "A",
+          "pl129": "H",
+          "pl130": "H"
+        }
+      },
+      "complete": true
+    },
+    {
+      "gw": 14,
+      "fixtures": [
+        {
+          "key": "pl134",
+          "home": 6,
+          "away": 14,
+          "score": [
+            3,
+            0
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl131",
+          "home": 2,
+          "away": 8,
+          "score": [
+            3,
+            3
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl132",
+          "home": 3,
+          "away": 11,
+          "score": [
+            0,
+            2
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl136",
+          "home": 13,
+          "away": 12,
+          "score": [
+            2,
+            1
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl137",
+          "home": 16,
+          "away": 7,
+          "score": [
+            3,
+            1
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl139",
+          "home": 18,
+          "away": 5,
+          "score": [
+            0,
+            0
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl133",
+          "home": 4,
+          "away": 15,
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl135",
+          "home": 9,
+          "away": 10,
+          "score": [
+            2,
+            2
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl138",
+          "home": 17,
+          "away": 20,
+          "score": [
+            0,
+            1
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl140",
+          "home": 19,
+          "away": 1,
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
+        }
+      ],
+      "picks": {
+        "anthony": {
+          "pl134": "D",
+          "pl131": "H",
+          "pl132": "H",
+          "pl136": "H",
+          "pl137": "D",
+          "pl139": "A",
+          "pl133": "A",
+          "pl135": "D",
+          "pl138": "H",
+          "pl140": "A"
+        },
+        "marshall": {
+          "pl134": "D",
+          "pl131": "H",
+          "pl132": "H",
+          "pl136": "H",
+          "pl137": "H",
+          "pl139": "D",
+          "pl133": "A",
+          "pl135": "A",
+          "pl138": "H",
+          "pl140": "A"
+        },
+        "david": {
+          "pl134": "A",
+          "pl131": "H",
+          "pl132": "H",
+          "pl136": "H",
+          "pl137": "H",
+          "pl139": "D",
+          "pl133": "A",
+          "pl135": "H",
+          "pl138": "D",
+          "pl140": "A"
+        }
+      },
+      "complete": true
+    },
+    {
+      "gw": 15,
+      "fixtures": [
+        {
+          "key": "pl145",
+          "home": 10,
+          "away": 4,
+          "score": [
+            0,
+            2
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl147",
+          "home": 12,
+          "away": 17,
+          "score": [
+            0,
+            3
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl148",
+          "home": 14,
+          "away": 13,
+          "score": [
+            0,
+            0
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl149",
+          "home": 15,
+          "away": 6,
+          "score": [
+            3,
+            3
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl141",
+          "home": 1,
+          "away": 3,
+          "score": [
+            4,
+            1
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl142",
+          "home": 5,
+          "away": 9,
+          "score": [
+            2,
+            1
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl150",
+          "home": 20,
+          "away": 18,
+          "score": [
+            2,
+            2
+          ],
+          "result": "D"
+        },
+        {
+          "key": "pl143",
+          "home": 7,
+          "away": 2,
+          "score": [
+            0,
+            6
+          ],
+          "result": "A"
+        },
+        {
+          "key": "pl144",
+          "home": 8,
+          "away": 16,
+          "score": [
+            2,
+            1
+          ],
+          "result": "H"
+        },
+        {
+          "key": "pl146",
+          "home": 11,
+          "away": 19,
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
+        }
+      ],
+      "picks": {
+        "david": {
+          "pl145": "A",
+          "pl147": "D",
+          "pl148": "H",
+          "pl149": "H",
+          "pl141": "A",
+          "pl142": "D",
+          "pl150": "A",
+          "pl143": "A",
+          "pl144": "A",
+          "pl146": "A"
+        }
+      },
+      "complete": true
+    }
+  ],
+  "table": [
+    {
+      "personKey": "lu",
+      "managerId": 1377,
+      "played": 40,
+      "correct": 19,
+      "weeks": 4,
+      "bestWeek": 6,
+      "perfectWeeks": 0,
+      "streak": 0,
+      "bestStreak": 5,
+      "boldCalls": 4,
+      "boldHits": 2,
+      "byWeek": {
+        "9": {
+          "correct": 4,
+          "total": 10
+        },
+        "10": {
+          "correct": 4,
+          "total": 10
+        },
+        "12": {
+          "correct": 5,
+          "total": 10
+        },
+        "13": {
+          "correct": 6,
+          "total": 10
+        }
+      },
+      "pct": 47.5,
+      "rank": 1
+    },
+    {
+      "personKey": "carmine",
+      "managerId": 1501,
+      "played": 10,
+      "correct": 4,
+      "weeks": 1,
+      "bestWeek": 4,
+      "perfectWeeks": 0,
+      "streak": 1,
+      "bestStreak": 2,
+      "boldCalls": 2,
+      "boldHits": 1,
+      "byWeek": {
+        "12": {
+          "correct": 4,
+          "total": 10
+        }
+      },
+      "pct": 40,
+      "rank": 2
+    },
+    {
+      "personKey": "marshall",
+      "managerId": 1471,
+      "played": 60,
+      "correct": 23,
+      "weeks": 6,
+      "bestWeek": 6,
+      "perfectWeeks": 0,
+      "streak": 0,
+      "bestStreak": 4,
+      "boldCalls": 8,
+      "boldHits": 3,
+      "byWeek": {
+        "9": {
+          "correct": 5,
+          "total": 10
+        },
+        "10": {
+          "correct": 6,
+          "total": 10
+        },
+        "11": {
+          "correct": 3,
+          "total": 10
+        },
+        "12": {
+          "correct": 1,
+          "total": 10
+        },
+        "13": {
+          "correct": 5,
+          "total": 10
+        },
+        "14": {
+          "correct": 3,
+          "total": 10
+        }
+      },
+      "pct": 38.3,
+      "rank": 3
+    },
+    {
+      "personKey": "anthony",
+      "managerId": 10375,
+      "played": 50,
+      "correct": 18,
+      "weeks": 5,
+      "bestWeek": 6,
+      "perfectWeeks": 0,
+      "streak": 0,
+      "bestStreak": 3,
+      "boldCalls": 7,
+      "boldHits": 1,
+      "byWeek": {
+        "9": {
+          "correct": 2,
+          "total": 10
+        },
+        "10": {
+          "correct": 6,
+          "total": 10
+        },
+        "12": {
+          "correct": 4,
+          "total": 10
+        },
+        "13": {
+          "correct": 4,
+          "total": 10
+        },
+        "14": {
+          "correct": 2,
+          "total": 10
+        }
+      },
+      "pct": 36,
+      "rank": 4
+    },
+    {
+      "personKey": "david",
+      "managerId": 1857,
+      "played": 70,
+      "correct": 24,
+      "weeks": 7,
+      "bestWeek": 6,
+      "perfectWeeks": 0,
+      "streak": 0,
+      "bestStreak": 3,
+      "boldCalls": 10,
+      "boldHits": 3,
+      "byWeek": {
+        "9": {
+          "correct": 3,
+          "total": 10
+        },
+        "10": {
+          "correct": 4,
+          "total": 10
+        },
+        "11": {
+          "correct": 3,
+          "total": 10
+        },
+        "12": {
+          "correct": 6,
+          "total": 10
+        },
+        "13": {
+          "correct": 3,
+          "total": 10
+        },
+        "14": {
+          "correct": 3,
+          "total": 10
+        },
+        "15": {
+          "correct": 2,
+          "total": 10
+        }
+      },
+      "pct": 34.3,
+      "rank": 5
+    }
+  ]
+}
