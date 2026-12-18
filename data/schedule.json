@@ -103,11 +103,11 @@
       "importance": 2.05,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 54,
+        "homeWinPct": 50,
         "drawPct": 3,
-        "awayWinPct": 43,
+        "awayWinPct": 47,
         "homeExpected": 44.6,
-        "awayExpected": 42.7,
+        "awayExpected": 44.1,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -1387,8 +1387,8 @@
       ]
     },
     "10375": {
-      "formation": "3-5-2",
-      "expected": 42.7,
+      "formation": "4-4-2",
+      "expected": 44.1,
       "captainId": 279,
       "locked": false,
       "xi": [
@@ -1418,6 +1418,15 @@
           "team": "Brighton",
           "teamId": 5,
           "ep": 4
+        },
+        {
+          "id": 536,
+          "name": "Reinildo",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Sunderland",
+          "teamId": 20,
+          "ep": 3.8
         },
         {
           "id": 474,
@@ -1465,15 +1474,6 @@
           "ep": 3.6
         },
         {
-          "id": 554,
-          "name": "Tzolis",
-          "pos": "MID",
-          "type": 3,
-          "team": "Arsenal",
-          "teamId": 1,
-          "ep": 2.4
-        },
-        {
           "id": 346,
           "name": "Calvert-Lewin",
           "pos": "FWD",
@@ -1512,13 +1512,13 @@
           "ep": 2.2
         },
         {
-          "id": 33,
-          "name": "Mings",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Aston Villa",
-          "teamId": 2,
-          "ep": 1.2
+          "id": 554,
+          "name": "Tzolis",
+          "pos": "MID",
+          "type": 3,
+          "team": "Arsenal",
+          "teamId": 1,
+          "ep": 2.4
         },
         {
           "id": 295,
