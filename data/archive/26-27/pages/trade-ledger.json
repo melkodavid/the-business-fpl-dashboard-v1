@@ -1547,7 +1547,14 @@
               "elementId": 417,
               "playerName": "Dalot",
               "points": 0,
-              "positionRipple": null
+              "positionRipple": {
+                "elementId": 417,
+                "playerName": "Dalot",
+                "position": "DEF",
+                "acquiredGw": 16,
+                "gwsStarted": 0,
+                "points": 0
+              }
             },
             {
               "elementId": 418,
@@ -1572,7 +1579,14 @@
               "elementId": 397,
               "playerName": "Semenyo",
               "points": 6,
-              "positionRipple": null
+              "positionRipple": {
+                "elementId": 214,
+                "playerName": "Kamada",
+                "position": "MID",
+                "acquiredGw": 16,
+                "gwsStarted": 0,
+                "points": 0
+              }
             }
           ],
           "gained": 117,
@@ -2002,7 +2016,14 @@
               "elementId": 492,
               "playerName": "Awoniyi",
               "points": 0,
-              "positionRipple": null
+              "positionRipple": {
+                "elementId": 136,
+                "playerName": "Welbeck",
+                "position": "FWD",
+                "acquiredGw": 16,
+                "gwsStarted": 0,
+                "points": 0
+              }
             }
           ],
           "gained": 19,
