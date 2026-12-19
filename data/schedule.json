@@ -15,12 +15,12 @@
       "importance": 3.43,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 40,
-        "drawPct": 3,
-        "awayWinPct": 57,
-        "homeExpected": 31.2,
-        "awayExpected": 33.8,
-        "homeSoFar": 8,
+        "homeWinPct": 45,
+        "drawPct": 4,
+        "awayWinPct": 51,
+        "homeExpected": 32.3,
+        "awayExpected": 33.2,
+        "homeSoFar": 10,
         "awaySoFar": 7
       }
     },
@@ -37,10 +37,10 @@
       "importance": 2.56,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 41,
+        "homeWinPct": 40,
         "drawPct": 3,
-        "awayWinPct": 56,
-        "homeExpected": 27.6,
+        "awayWinPct": 57,
+        "homeExpected": 27.3,
         "awayExpected": 30.1,
         "homeSoFar": 0,
         "awaySoFar": 0
@@ -62,8 +62,8 @@
         "homeWinPct": 63,
         "drawPct": 3,
         "awayWinPct": 34,
-        "homeExpected": 40.5,
-        "awayExpected": 35.5,
+        "homeExpected": 40.2,
+        "awayExpected": 35.2,
         "homeSoFar": 3,
         "awaySoFar": 2
       }
@@ -84,10 +84,10 @@
         "homeWinPct": 99,
         "drawPct": 0,
         "awayWinPct": 1,
-        "homeExpected": 42.9,
-        "awayExpected": 18.8,
+        "homeExpected": 41.7,
+        "awayExpected": 18.6,
         "homeSoFar": 20,
-        "awaySoFar": 7
+        "awaySoFar": 8
       }
     },
     {
@@ -103,10 +103,10 @@
       "importance": 2.05,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 55,
+        "homeWinPct": 54,
         "drawPct": 3,
-        "awayWinPct": 42,
-        "homeExpected": 34.8,
+        "awayWinPct": 43,
+        "homeExpected": 34.6,
         "awayExpected": 32.7,
         "homeSoFar": 2,
         "awaySoFar": 0
@@ -128,8 +128,8 @@
         "homeWinPct": 19,
         "drawPct": 2,
         "awayWinPct": 79,
-        "homeExpected": 25.2,
-        "awayExpected": 36.5,
+        "homeExpected": 25,
+        "awayExpected": 36.3,
         "homeSoFar": 1,
         "awaySoFar": 5
       }
@@ -602,7 +602,7 @@
     },
     "1501": {
       "formation": "4-4-2",
-      "expected": 35.7,
+      "expected": 35.8,
       "captainId": 449,
       "locked": true,
       "xi": [
@@ -622,7 +622,7 @@
           "type": 2,
           "team": "Newcastle",
           "teamId": 17,
-          "ep": 5
+          "ep": 5.3
         },
         {
           "id": 504,
@@ -694,7 +694,7 @@
           "type": 4,
           "team": "Newcastle",
           "teamId": 17,
-          "ep": 3.7
+          "ep": 3.5
         },
         {
           "id": 79,
@@ -747,7 +747,7 @@
     },
     "1530": {
       "formation": "4-5-1",
-      "expected": 35.2,
+      "expected": 35,
       "captainId": 95,
       "locked": true,
       "xi": [
@@ -803,7 +803,7 @@
           "type": 3,
           "team": "Brentford",
           "teamId": 4,
-          "ep": 7.2
+          "ep": 7
         },
         {
           "id": 52,
@@ -1182,7 +1182,7 @@
     },
     "10210": {
       "formation": "4-4-2",
-      "expected": 28.8,
+      "expected": 28.9,
       "captainId": 86,
       "locked": true,
       "xi": [
@@ -1211,7 +1211,7 @@
           "type": 2,
           "team": "Brentford",
           "teamId": 4,
-          "ep": 4
+          "ep": 4.3
         },
         {
           "id": 4,
@@ -1283,7 +1283,7 @@
           "type": 4,
           "team": "Newcastle",
           "teamId": 17,
-          "ep": 0.7
+          "ep": 0.5
         }
       ],
       "bench": [

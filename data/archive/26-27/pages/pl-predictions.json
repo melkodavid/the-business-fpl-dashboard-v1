@@ -1206,8 +1206,11 @@
           "key": "pl153",
           "home": 4,
           "away": 17,
-          "score": null,
-          "result": null
+          "score": [
+            1,
+            4
+          ],
+          "result": "A"
         },
         {
           "key": "pl152",
@@ -1330,9 +1333,9 @@
     {
       "personKey": "lu",
       "managerId": 1377,
-      "played": 40,
+      "played": 41,
       "correct": 19,
-      "weeks": 4,
+      "weeks": 5,
       "bestWeek": 6,
       "perfectWeeks": 0,
       "streak": 0,
@@ -1355,9 +1358,13 @@
         "13": {
           "correct": 6,
           "total": 10
+        },
+        "16": {
+          "correct": 0,
+          "total": 1
         }
       },
-      "pct": 47.5,
+      "pct": 46.3,
       "rank": 1
     },
     {
@@ -1384,9 +1391,9 @@
     {
       "personKey": "marshall",
       "managerId": 1471,
-      "played": 60,
+      "played": 61,
       "correct": 23,
-      "weeks": 6,
+      "weeks": 7,
       "bestWeek": 6,
       "perfectWeeks": 0,
       "streak": 0,
@@ -1417,17 +1424,21 @@
         "14": {
           "correct": 3,
           "total": 10
+        },
+        "16": {
+          "correct": 0,
+          "total": 1
         }
       },
-      "pct": 38.3,
+      "pct": 37.7,
       "rank": 3
     },
     {
       "personKey": "anthony",
       "managerId": 10375,
-      "played": 50,
+      "played": 51,
       "correct": 18,
-      "weeks": 5,
+      "weeks": 6,
       "bestWeek": 6,
       "perfectWeeks": 0,
       "streak": 0,
@@ -1454,17 +1465,21 @@
         "14": {
           "correct": 2,
           "total": 10
+        },
+        "16": {
+          "correct": 0,
+          "total": 1
         }
       },
-      "pct": 36,
+      "pct": 35.3,
       "rank": 4
     },
     {
       "personKey": "david",
       "managerId": 1857,
-      "played": 70,
+      "played": 71,
       "correct": 24,
-      "weeks": 7,
+      "weeks": 8,
       "bestWeek": 6,
       "perfectWeeks": 0,
       "streak": 0,
@@ -1499,9 +1514,13 @@
         "15": {
           "correct": 2,
           "total": 10
+        },
+        "16": {
+          "correct": 0,
+          "total": 1
         }
       },
-      "pct": 34.3,
+      "pct": 33.8,
       "rank": 5
     }
   ]
