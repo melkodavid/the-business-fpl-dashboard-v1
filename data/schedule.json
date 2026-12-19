@@ -15,13 +15,13 @@
       "importance": 3.43,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 20,
+        "homeWinPct": 15,
         "drawPct": 3,
-        "awayWinPct": 77,
-        "homeExpected": 28,
-        "awayExpected": 34.8,
+        "awayWinPct": 82,
+        "homeExpected": 26.9,
+        "awayExpected": 35.3,
         "homeSoFar": 19,
-        "awaySoFar": 15
+        "awaySoFar": 16
       }
     },
     {
@@ -37,12 +37,12 @@
       "importance": 2.56,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 61,
-        "drawPct": 4,
-        "awayWinPct": 35,
-        "homeExpected": 42.9,
-        "awayExpected": 39.7,
-        "homeSoFar": 21,
+        "homeWinPct": 80,
+        "drawPct": 3,
+        "awayWinPct": 17,
+        "homeExpected": 47.4,
+        "awayExpected": 39,
+        "homeSoFar": 26,
         "awaySoFar": 28
       }
     },
@@ -59,11 +59,11 @@
       "importance": 2.32,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 16,
-        "drawPct": 3,
-        "awayWinPct": 81,
+        "homeWinPct": 20,
+        "drawPct": 4,
+        "awayWinPct": 76,
         "homeExpected": 39.3,
-        "awayExpected": 47.3,
+        "awayExpected": 45.7,
         "homeSoFar": 21,
         "awaySoFar": 34
       }
@@ -81,13 +81,13 @@
       "importance": 2.17,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 100,
+        "homeWinPct": 99,
         "drawPct": 0,
-        "awayWinPct": 0,
+        "awayWinPct": 1,
         "homeExpected": 38.9,
-        "awayExpected": 19.2,
+        "awayExpected": 21.7,
         "homeSoFar": 28,
-        "awaySoFar": 10
+        "awaySoFar": 13
       }
     },
     {
@@ -103,13 +103,13 @@
       "importance": 2.05,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 71,
-        "drawPct": 3,
-        "awayWinPct": 26,
-        "homeExpected": 45.2,
-        "awayExpected": 39,
-        "homeSoFar": 21,
-        "awaySoFar": 23
+        "homeWinPct": 65,
+        "drawPct": 4,
+        "awayWinPct": 31,
+        "homeExpected": 42.2,
+        "awayExpected": 37.9,
+        "homeSoFar": 20,
+        "awaySoFar": 24
       }
     },
     {
@@ -125,12 +125,12 @@
       "importance": 1.07,
       "tag": "Six-Pointer",
       "odds": {
-        "homeWinPct": 6,
+        "homeWinPct": 7,
         "drawPct": 2,
-        "awayWinPct": 92,
-        "homeExpected": 23.9,
+        "awayWinPct": 91,
+        "homeExpected": 25,
         "awayExpected": 36.3,
-        "homeSoFar": 16,
+        "homeSoFar": 18,
         "awaySoFar": 20
       }
     }
@@ -312,8 +312,8 @@
     },
     "1425": {
       "formation": "5-4-1",
-      "expected": 28.8,
-      "captainId": 338,
+      "expected": 29.1,
+      "captainId": 362,
       "locked": true,
       "xi": [
         {
@@ -332,7 +332,7 @@
           "type": 2,
           "team": "Liverpool",
           "teamId": 14,
-          "ep": 4
+          "ep": 4.3
         },
         {
           "id": 330,
@@ -424,7 +424,7 @@
           "type": 1,
           "team": "Spurs",
           "teamId": 19,
-          "ep": 3.7
+          "ep": 3.5
         },
         {
           "id": 428,
@@ -747,7 +747,7 @@
     },
     "1530": {
       "formation": "4-5-1",
-      "expected": 36.3,
+      "expected": 36.5,
       "captainId": 95,
       "locked": true,
       "xi": [
@@ -785,7 +785,7 @@
           "type": 2,
           "team": "Spurs",
           "teamId": 19,
-          "ep": 2
+          "ep": 2.2
         },
         {
           "id": 6,
@@ -1004,7 +1004,7 @@
           "type": 1,
           "team": "Liverpool",
           "teamId": 14,
-          "ep": 4
+          "ep": 3.8
         },
         {
           "id": 387,
@@ -1182,7 +1182,7 @@
     },
     "10210": {
       "formation": "4-4-2",
-      "expected": 29.2,
+      "expected": 29.7,
       "captainId": 86,
       "locked": true,
       "xi": [
@@ -1241,6 +1241,15 @@
           "ep": 5.7
         },
         {
+          "id": 628,
+          "name": "Barcola",
+          "pos": "MID",
+          "type": 3,
+          "team": "Liverpool",
+          "teamId": 14,
+          "ep": 2.8
+        },
+        {
           "id": 556,
           "name": "M.Sangaré",
           "pos": "MID",
@@ -1248,15 +1257,6 @@
           "team": "Brentford",
           "teamId": 4,
           "ep": 2.5
-        },
-        {
-          "id": 628,
-          "name": "Barcola",
-          "pos": "MID",
-          "type": 3,
-          "team": "Liverpool",
-          "teamId": 14,
-          "ep": 2.3
         },
         {
           "id": 214,
@@ -1327,7 +1327,7 @@
     },
     "10375": {
       "formation": "5-3-2",
-      "expected": 36.1,
+      "expected": 36.3,
       "captainId": 346,
       "locked": true,
       "xi": [
@@ -1374,7 +1374,7 @@
           "type": 2,
           "team": "Spurs",
           "teamId": 19,
-          "ep": 2.8
+          "ep": 3
         },
         {
           "id": 474,
@@ -1472,7 +1472,7 @@
     },
     "26227": {
       "formation": "5-4-1",
-      "expected": 35.1,
+      "expected": 35.9,
       "captainId": 156,
       "locked": true,
       "xi": [
@@ -1546,7 +1546,7 @@
           "type": 3,
           "team": "Liverpool",
           "teamId": 14,
-          "ep": 2.2
+          "ep": 3
         },
         {
           "id": 45,
@@ -1602,7 +1602,7 @@
           "type": 4,
           "team": "Spurs",
           "teamId": 19,
-          "ep": 1.7
+          "ep": 1.8
         },
         {
           "id": 380,
@@ -1617,7 +1617,7 @@
     },
     "29975": {
       "formation": "4-4-2",
-      "expected": 39.4,
+      "expected": 39.2,
       "captainId": 223,
       "locked": true,
       "xi": [
@@ -1646,7 +1646,7 @@
           "type": 2,
           "team": "Liverpool",
           "teamId": 14,
-          "ep": 3.5
+          "ep": 3.3
         },
         {
           "id": 390,
@@ -1738,7 +1738,7 @@
           "type": 2,
           "team": "Spurs",
           "teamId": 19,
-          "ep": 2.7
+          "ep": 2.5
         },
         {
           "id": 123,
