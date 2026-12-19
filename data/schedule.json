@@ -125,10 +125,10 @@
       "importance": 1.07,
       "tag": "Six-Pointer",
       "odds": {
-        "homeWinPct": 41,
+        "homeWinPct": 40,
         "drawPct": 3,
-        "awayWinPct": 56,
-        "homeExpected": 37.3,
+        "awayWinPct": 57,
+        "homeExpected": 36.7,
         "awayExpected": 39.8,
         "homeSoFar": null,
         "awaySoFar": null
@@ -373,7 +373,7 @@
     },
     "1425": {
       "formation": "4-5-1",
-      "expected": 37.3,
+      "expected": 36.7,
       "captainId": 338,
       "locked": false,
       "xi": [
@@ -441,15 +441,6 @@
           "ep": 4.6
         },
         {
-          "id": 377,
-          "name": "Munoz",
-          "pos": "MID",
-          "type": 3,
-          "team": "Liverpool",
-          "teamId": 14,
-          "ep": 3.2
-        },
-        {
           "id": 631,
           "name": "Mbaye",
           "pos": "MID",
@@ -457,6 +448,15 @@
           "team": "Aston Villa",
           "teamId": 2,
           "ep": 3.2
+        },
+        {
+          "id": 96,
+          "name": "Damsgaard",
+          "pos": "MID",
+          "type": 3,
+          "team": "Brentford",
+          "teamId": 4,
+          "ep": 2.6
         },
         {
           "id": 428,
