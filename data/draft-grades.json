@@ -1,19 +1,19 @@
 {
   "leaderboard": [
     {
-      "managerId": 1377,
-      "managerName": "Lu’s Rules FC ****",
-      "draftTeamPoints": 705
-    },
-    {
       "managerId": 1425,
       "managerName": "Pearl Street Pirates",
-      "draftTeamPoints": 705
+      "draftTeamPoints": 714
+    },
+    {
+      "managerId": 1377,
+      "managerName": "Lu’s Rules FC ****",
+      "draftTeamPoints": 707
     },
     {
       "managerId": 1857,
       "managerName": "i can fix him*",
-      "draftTeamPoints": 687
+      "draftTeamPoints": 691
     },
     {
       "managerId": 10375,
@@ -23,27 +23,27 @@
     {
       "managerId": 1471,
       "managerName": "🥶CPR🥶",
-      "draftTeamPoints": 658
+      "draftTeamPoints": 659
     },
     {
       "managerId": 29975,
       "managerName": "Zacharias United",
-      "draftTeamPoints": 613
+      "draftTeamPoints": 619
     },
     {
-      "managerId": 1501,
-      "managerName": "Set Piece Fc",
+      "managerId": 99786,
+      "managerName": "Patso Ball Fc",
       "draftTeamPoints": 597
     },
     {
       "managerId": 1947,
       "managerName": "FC General",
-      "draftTeamPoints": 590
+      "draftTeamPoints": 595
     },
     {
-      "managerId": 99786,
-      "managerName": "Patso Ball Fc",
-      "draftTeamPoints": 579
+      "managerId": 1501,
+      "managerName": "Set Piece Fc",
+      "draftTeamPoints": 593
     },
     {
       "managerId": 26227,
@@ -125,7 +125,7 @@
     {
       "pickNumber": 7,
       "round": 1,
-      "seasonPoints": 41,
+      "seasonPoints": 46,
       "managerId": 1947,
       "elementId": 106,
       "playerName": "Thiago",
@@ -485,7 +485,7 @@
     {
       "pickNumber": 43,
       "round": 4,
-      "seasonPoints": 61,
+      "seasonPoints": 70,
       "managerId": 1425,
       "elementId": 95,
       "playerName": "O.Dango",
@@ -685,7 +685,7 @@
     {
       "pickNumber": 63,
       "round": 6,
-      "seasonPoints": 56,
+      "seasonPoints": 57,
       "managerId": 1471,
       "elementId": 94,
       "playerName": "Schade",
@@ -905,7 +905,7 @@
     {
       "pickNumber": 85,
       "round": 8,
-      "seasonPoints": 48,
+      "seasonPoints": 50,
       "managerId": 1377,
       "elementId": 445,
       "playerName": "Thiaw",
@@ -915,7 +915,7 @@
     {
       "pickNumber": 86,
       "round": 8,
-      "seasonPoints": 80,
+      "seasonPoints": 98,
       "managerId": 99786,
       "elementId": 453,
       "playerName": "Barnes",
@@ -1185,7 +1185,7 @@
     {
       "pickNumber": 113,
       "round": 10,
-      "seasonPoints": 67,
+      "seasonPoints": 63,
       "managerId": 1501,
       "elementId": 82,
       "playerName": "Kelleher",
@@ -1255,7 +1255,7 @@
     {
       "pickNumber": 120,
       "round": 10,
-      "seasonPoints": 45,
+      "seasonPoints": 47,
       "managerId": 1857,
       "elementId": 556,
       "playerName": "M.Sangaré",
@@ -1495,7 +1495,7 @@
     {
       "pickNumber": 144,
       "round": 12,
-      "seasonPoints": 52,
+      "seasonPoints": 54,
       "managerId": 1857,
       "elementId": 566,
       "playerName": "Horníček",
@@ -1515,7 +1515,7 @@
     {
       "pickNumber": 146,
       "round": 13,
-      "seasonPoints": 71,
+      "seasonPoints": 76,
       "managerId": 29975,
       "elementId": 449,
       "playerName": "Hall",
@@ -1725,7 +1725,7 @@
     {
       "pickNumber": 167,
       "round": 14,
-      "seasonPoints": 32,
+      "seasonPoints": 33,
       "managerId": 29975,
       "elementId": 96,
       "playerName": "Damsgaard",
