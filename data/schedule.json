@@ -1762,7 +1762,7 @@
     },
     "99786": {
       "formation": "5-4-1",
-      "expected": 45.3,
+      "expected": 45.6,
       "captainId": 453,
       "locked": true,
       "xi": [
@@ -1839,6 +1839,15 @@
           "ep": 4.8
         },
         {
+          "id": 13,
+          "name": "Rice",
+          "pos": "MID",
+          "type": 3,
+          "team": "Arsenal",
+          "teamId": 1,
+          "ep": 2.8
+        },
+        {
           "id": 427,
           "name": "Mbeumo",
           "pos": "MID",
@@ -1846,15 +1855,6 @@
           "team": "Man Utd",
           "teamId": 16,
           "ep": 2.7
-        },
-        {
-          "id": 13,
-          "name": "Rice",
-          "pos": "MID",
-          "type": 3,
-          "team": "Arsenal",
-          "teamId": 1,
-          "ep": 2.5
         },
         {
           "id": 138,
