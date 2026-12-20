@@ -1,64 +1,64 @@
 {
   "leaderboard": [
     {
-      "managerId": 1425,
-      "managerName": "Pearl Street Pirates",
-      "draftTeamPoints": 734
-    },
-    {
       "managerId": 1377,
       "managerName": "Lu’s Rules FC ****",
-      "draftTeamPoints": 728
+      "draftTeamPoints": 739
+    },
+    {
+      "managerId": 1425,
+      "managerName": "Pearl Street Pirates",
+      "draftTeamPoints": 737
     },
     {
       "managerId": 1857,
       "managerName": "i can fix him*",
-      "draftTeamPoints": 725
+      "draftTeamPoints": 735
     },
     {
       "managerId": 10375,
       "managerName": "NEEN FC",
-      "draftTeamPoints": 700
+      "draftTeamPoints": 711
     },
     {
       "managerId": 1471,
       "managerName": "🥶CPR🥶",
-      "draftTeamPoints": 672
+      "draftTeamPoints": 690
     },
     {
       "managerId": 29975,
       "managerName": "Zacharias United",
-      "draftTeamPoints": 628
-    },
-    {
-      "managerId": 1501,
-      "managerName": "Set Piece Fc",
-      "draftTeamPoints": 611
+      "draftTeamPoints": 661
     },
     {
       "managerId": 1947,
       "managerName": "FC General",
-      "draftTeamPoints": 606
+      "draftTeamPoints": 620
+    },
+    {
+      "managerId": 1501,
+      "managerName": "Set Piece Fc",
+      "draftTeamPoints": 617
     },
     {
       "managerId": 99786,
       "managerName": "Patso Ball Fc",
-      "draftTeamPoints": 602
+      "draftTeamPoints": 614
     },
     {
       "managerId": 26227,
       "managerName": "Mourinho’s Ego FT",
-      "draftTeamPoints": 532
+      "draftTeamPoints": 542
     },
     {
       "managerId": 1530,
       "managerName": "Muks Militia",
-      "draftTeamPoints": 469
+      "draftTeamPoints": 474
     },
     {
       "managerId": 10210,
       "managerName": "Syria FC**",
-      "draftTeamPoints": 436
+      "draftTeamPoints": 438
     }
   ],
   "scatter": [
@@ -75,7 +75,7 @@
     {
       "pickNumber": 2,
       "round": 1,
-      "seasonPoints": 71,
+      "seasonPoints": 72,
       "managerId": 29975,
       "elementId": 426,
       "playerName": "B.Fernandes",
@@ -135,7 +135,7 @@
     {
       "pickNumber": 8,
       "round": 1,
-      "seasonPoints": 67,
+      "seasonPoints": 70,
       "managerId": 1501,
       "elementId": 480,
       "playerName": "Gibbs-White",
@@ -165,7 +165,7 @@
     {
       "pickNumber": 11,
       "round": 1,
-      "seasonPoints": 60,
+      "seasonPoints": 61,
       "managerId": 99786,
       "elementId": 427,
       "playerName": "Mbeumo",
@@ -185,7 +185,7 @@
     {
       "pickNumber": 13,
       "round": 2,
-      "seasonPoints": 82,
+      "seasonPoints": 86,
       "managerId": 1377,
       "elementId": 4,
       "playerName": "Gabriel",
@@ -195,7 +195,7 @@
     {
       "pickNumber": 14,
       "round": 2,
-      "seasonPoints": 63,
+      "seasonPoints": 64,
       "managerId": 99786,
       "elementId": 13,
       "playerName": "Rice",
@@ -275,7 +275,7 @@
     {
       "pickNumber": 22,
       "round": 2,
-      "seasonPoints": 46,
+      "seasonPoints": 47,
       "managerId": 10375,
       "elementId": 452,
       "playerName": "Bruno G.",
@@ -285,7 +285,7 @@
     {
       "pickNumber": 23,
       "round": 2,
-      "seasonPoints": 36,
+      "seasonPoints": 38,
       "managerId": 29975,
       "elementId": 223,
       "playerName": "Mateta",
@@ -425,7 +425,7 @@
     {
       "pickNumber": 37,
       "round": 4,
-      "seasonPoints": 23,
+      "seasonPoints": 24,
       "managerId": 1377,
       "elementId": 491,
       "playerName": "Igor Jesus",
@@ -455,7 +455,7 @@
     {
       "pickNumber": 40,
       "round": 4,
-      "seasonPoints": 70,
+      "seasonPoints": 71,
       "managerId": 10210,
       "elementId": 1,
       "playerName": "Raya",
@@ -465,7 +465,7 @@
     {
       "pickNumber": 41,
       "round": 4,
-      "seasonPoints": 55,
+      "seasonPoints": 58,
       "managerId": 1501,
       "elementId": 229,
       "playerName": "Tarkowski",
@@ -525,7 +525,7 @@
     {
       "pickNumber": 47,
       "round": 4,
-      "seasonPoints": 32,
+      "seasonPoints": 36,
       "managerId": 29975,
       "elementId": 201,
       "playerName": "Muñoz",
@@ -535,7 +535,7 @@
     {
       "pickNumber": 48,
       "round": 4,
-      "seasonPoints": 57,
+      "seasonPoints": 58,
       "managerId": 1857,
       "elementId": 26,
       "playerName": "Havertz",
@@ -555,7 +555,7 @@
     {
       "pickNumber": 50,
       "round": 5,
-      "seasonPoints": 54,
+      "seasonPoints": 62,
       "managerId": 29975,
       "elementId": 534,
       "playerName": "Hume",
@@ -605,7 +605,7 @@
     {
       "pickNumber": 55,
       "round": 5,
-      "seasonPoints": 71,
+      "seasonPoints": 73,
       "managerId": 1947,
       "elementId": 236,
       "playerName": "Dewsbury-Hall",
@@ -625,7 +625,7 @@
     {
       "pickNumber": 57,
       "round": 5,
-      "seasonPoints": 75,
+      "seasonPoints": 76,
       "managerId": 10210,
       "elementId": 15,
       "playerName": "Ødegaard",
@@ -675,7 +675,7 @@
     {
       "pickNumber": 62,
       "round": 6,
-      "seasonPoints": 47,
+      "seasonPoints": 48,
       "managerId": 99786,
       "elementId": 226,
       "playerName": "Pickford",
@@ -715,7 +715,7 @@
     {
       "pickNumber": 66,
       "round": 6,
-      "seasonPoints": 92,
+      "seasonPoints": 100,
       "managerId": 1947,
       "elementId": 124,
       "playerName": "Groß",
@@ -755,7 +755,7 @@
     {
       "pickNumber": 70,
       "round": 6,
-      "seasonPoints": 34,
+      "seasonPoints": 43,
       "managerId": 10375,
       "elementId": 554,
       "playerName": "Tzolis",
@@ -795,7 +795,7 @@
     {
       "pickNumber": 74,
       "round": 7,
-      "seasonPoints": 15,
+      "seasonPoints": 16,
       "managerId": 29975,
       "elementId": 429,
       "playerName": "Rashford",
@@ -845,7 +845,7 @@
     {
       "pickNumber": 79,
       "round": 7,
-      "seasonPoints": 45,
+      "seasonPoints": 46,
       "managerId": 1947,
       "elementId": 469,
       "playerName": "N.Williams",
@@ -895,7 +895,7 @@
     {
       "pickNumber": 84,
       "round": 7,
-      "seasonPoints": 22,
+      "seasonPoints": 23,
       "managerId": 1377,
       "elementId": 125,
       "playerName": "Georginio",
@@ -1005,7 +1005,7 @@
     {
       "pickNumber": 95,
       "round": 8,
-      "seasonPoints": 10,
+      "seasonPoints": 19,
       "managerId": 29975,
       "elementId": 9,
       "playerName": "Hincapie",
@@ -1015,7 +1015,7 @@
     {
       "pickNumber": 96,
       "round": 8,
-      "seasonPoints": 74,
+      "seasonPoints": 76,
       "managerId": 1857,
       "elementId": 249,
       "playerName": "Barry",
@@ -1035,7 +1035,7 @@
     {
       "pickNumber": 98,
       "round": 9,
-      "seasonPoints": 82,
+      "seasonPoints": 90,
       "managerId": 29975,
       "elementId": 109,
       "playerName": "Verbruggen",
@@ -1075,7 +1075,7 @@
     {
       "pickNumber": 102,
       "round": 9,
-      "seasonPoints": 22,
+      "seasonPoints": 24,
       "managerId": 1425,
       "elementId": 198,
       "playerName": "Henderson",
@@ -1085,7 +1085,7 @@
     {
       "pickNumber": 103,
       "round": 9,
-      "seasonPoints": 36,
+      "seasonPoints": 38,
       "managerId": 1947,
       "elementId": 467,
       "playerName": "Sels",
@@ -1135,7 +1135,7 @@
     {
       "pickNumber": 108,
       "round": 9,
-      "seasonPoints": 57,
+      "seasonPoints": 58,
       "managerId": 1377,
       "elementId": 529,
       "playerName": "Roefs",
@@ -1145,7 +1145,7 @@
     {
       "pickNumber": 109,
       "round": 10,
-      "seasonPoints": 38,
+      "seasonPoints": 41,
       "managerId": 1377,
       "elementId": 202,
       "playerName": "Richards",
@@ -1155,7 +1155,7 @@
     {
       "pickNumber": 110,
       "round": 10,
-      "seasonPoints": 21,
+      "seasonPoints": 24,
       "managerId": 99786,
       "elementId": 581,
       "playerName": "Diomande",
@@ -1165,7 +1165,7 @@
     {
       "pickNumber": 111,
       "round": 10,
-      "seasonPoints": 89,
+      "seasonPoints": 95,
       "managerId": 1471,
       "elementId": 504,
       "playerName": "Vuskovic",
@@ -1205,7 +1205,7 @@
     {
       "pickNumber": 115,
       "round": 10,
-      "seasonPoints": 18,
+      "seasonPoints": 19,
       "managerId": 1425,
       "elementId": 209,
       "playerName": "Johnson",
@@ -1305,7 +1305,7 @@
     {
       "pickNumber": 125,
       "round": 11,
-      "seasonPoints": 53,
+      "seasonPoints": 60,
       "managerId": 26227,
       "elementId": 533,
       "playerName": "Mukiele",
@@ -1355,7 +1355,7 @@
     {
       "pickNumber": 130,
       "round": 11,
-      "seasonPoints": 16,
+      "seasonPoints": 21,
       "managerId": 1471,
       "elementId": 471,
       "playerName": "Milenković",
@@ -1375,7 +1375,7 @@
     {
       "pickNumber": 132,
       "round": 11,
-      "seasonPoints": 62,
+      "seasonPoints": 63,
       "managerId": 1377,
       "elementId": 31,
       "playerName": "Konsa",
@@ -1465,7 +1465,7 @@
     {
       "pickNumber": 141,
       "round": 12,
-      "seasonPoints": 52,
+      "seasonPoints": 57,
       "managerId": 1530,
       "elementId": 10,
       "playerName": "White",
@@ -1545,7 +1545,7 @@
     {
       "pickNumber": 149,
       "round": 13,
-      "seasonPoints": 61,
+      "seasonPoints": 64,
       "managerId": 26227,
       "elementId": 230,
       "playerName": "Branthwaite",
@@ -1635,7 +1635,7 @@
     {
       "pickNumber": 158,
       "round": 14,
-      "seasonPoints": 49,
+      "seasonPoints": 55,
       "managerId": 99786,
       "elementId": 113,
       "playerName": "F.Kadıoğlu",
@@ -1645,7 +1645,7 @@
     {
       "pickNumber": 159,
       "round": 14,
-      "seasonPoints": 42,
+      "seasonPoints": 49,
       "managerId": 1471,
       "elementId": 239,
       "playerName": "Garner",
@@ -1735,7 +1735,7 @@
     {
       "pickNumber": 168,
       "round": 14,
-      "seasonPoints": 45,
+      "seasonPoints": 52,
       "managerId": 1857,
       "elementId": 483,
       "playerName": "Ndoye",
@@ -1765,7 +1765,7 @@
     {
       "pickNumber": 171,
       "round": 15,
-      "seasonPoints": 49,
+      "seasonPoints": 50,
       "managerId": 10375,
       "elementId": 233,
       "playerName": "Mykolenko",
@@ -1805,7 +1805,7 @@
     {
       "pickNumber": 175,
       "round": 15,
-      "seasonPoints": 17,
+      "seasonPoints": 18,
       "managerId": 1947,
       "elementId": 162,
       "playerName": "Andrey Santos",
