@@ -18,8 +18,8 @@
         "homeWinPct": 48,
         "drawPct": 3,
         "awayWinPct": 49,
-        "homeExpected": 46.9,
-        "awayExpected": 46.9,
+        "homeExpected": 47.6,
+        "awayExpected": 47.6,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -41,7 +41,7 @@
         "drawPct": 3,
         "awayWinPct": 47,
         "homeExpected": 43.8,
-        "awayExpected": 43.2,
+        "awayExpected": 43.3,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -59,10 +59,10 @@
       "importance": 2.14,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 56,
+        "homeWinPct": 58,
         "drawPct": 3,
-        "awayWinPct": 41,
-        "homeExpected": 44,
+        "awayWinPct": 39,
+        "homeExpected": 44.7,
         "awayExpected": 41.1,
         "homeSoFar": null,
         "awaySoFar": null
@@ -81,11 +81,11 @@
       "importance": 2.11,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 30,
+        "homeWinPct": 28,
         "drawPct": 2,
-        "awayWinPct": 68,
+        "awayWinPct": 70,
         "homeExpected": 34.4,
-        "awayExpected": 41.5,
+        "awayExpected": 42.3,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -103,11 +103,11 @@
       "importance": 2.01,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 82,
-        "drawPct": 2,
-        "awayWinPct": 16,
-        "homeExpected": 46.6,
-        "awayExpected": 32.9,
+        "homeWinPct": 85,
+        "drawPct": 1,
+        "awayWinPct": 14,
+        "homeExpected": 47.4,
+        "awayExpected": 32,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -128,8 +128,8 @@
         "homeWinPct": 27,
         "drawPct": 2,
         "awayWinPct": 71,
-        "homeExpected": 41.5,
-        "awayExpected": 49.8,
+        "homeExpected": 41.7,
+        "awayExpected": 50.1,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -373,7 +373,7 @@
     },
     "1425": {
       "formation": "4-4-2",
-      "expected": 32.9,
+      "expected": 32,
       "captainId": 362,
       "locked": false,
       "xi": [
@@ -420,7 +420,7 @@
           "type": 2,
           "team": "Brighton",
           "teamId": 5,
-          "ep": 3
+          "ep": 2.2
         },
         {
           "id": 68,
@@ -474,7 +474,7 @@
           "type": 4,
           "team": "Brighton",
           "teamId": 5,
-          "ep": 1.5
+          "ep": 1.4
         }
       ],
       "bench": [
@@ -494,7 +494,7 @@
           "type": 2,
           "team": "Brighton",
           "teamId": 5,
-          "ep": 0.7
+          "ep": 0.8
         },
         {
           "id": 338,
@@ -518,7 +518,7 @@
     },
     "1471": {
       "formation": "5-3-2",
-      "expected": 46.9,
+      "expected": 47.6,
       "captainId": 636,
       "locked": false,
       "xi": [
@@ -556,7 +556,7 @@
           "type": 2,
           "team": "Brighton",
           "teamId": 5,
-          "ep": 3.5
+          "ep": 4.2
         },
         {
           "id": 448,
@@ -663,7 +663,7 @@
     },
     "1501": {
       "formation": "3-5-2",
-      "expected": 43.2,
+      "expected": 43.3,
       "captainId": 449,
       "locked": false,
       "xi": [
@@ -692,7 +692,7 @@
           "type": 2,
           "team": "Brighton",
           "teamId": 5,
-          "ep": 4.2
+          "ep": 5
         },
         {
           "id": 469,
@@ -722,15 +722,6 @@
           "ep": 4.7
         },
         {
-          "id": 286,
-          "name": "Belloumi",
-          "pos": "MID",
-          "type": 3,
-          "team": "Hull City",
-          "teamId": 11,
-          "ep": 3.7
-        },
-        {
           "id": 154,
           "name": "Palmer",
           "pos": "MID",
@@ -747,6 +738,15 @@
           "team": "Man City",
           "teamId": 15,
           "ep": 3.4
+        },
+        {
+          "id": 286,
+          "name": "Belloumi",
+          "pos": "MID",
+          "type": 3,
+          "team": "Hull City",
+          "teamId": 11,
+          "ep": 3
         },
         {
           "id": 649,
@@ -808,7 +808,7 @@
     },
     "1530": {
       "formation": "3-5-2",
-      "expected": 46.9,
+      "expected": 47.6,
       "captainId": 52,
       "locked": false,
       "xi": [
@@ -858,6 +858,15 @@
           "ep": 8.4
         },
         {
+          "id": 127,
+          "name": "Gomez",
+          "pos": "MID",
+          "type": 3,
+          "team": "Brighton",
+          "teamId": 5,
+          "ep": 7
+        },
+        {
           "id": 95,
           "name": "O.Dango",
           "pos": "MID",
@@ -874,15 +883,6 @@
           "team": "Man Utd",
           "teamId": 16,
           "ep": 6.8
-        },
-        {
-          "id": 127,
-          "name": "Gomez",
-          "pos": "MID",
-          "type": 3,
-          "team": "Brighton",
-          "teamId": 5,
-          "ep": 6.3
         },
         {
           "id": 70,
@@ -953,7 +953,7 @@
     },
     "1857": {
       "formation": "5-3-2",
-      "expected": 46.6,
+      "expected": 47.4,
       "captainId": 411,
       "locked": false,
       "xi": [
@@ -985,6 +985,15 @@
           "ep": 4.6
         },
         {
+          "id": 119,
+          "name": "Costinha",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Brighton",
+          "teamId": 5,
+          "ep": 2.8
+        },
+        {
           "id": 387,
           "name": "O'Reilly",
           "pos": "DEF",
@@ -1001,15 +1010,6 @@
           "team": "Nott'm Forest",
           "teamId": 18,
           "ep": 2.8
-        },
-        {
-          "id": 119,
-          "name": "Costinha",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Brighton",
-          "teamId": 5,
-          "ep": 2
         },
         {
           "id": 366,
@@ -1098,7 +1098,7 @@
     },
     "1947": {
       "formation": "4-4-2",
-      "expected": 41.5,
+      "expected": 41.7,
       "captainId": 555,
       "locked": false,
       "xi": [
@@ -1154,7 +1154,7 @@
           "type": 3,
           "team": "Brighton",
           "teamId": 5,
-          "ep": 5
+          "ep": 5.2
         },
         {
           "id": 183,
@@ -1388,7 +1388,7 @@
     },
     "10375": {
       "formation": "4-4-2",
-      "expected": 44,
+      "expected": 44.7,
       "captainId": 346,
       "locked": false,
       "xi": [
@@ -1402,22 +1402,22 @@
           "ep": 2.8
         },
         {
-          "id": 279,
-          "name": "Ajayi",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Hull City",
-          "teamId": 11,
-          "ep": 5.2
-        },
-        {
           "id": 113,
           "name": "F.Kadıoğlu",
           "pos": "DEF",
           "type": 2,
           "team": "Brighton",
           "teamId": 5,
-          "ep": 4.3
+          "ep": 5.2
+        },
+        {
+          "id": 279,
+          "name": "Ajayi",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Hull City",
+          "teamId": 11,
+          "ep": 5
         },
         {
           "id": 536,
@@ -1678,8 +1678,8 @@
     },
     "29975": {
       "formation": "3-5-2",
-      "expected": 41.5,
-      "captainId": 534,
+      "expected": 42.3,
+      "captainId": 109,
       "locked": false,
       "xi": [
         {
@@ -1689,7 +1689,7 @@
           "type": 1,
           "team": "Brighton",
           "teamId": 5,
-          "ep": 5.5
+          "ep": 6.2
         },
         {
           "id": 534,
@@ -1761,7 +1761,7 @@
           "type": 3,
           "team": "Brighton",
           "teamId": 5,
-          "ep": 1.5
+          "ep": 1.6
         },
         {
           "id": 223,
@@ -1823,7 +1823,7 @@
     },
     "99786": {
       "formation": "4-5-1",
-      "expected": 49.8,
+      "expected": 50.1,
       "captainId": 453,
       "locked": false,
       "xi": [
@@ -1834,6 +1834,15 @@
           "type": 1,
           "team": "Hull City",
           "teamId": 11,
+          "ep": 5
+        },
+        {
+          "id": 115,
+          "name": "De Cuyper",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Brighton",
+          "teamId": 5,
           "ep": 5.8
         },
         {
@@ -1844,15 +1853,6 @@
           "team": "Leeds",
           "teamId": 13,
           "ep": 5.4
-        },
-        {
-          "id": 115,
-          "name": "De Cuyper",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Brighton",
-          "teamId": 5,
-          "ep": 5
         },
         {
           "id": 88,
@@ -1924,7 +1924,7 @@
           "type": 4,
           "team": "Brighton",
           "teamId": 5,
-          "ep": 2.3
+          "ep": 2.6
         }
       ],
       "bench": [
