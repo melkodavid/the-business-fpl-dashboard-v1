@@ -8,8 +8,8 @@
       "awayManagerId": 1530,
       "homeRank": 3,
       "awayRank": 12,
-      "homePoints": 29,
-      "awayPoints": 51,
+      "homePoints": 30,
+      "awayPoints": 66,
       "started": true,
       "finished": false,
       "importance": 3.43,
@@ -18,10 +18,10 @@
         "homeWinPct": 0,
         "drawPct": 0,
         "awayWinPct": 100,
-        "homeExpected": 32.2,
-        "awayExpected": 60,
-        "homeSoFar": 29,
-        "awaySoFar": 51
+        "homeExpected": 30,
+        "awayExpected": 66,
+        "homeSoFar": 30,
+        "awaySoFar": 66
       }
     },
     {
@@ -30,20 +30,20 @@
       "awayManagerId": 1377,
       "homeRank": 8,
       "awayRank": 10,
-      "homePoints": 36,
-      "awayPoints": 39,
+      "homePoints": 49,
+      "awayPoints": 50,
       "started": true,
       "finished": false,
       "importance": 2.56,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 84,
-        "drawPct": 3,
-        "awayWinPct": 13,
-        "homeExpected": 51.2,
-        "awayExpected": 43.6,
-        "homeSoFar": 36,
-        "awaySoFar": 39
+        "homeWinPct": 35,
+        "drawPct": 10,
+        "awayWinPct": 55,
+        "homeExpected": 49,
+        "awayExpected": 50,
+        "homeSoFar": 49,
+        "awaySoFar": 50
       }
     },
     {
@@ -52,7 +52,7 @@
       "awayManagerId": 1857,
       "homeRank": 4,
       "awayRank": 1,
-      "homePoints": 51,
+      "homePoints": 52,
       "awayPoints": 41,
       "started": true,
       "finished": false,
@@ -62,9 +62,9 @@
         "homeWinPct": 100,
         "drawPct": 0,
         "awayWinPct": 0,
-        "homeExpected": 53.4,
+        "homeExpected": 52,
         "awayExpected": 41,
-        "homeSoFar": 50,
+        "homeSoFar": 52,
         "awaySoFar": 41
       }
     },
@@ -118,7 +118,7 @@
       "awayManagerId": 1947,
       "homeRank": 6,
       "awayRank": 5,
-      "homePoints": 29,
+      "homePoints": 31,
       "awayPoints": 47,
       "started": true,
       "finished": false,
@@ -128,9 +128,9 @@
         "homeWinPct": 0,
         "drawPct": 0,
         "awayWinPct": 100,
-        "homeExpected": 32,
+        "homeExpected": 31,
         "awayExpected": 47,
-        "homeSoFar": 29,
+        "homeSoFar": 31,
         "awaySoFar": 47
       }
     }
@@ -167,8 +167,8 @@
   "lineups": {
     "1377": {
       "formation": "4-5-1",
-      "expected": 38.6,
-      "captainId": 155,
+      "expected": 40.8,
+      "captainId": 53,
       "locked": true,
       "xi": [
         {
@@ -217,6 +217,15 @@
           "ep": 2.6
         },
         {
+          "id": 53,
+          "name": "Manzambi",
+          "pos": "MID",
+          "type": 3,
+          "team": "Aston Villa",
+          "teamId": 2,
+          "ep": 6.8
+        },
+        {
           "id": 155,
           "name": "Enzo",
           "pos": "MID",
@@ -224,15 +233,6 @@
           "team": "Man City",
           "teamId": 15,
           "ep": 6
-        },
-        {
-          "id": 53,
-          "name": "Manzambi",
-          "pos": "MID",
-          "type": 3,
-          "team": "Aston Villa",
-          "teamId": 2,
-          "ep": 4.6
         },
         {
           "id": 15,
@@ -312,7 +312,7 @@
     },
     "1425": {
       "formation": "5-4-1",
-      "expected": 30.3,
+      "expected": 30.7,
       "captainId": 362,
       "locked": true,
       "xi": [
@@ -395,7 +395,7 @@
           "type": 3,
           "team": "Aston Villa",
           "teamId": 2,
-          "ep": 3
+          "ep": 3.2
         },
         {
           "id": 96,
@@ -413,7 +413,7 @@
           "type": 4,
           "team": "Chelsea",
           "teamId": 6,
-          "ep": 0
+          "ep": 0.2
         }
       ],
       "bench": [
@@ -457,7 +457,7 @@
     },
     "1471": {
       "formation": "5-4-1",
-      "expected": 49.2,
+      "expected": 49.6,
       "captainId": 636,
       "locked": true,
       "xi": [
@@ -549,7 +549,7 @@
           "type": 3,
           "team": "Chelsea",
           "teamId": 6,
-          "ep": 3.4
+          "ep": 3.8
         },
         {
           "id": 271,
@@ -587,7 +587,7 @@
           "type": 4,
           "team": "Chelsea",
           "teamId": 6,
-          "ep": 1
+          "ep": 1.4
         },
         {
           "id": 569,
@@ -602,7 +602,7 @@
     },
     "1501": {
       "formation": "4-4-2",
-      "expected": 41.5,
+      "expected": 41.7,
       "captainId": 449,
       "locked": true,
       "xi": [
@@ -685,7 +685,7 @@
           "type": 3,
           "team": "Chelsea",
           "teamId": 6,
-          "ep": 3.2
+          "ep": 3.4
         },
         {
           "id": 649,
@@ -747,8 +747,8 @@
     },
     "1530": {
       "formation": "4-5-1",
-      "expected": 42.9,
-      "captainId": 95,
+      "expected": 45.9,
+      "captainId": 52,
       "locked": true,
       "xi": [
         {
@@ -797,6 +797,15 @@
           "ep": 1
         },
         {
+          "id": 52,
+          "name": "Alysson",
+          "pos": "MID",
+          "type": 3,
+          "team": "Aston Villa",
+          "teamId": 2,
+          "ep": 8.4
+        },
+        {
           "id": 95,
           "name": "O.Dango",
           "pos": "MID",
@@ -822,15 +831,6 @@
           "team": "Brighton",
           "teamId": 5,
           "ep": 6.3
-        },
-        {
-          "id": 52,
-          "name": "Alysson",
-          "pos": "MID",
-          "type": 3,
-          "team": "Aston Villa",
-          "teamId": 2,
-          "ep": 5.4
         },
         {
           "id": 70,
@@ -868,7 +868,7 @@
           "type": 2,
           "team": "Chelsea",
           "teamId": 6,
-          "ep": 2.8
+          "ep": 3
         },
         {
           "id": 582,
@@ -1439,16 +1439,7 @@
           "type": 1,
           "team": "Chelsea",
           "teamId": 6,
-          "ep": 2.2
-        },
-        {
-          "id": 54,
-          "name": "Gomes",
-          "pos": "MID",
-          "type": 3,
-          "team": "Aston Villa",
-          "teamId": 2,
-          "ep": 5.4
+          "ep": 2.4
         },
         {
           "id": 159,
@@ -1457,7 +1448,16 @@
           "type": 3,
           "team": "Chelsea",
           "teamId": 6,
-          "ep": 4.8
+          "ep": 5.6
+        },
+        {
+          "id": 54,
+          "name": "Gomes",
+          "pos": "MID",
+          "type": 3,
+          "team": "Aston Villa",
+          "teamId": 2,
+          "ep": 5
         },
         {
           "id": 295,
@@ -1472,7 +1472,7 @@
     },
     "26227": {
       "formation": "5-4-1",
-      "expected": 37.5,
+      "expected": 40.1,
       "captainId": 156,
       "locked": true,
       "xi": [
@@ -1483,7 +1483,7 @@
           "type": 1,
           "team": "Aston Villa",
           "teamId": 2,
-          "ep": 2.2
+          "ep": 3.6
         },
         {
           "id": 533,
@@ -1537,7 +1537,7 @@
           "type": 3,
           "team": "Chelsea",
           "teamId": 6,
-          "ep": 5.8
+          "ep": 6.2
         },
         {
           "id": 367,
@@ -1555,7 +1555,7 @@
           "type": 3,
           "team": "Aston Villa",
           "teamId": 2,
-          "ep": 2.2
+          "ep": 2.6
         },
         {
           "id": 399,
@@ -1573,7 +1573,7 @@
           "type": 4,
           "team": "Aston Villa",
           "teamId": 2,
-          "ep": 5
+          "ep": 5.4
         }
       ],
       "bench": [

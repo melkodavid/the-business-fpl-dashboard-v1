@@ -8,27 +8,32 @@
     {
       "managerId": 1377,
       "managerName": "Lu’s Rules FC ****",
-      "draftTeamPoints": 738
+      "draftTeamPoints": 739
     },
     {
       "managerId": 1425,
       "managerName": "Pearl Street Pirates",
-      "draftTeamPoints": 738
+      "draftTeamPoints": 739
     },
     {
       "managerId": 10375,
       "managerName": "NEEN FC",
-      "draftTeamPoints": 709
+      "draftTeamPoints": 720
     },
     {
       "managerId": 1471,
       "managerName": "🥶CPR🥶",
-      "draftTeamPoints": 690
+      "draftTeamPoints": 692
     },
     {
       "managerId": 29975,
       "managerName": "Zacharias United",
       "draftTeamPoints": 676
+    },
+    {
+      "managerId": 1501,
+      "managerName": "Set Piece Fc",
+      "draftTeamPoints": 627
     },
     {
       "managerId": 1947,
@@ -41,19 +46,14 @@
       "draftTeamPoints": 619
     },
     {
-      "managerId": 1501,
-      "managerName": "Set Piece Fc",
-      "draftTeamPoints": 617
-    },
-    {
       "managerId": 26227,
       "managerName": "Mourinho’s Ego FT",
-      "draftTeamPoints": 543
+      "draftTeamPoints": 547
     },
     {
       "managerId": 1530,
       "managerName": "Muks Militia",
-      "draftTeamPoints": 478
+      "draftTeamPoints": 479
     },
     {
       "managerId": 10210,
@@ -95,7 +95,7 @@
     {
       "pickNumber": 4,
       "round": 1,
-      "seasonPoints": 65,
+      "seasonPoints": 66,
       "managerId": 1530,
       "elementId": 154,
       "playerName": "Palmer",
@@ -115,7 +115,7 @@
     {
       "pickNumber": 6,
       "round": 1,
-      "seasonPoints": 47,
+      "seasonPoints": 48,
       "managerId": 1425,
       "elementId": 165,
       "playerName": "João Pedro",
@@ -205,7 +205,7 @@
     {
       "pickNumber": 15,
       "round": 2,
-      "seasonPoints": 74,
+      "seasonPoints": 76,
       "managerId": 1471,
       "elementId": 40,
       "playerName": "Rogers",
@@ -655,7 +655,7 @@
     {
       "pickNumber": 60,
       "round": 5,
-      "seasonPoints": 42,
+      "seasonPoints": 43,
       "managerId": 1377,
       "elementId": 41,
       "playerName": "Buendía",
@@ -975,7 +975,7 @@
     {
       "pickNumber": 92,
       "round": 8,
-      "seasonPoints": 71,
+      "seasonPoints": 73,
       "managerId": 26227,
       "elementId": 156,
       "playerName": "Neto",
@@ -995,7 +995,7 @@
     {
       "pickNumber": 94,
       "round": 8,
-      "seasonPoints": 39,
+      "seasonPoints": 43,
       "managerId": 10375,
       "elementId": 159,
       "playerName": "Caicedo",
@@ -1065,7 +1065,7 @@
     {
       "pickNumber": 101,
       "round": 9,
-      "seasonPoints": 81,
+      "seasonPoints": 83,
       "managerId": 26227,
       "elementId": 166,
       "playerName": "N.Jackson",
@@ -1285,7 +1285,7 @@
     {
       "pickNumber": 123,
       "round": 11,
-      "seasonPoints": 24,
+      "seasonPoints": 30,
       "managerId": 10375,
       "elementId": 32,
       "playerName": "Cash",
@@ -1335,7 +1335,7 @@
     {
       "pickNumber": 128,
       "round": 11,
-      "seasonPoints": 29,
+      "seasonPoints": 37,
       "managerId": 1501,
       "elementId": 36,
       "playerName": "Maatsen",
@@ -1525,7 +1525,7 @@
     {
       "pickNumber": 147,
       "round": 13,
-      "seasonPoints": 32,
+      "seasonPoints": 33,
       "managerId": 10375,
       "elementId": 28,
       "playerName": "Martinez",
@@ -1575,7 +1575,7 @@
     {
       "pickNumber": 152,
       "round": 13,
-      "seasonPoints": 15,
+      "seasonPoints": 17,
       "managerId": 1501,
       "elementId": 136,
       "playerName": "Welbeck",
