@@ -14,12 +14,19 @@
     12,
     13,
     14,
-    15
+    15,
+    16
   ],
   "perManager": [
     {
       "managerId": 1377,
       "topPlayers": [
+        {
+          "playerName": "Manzambi",
+          "position": "MID",
+          "points": 61,
+          "games": 11
+        },
         {
           "playerName": "Konsa",
           "position": "DEF",
@@ -27,31 +34,31 @@
           "games": 11
         },
         {
-          "playerName": "Manzambi",
-          "position": "MID",
-          "points": 50,
-          "games": 10
+          "playerName": "Delap",
+          "position": "FWD",
+          "points": 55,
+          "games": 14
         },
         {
           "playerName": "Enzo",
           "position": "MID",
-          "points": 48,
-          "games": 14
+          "points": 54,
+          "games": 15
         },
         {
           "playerName": "Gvardiol",
           "position": "DEF",
-          "points": 47,
-          "games": 13
-        },
-        {
-          "playerName": "Delap",
-          "position": "FWD",
-          "points": 46,
-          "games": 13
+          "points": 52,
+          "games": 14
         }
       ],
       "against": [
+        {
+          "playerName": "Gakpo",
+          "position": "MID",
+          "points": 18,
+          "games": 2
+        },
         {
           "playerName": "Rogers",
           "position": "MID",
@@ -75,12 +82,6 @@
           "position": "MID",
           "points": 15,
           "games": 1
-        },
-        {
-          "playerName": "Isak",
-          "position": "FWD",
-          "points": 15,
-          "games": 2
         }
       ]
     },
@@ -90,32 +91,32 @@
         {
           "playerName": "Tavernier",
           "position": "MID",
-          "points": 81,
-          "games": 15
+          "points": 84,
+          "games": 16
         },
         {
           "playerName": "Bogle",
           "position": "DEF",
-          "points": 75,
-          "games": 14
+          "points": 82,
+          "games": 15
         },
         {
           "playerName": "Jacquet",
           "position": "DEF",
-          "points": 67,
-          "games": 15
+          "points": 70,
+          "games": 16
         },
         {
           "playerName": "Cunha",
           "position": "MID",
-          "points": 62,
-          "games": 14
+          "points": 63,
+          "games": 15
         },
         {
           "playerName": "Guéhi",
           "position": "DEF",
-          "points": 51,
-          "games": 13
+          "points": 53,
+          "games": 14
         }
       ],
       "against": [
@@ -123,6 +124,12 @@
           "playerName": "Gabriel",
           "position": "DEF",
           "points": 25,
+          "games": 2
+        },
+        {
+          "playerName": "Groß",
+          "position": "MID",
+          "points": 22,
           "games": 2
         },
         {
@@ -142,12 +149,6 @@
           "position": "FWD",
           "points": 17,
           "games": 2
-        },
-        {
-          "playerName": "B.Fernandes",
-          "position": "MID",
-          "points": 16,
-          "games": 1
         }
       ]
     },
@@ -157,7 +158,13 @@
         {
           "playerName": "Trafford",
           "position": "GK",
-          "points": 77,
+          "points": 83,
+          "games": 16
+        },
+        {
+          "playerName": "Hill",
+          "position": "DEF",
+          "points": 80,
           "games": 15
         },
         {
@@ -167,16 +174,10 @@
           "games": 12
         },
         {
-          "playerName": "Hill",
-          "position": "DEF",
-          "points": 75,
-          "games": 14
-        },
-        {
           "playerName": "Rogers",
           "position": "MID",
-          "points": 74,
-          "games": 15
+          "points": 76,
+          "games": 16
         },
         {
           "playerName": "Palmer",
@@ -190,6 +191,12 @@
           "playerName": "Tavernier",
           "position": "MID",
           "points": 20,
+          "games": 2
+        },
+        {
+          "playerName": "Haaland",
+          "position": "FWD",
+          "points": 19,
           "games": 2
         },
         {
@@ -209,12 +216,6 @@
           "position": "MID",
           "points": 16,
           "games": 1
-        },
-        {
-          "playerName": "Delap",
-          "position": "FWD",
-          "points": 16,
-          "games": 2
         }
       ]
     },
@@ -224,14 +225,14 @@
         {
           "playerName": "Evanilson",
           "position": "FWD",
-          "points": 80,
-          "games": 15
+          "points": 82,
+          "games": 16
         },
         {
           "playerName": "Hall",
           "position": "DEF",
-          "points": 68,
-          "games": 14
+          "points": 75,
+          "games": 15
         },
         {
           "playerName": "Gibbs-White",
@@ -242,22 +243,22 @@
         {
           "playerName": "Tarkowski",
           "position": "DEF",
-          "points": 55,
-          "games": 12
+          "points": 58,
+          "games": 13
         },
         {
           "playerName": "Szoboszlai",
           "position": "MID",
-          "points": 54,
-          "games": 12
+          "points": 56,
+          "games": 13
         }
       ],
       "against": [
         {
           "playerName": "B.Fernandes",
           "position": "MID",
-          "points": 25,
-          "games": 2
+          "points": 40,
+          "games": 3
         },
         {
           "playerName": "Kayode",
@@ -278,9 +279,9 @@
           "games": 2
         },
         {
-          "playerName": "Van Hecke",
-          "position": "DEF",
-          "points": 15,
+          "playerName": "Gomez",
+          "position": "MID",
+          "points": 16,
           "games": 1
         }
       ]
@@ -291,35 +292,41 @@
         {
           "playerName": "B.Fernandes",
           "position": "MID",
-          "points": 44,
-          "games": 11
+          "points": 59,
+          "games": 12
         },
         {
           "playerName": "Gomez",
           "position": "MID",
-          "points": 38,
-          "games": 9
+          "points": 54,
+          "games": 10
         },
         {
           "playerName": "Alysson",
           "position": "MID",
-          "points": 30,
-          "games": 5
+          "points": 45,
+          "games": 6
         },
         {
           "playerName": "Muñoz",
           "position": "DEF",
-          "points": 27,
-          "games": 10
+          "points": 31,
+          "games": 11
         },
         {
-          "playerName": "Osula",
-          "position": "FWD",
-          "points": 26,
-          "games": 9
+          "playerName": "Rushworth",
+          "position": "GK",
+          "points": 29,
+          "games": 10
         }
       ],
       "against": [
+        {
+          "playerName": "Hall",
+          "position": "DEF",
+          "points": 20,
+          "games": 2
+        },
         {
           "playerName": "Kostoulas",
           "position": "FWD",
@@ -333,22 +340,16 @@
           "games": 2
         },
         {
+          "playerName": "Tarkowski",
+          "position": "DEF",
+          "points": 17,
+          "games": 2
+        },
+        {
           "playerName": "Bogle",
           "position": "DEF",
           "points": 16,
           "games": 2
-        },
-        {
-          "playerName": "Konsa",
-          "position": "DEF",
-          "points": 14,
-          "games": 1
-        },
-        {
-          "playerName": "Tarkowski",
-          "position": "DEF",
-          "points": 14,
-          "games": 1
         }
       ]
     },
@@ -358,32 +359,32 @@
         {
           "playerName": "Haaland",
           "position": "FWD",
-          "points": 101,
-          "games": 15
+          "points": 114,
+          "games": 16
         },
         {
           "playerName": "Muharemović",
           "position": "DEF",
-          "points": 78,
-          "games": 14
+          "points": 84,
+          "games": 15
         },
         {
           "playerName": "Wirtz",
           "position": "MID",
-          "points": 77,
-          "games": 14
+          "points": 83,
+          "games": 15
         },
         {
           "playerName": "Barry",
           "position": "FWD",
-          "points": 66,
-          "games": 14
+          "points": 68,
+          "games": 15
         },
         {
           "playerName": "Anderson",
           "position": "MID",
-          "points": 48,
-          "games": 13
+          "points": 53,
+          "games": 14
         }
       ],
       "against": [
@@ -392,6 +393,12 @@
           "position": "MID",
           "points": 16,
           "games": 1
+        },
+        {
+          "playerName": "Trafford",
+          "position": "GK",
+          "points": 16,
+          "games": 2
         },
         {
           "playerName": "Barnes",
@@ -410,12 +417,6 @@
           "position": "FWD",
           "points": 13,
           "games": 1
-        },
-        {
-          "playerName": "Gakpo",
-          "position": "MID",
-          "points": 12,
-          "games": 1
         }
       ]
     },
@@ -425,14 +426,20 @@
         {
           "playerName": "Groß",
           "position": "MID",
-          "points": 92,
-          "games": 15
+          "points": 100,
+          "games": 16
         },
         {
           "playerName": "Dewsbury-Hall",
           "position": "MID",
-          "points": 71,
-          "games": 15
+          "points": 73,
+          "games": 16
+        },
+        {
+          "playerName": "Silva",
+          "position": "DEF",
+          "points": 60,
+          "games": 13
         },
         {
           "playerName": "Virgil",
@@ -441,16 +448,10 @@
           "games": 14
         },
         {
-          "playerName": "Silva",
-          "position": "DEF",
-          "points": 50,
-          "games": 12
-        },
-        {
           "playerName": "Rudoni",
           "position": "MID",
-          "points": 45,
-          "games": 8
+          "points": 47,
+          "games": 9
         }
       ],
       "against": [
@@ -492,26 +493,26 @@
         {
           "playerName": "Raya",
           "position": "GK",
-          "points": 70,
-          "games": 15
+          "points": 72,
+          "games": 16
         },
         {
           "playerName": "Lewis-Potter",
           "position": "MID",
-          "points": 61,
-          "games": 14
+          "points": 63,
+          "games": 15
         },
         {
           "playerName": "Gabriel",
           "position": "DEF",
-          "points": 55,
-          "games": 9
+          "points": 58,
+          "games": 10
         },
         {
           "playerName": "Ajer",
           "position": "DEF",
-          "points": 52,
-          "games": 10
+          "points": 54,
+          "games": 11
         },
         {
           "playerName": "Semenyo",
@@ -521,6 +522,12 @@
         }
       ],
       "against": [
+        {
+          "playerName": "Barnes",
+          "position": "MID",
+          "points": 27,
+          "games": 2
+        },
         {
           "playerName": "Groß",
           "position": "MID",
@@ -534,22 +541,16 @@
           "games": 2
         },
         {
-          "playerName": "Wirtz",
-          "position": "MID",
+          "playerName": "De Cuyper",
+          "position": "DEF",
           "points": 14,
           "games": 1
         },
         {
-          "playerName": "Thomas-Asante",
-          "position": "FWD",
-          "points": 13,
+          "playerName": "Wirtz",
+          "position": "MID",
+          "points": 14,
           "games": 1
-        },
-        {
-          "playerName": "Calvert-Lewin",
-          "position": "FWD",
-          "points": 12,
-          "games": 2
         }
       ]
     },
@@ -559,8 +560,8 @@
         {
           "playerName": "Calvert-Lewin",
           "position": "FWD",
-          "points": 72,
-          "games": 15
+          "points": 83,
+          "games": 16
         },
         {
           "playerName": "McBurnie",
@@ -571,20 +572,20 @@
         {
           "playerName": "Isak",
           "position": "FWD",
-          "points": 65,
-          "games": 13
+          "points": 67,
+          "games": 14
         },
         {
           "playerName": "Van Hecke",
           "position": "DEF",
-          "points": 55,
-          "games": 10
+          "points": 58,
+          "games": 11
         },
         {
-          "playerName": "Bruno G.",
-          "position": "MID",
-          "points": 38,
-          "games": 11
+          "playerName": "F.Kadıoğlu",
+          "position": "DEF",
+          "points": 42,
+          "games": 8
         }
       ],
       "against": [
@@ -626,32 +627,32 @@
         {
           "playerName": "N.Jackson",
           "position": "FWD",
-          "points": 79,
-          "games": 14
+          "points": 81,
+          "games": 15
         },
         {
           "playerName": "Neto",
           "position": "MID",
-          "points": 71,
-          "games": 15
+          "points": 73,
+          "games": 16
         },
         {
           "playerName": "Cherki",
           "position": "MID",
-          "points": 57,
-          "games": 15
+          "points": 60,
+          "games": 16
+        },
+        {
+          "playerName": "Gakpo",
+          "position": "MID",
+          "points": 55,
+          "games": 9
         },
         {
           "playerName": "Suzuki",
           "position": "GK",
-          "points": 48,
-          "games": 14
-        },
-        {
-          "playerName": "Branthwaite",
-          "position": "DEF",
-          "points": 43,
-          "games": 11
+          "points": 55,
+          "games": 15
         }
       ],
       "against": [
@@ -674,16 +675,16 @@
           "games": 2
         },
         {
+          "playerName": "Enzo",
+          "position": "MID",
+          "points": 13,
+          "games": 2
+        },
+        {
           "playerName": "Kostoulas",
           "position": "FWD",
           "points": 12,
           "games": 1
-        },
-        {
-          "playerName": "Calafiori",
-          "position": "DEF",
-          "points": 12,
-          "games": 2
         }
       ]
     },
@@ -693,8 +694,14 @@
         {
           "playerName": "Verbruggen",
           "position": "GK",
-          "points": 82,
-          "games": 15
+          "points": 90,
+          "games": 16
+        },
+        {
+          "playerName": "Havertz",
+          "position": "FWD",
+          "points": 49,
+          "games": 13
         },
         {
           "playerName": "Calafiori",
@@ -703,22 +710,16 @@
           "games": 12
         },
         {
-          "playerName": "Havertz",
-          "position": "FWD",
-          "points": 41,
-          "games": 12
-        },
-        {
           "playerName": "Janelt",
           "position": "MID",
-          "points": 36,
-          "games": 11
+          "points": 38,
+          "games": 12
         },
         {
           "playerName": "Mateta",
           "position": "FWD",
-          "points": 35,
-          "games": 6
+          "points": 37,
+          "games": 7
         }
       ],
       "against": [
@@ -760,32 +761,32 @@
         {
           "playerName": "Barnes",
           "position": "MID",
-          "points": 80,
-          "games": 15
+          "points": 98,
+          "games": 16
         },
         {
           "playerName": "De Cuyper",
           "position": "DEF",
-          "points": 68,
-          "games": 13
+          "points": 82,
+          "games": 14
         },
         {
           "playerName": "Rice",
           "position": "MID",
-          "points": 63,
-          "games": 14
+          "points": 67,
+          "games": 15
         },
         {
           "playerName": "Mbeumo",
           "position": "MID",
-          "points": 60,
-          "games": 15
+          "points": 62,
+          "games": 16
         },
         {
           "playerName": "Kayode",
           "position": "DEF",
           "points": 58,
-          "games": 14
+          "games": 15
         }
       ],
       "against": [

@@ -535,6 +535,34 @@
         "benchPoints": 17
       },
       "fiftyNineClubInstances": []
+    },
+    {
+      "gw": 16,
+      "topScore": {
+        "managerIds": [
+          1530
+        ],
+        "score": 69
+      },
+      "markOfTheWeek": {
+        "managerIds": [
+          10210
+        ],
+        "score": 24
+      },
+      "blowout": {
+        "title": "Muks Militia took Set Piece Fc behind the bushes",
+        "winnerId": 1530,
+        "loserId": 1501,
+        "margin": 39
+      },
+      "worstLineup": {
+        "managerIds": [
+          1857
+        ],
+        "benchPoints": 10
+      },
+      "fiftyNineClubInstances": []
     }
   ],
   "hallOfFame": {
@@ -565,6 +593,10 @@
       },
       {
         "managerId": 1947,
+        "count": 1
+      },
+      {
+        "managerId": 1530,
         "count": 1
       }
     ],
@@ -600,6 +632,10 @@
       {
         "managerId": 1947,
         "count": 1
+      },
+      {
+        "managerId": 10210,
+        "count": 1
       }
     ],
     "blowout": [
@@ -608,16 +644,16 @@
         "count": 5
       },
       {
+        "managerId": 1530,
+        "count": 2
+      },
+      {
         "managerId": 1501,
         "count": 2
       },
       {
         "managerId": 1857,
         "count": 2
-      },
-      {
-        "managerId": 1530,
-        "count": 1
       },
       {
         "managerId": 99786,
@@ -651,7 +687,7 @@
       },
       {
         "managerId": 1857,
-        "count": 3
+        "count": 4
       },
       {
         "managerId": 99786,

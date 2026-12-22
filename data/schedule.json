@@ -1,142 +1,203 @@
 {
-  "gw": 16,
+  "gw": 17,
   "seasonComplete": false,
   "fixtures": [
     {
-      "event": 16,
-      "homeManagerId": 1501,
-      "awayManagerId": 1530,
-      "homeRank": 3,
-      "awayRank": 12,
-      "homePoints": 30,
-      "awayPoints": 66,
-      "started": true,
-      "finished": false,
-      "importance": 3.43,
-      "tag": "Title Six-Pointer",
-      "odds": {
-        "homeWinPct": 0,
-        "drawPct": 0,
-        "awayWinPct": 100,
-        "homeExpected": 30,
-        "awayExpected": 66,
-        "homeSoFar": 30,
-        "awaySoFar": 66
-      }
-    },
-    {
-      "event": 16,
-      "homeManagerId": 26227,
-      "awayManagerId": 1377,
-      "homeRank": 8,
-      "awayRank": 10,
-      "homePoints": 49,
-      "awayPoints": 50,
-      "started": true,
-      "finished": false,
-      "importance": 2.56,
-      "tag": "Wooden Spoon Battle",
-      "odds": {
-        "homeWinPct": 35,
-        "drawPct": 10,
-        "awayWinPct": 55,
-        "homeExpected": 49,
-        "awayExpected": 50,
-        "homeSoFar": 49,
-        "awaySoFar": 50
-      }
-    },
-    {
-      "event": 16,
-      "homeManagerId": 1471,
-      "awayManagerId": 1857,
-      "homeRank": 4,
-      "awayRank": 1,
-      "homePoints": 52,
-      "awayPoints": 41,
-      "started": true,
-      "finished": false,
-      "importance": 2.32,
-      "tag": "Title Six-Pointer",
-      "odds": {
-        "homeWinPct": 100,
-        "drawPct": 0,
-        "awayWinPct": 0,
-        "homeExpected": 52,
-        "awayExpected": 41,
-        "homeSoFar": 52,
-        "awaySoFar": 41
-      }
-    },
-    {
-      "event": 16,
-      "homeManagerId": 99786,
-      "awayManagerId": 10210,
-      "homeRank": 7,
-      "awayRank": 11,
-      "homePoints": 58,
-      "awayPoints": 22,
-      "started": true,
-      "finished": false,
-      "importance": 2.17,
-      "tag": "Wooden Spoon Battle",
-      "odds": {
-        "homeWinPct": 100,
-        "drawPct": 0,
-        "awayWinPct": 0,
-        "homeExpected": 58,
-        "awayExpected": 22,
-        "homeSoFar": 58,
-        "awaySoFar": 22
-      }
-    },
-    {
-      "event": 16,
-      "homeManagerId": 29975,
-      "awayManagerId": 10375,
-      "homeRank": 9,
+      "event": 17,
+      "homeManagerId": 1530,
+      "awayManagerId": 1471,
+      "homeRank": 11,
       "awayRank": 2,
-      "homePoints": 48,
-      "awayPoints": 41,
-      "started": true,
+      "homePoints": 0,
+      "awayPoints": 0,
+      "started": false,
       "finished": false,
-      "importance": 2.05,
+      "importance": 3.45,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 95,
-        "drawPct": 2,
-        "awayWinPct": 3,
-        "homeExpected": 48,
-        "awayExpected": 41,
-        "homeSoFar": 48,
-        "awaySoFar": 41
+        "homeWinPct": 48,
+        "drawPct": 3,
+        "awayWinPct": 49,
+        "homeExpected": 46.9,
+        "awayExpected": 46.9,
+        "homeSoFar": null,
+        "awaySoFar": null
       }
     },
     {
-      "event": 16,
-      "homeManagerId": 1425,
-      "awayManagerId": 1947,
-      "homeRank": 6,
+      "event": 17,
+      "homeManagerId": 1377,
+      "awayManagerId": 1501,
+      "homeRank": 10,
       "awayRank": 5,
-      "homePoints": 31,
-      "awayPoints": 47,
-      "started": true,
+      "homePoints": 0,
+      "awayPoints": 0,
+      "started": false,
       "finished": false,
-      "importance": 1.07,
-      "tag": "Six-Pointer",
+      "importance": 2.2,
+      "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 0,
-        "drawPct": 0,
-        "awayWinPct": 100,
-        "homeExpected": 31,
-        "awayExpected": 47,
-        "homeSoFar": 31,
-        "awaySoFar": 47
+        "homeWinPct": 50,
+        "drawPct": 3,
+        "awayWinPct": 47,
+        "homeExpected": 43.8,
+        "awayExpected": 43.2,
+        "homeSoFar": null,
+        "awaySoFar": null
+      }
+    },
+    {
+      "event": 17,
+      "homeManagerId": 10375,
+      "awayManagerId": 26227,
+      "homeRank": 3,
+      "awayRank": 8,
+      "homePoints": 0,
+      "awayPoints": 0,
+      "started": false,
+      "finished": false,
+      "importance": 2.14,
+      "tag": "Title Six-Pointer",
+      "odds": {
+        "homeWinPct": 56,
+        "drawPct": 3,
+        "awayWinPct": 41,
+        "homeExpected": 44,
+        "awayExpected": 41.1,
+        "homeSoFar": null,
+        "awaySoFar": null
+      }
+    },
+    {
+      "event": 17,
+      "homeManagerId": 10210,
+      "awayManagerId": 29975,
+      "homeRank": 12,
+      "awayRank": 7,
+      "homePoints": 0,
+      "awayPoints": 0,
+      "started": false,
+      "finished": false,
+      "importance": 2.11,
+      "tag": "Wooden Spoon Battle",
+      "odds": {
+        "homeWinPct": 30,
+        "drawPct": 2,
+        "awayWinPct": 68,
+        "homeExpected": 34.4,
+        "awayExpected": 41.5,
+        "homeSoFar": null,
+        "awaySoFar": null
+      }
+    },
+    {
+      "event": 17,
+      "homeManagerId": 1857,
+      "awayManagerId": 1425,
+      "homeRank": 1,
+      "awayRank": 9,
+      "homePoints": 0,
+      "awayPoints": 0,
+      "started": false,
+      "finished": false,
+      "importance": 2.01,
+      "tag": "Title Six-Pointer",
+      "odds": {
+        "homeWinPct": 82,
+        "drawPct": 2,
+        "awayWinPct": 16,
+        "homeExpected": 46.6,
+        "awayExpected": 32.9,
+        "homeSoFar": null,
+        "awaySoFar": null
+      }
+    },
+    {
+      "event": 17,
+      "homeManagerId": 1947,
+      "awayManagerId": 99786,
+      "homeRank": 4,
+      "awayRank": 6,
+      "homePoints": 0,
+      "awayPoints": 0,
+      "started": false,
+      "finished": false,
+      "importance": 0.9,
+      "tag": "Midtable Clash",
+      "odds": {
+        "homeWinPct": 27,
+        "drawPct": 2,
+        "awayWinPct": 71,
+        "homeExpected": 41.5,
+        "awayExpected": 49.8,
+        "homeSoFar": null,
+        "awaySoFar": null
       }
     }
   ],
-  "deadline": "2026-12-19T11:00:00Z",
-  "plFixtures": [],
+  "deadline": "2026-12-26T11:00:00Z",
+  "plFixtures": [
+    {
+      "id": 161,
+      "h": 2,
+      "a": 13,
+      "k": "2026-12-26T12:30:00Z"
+    },
+    {
+      "id": 164,
+      "h": 9,
+      "a": 20,
+      "k": "2026-12-26T15:00:00Z"
+    },
+    {
+      "id": 165,
+      "h": 10,
+      "a": 5,
+      "k": "2026-12-26T15:00:00Z"
+    },
+    {
+      "id": 167,
+      "h": 12,
+      "a": 4,
+      "k": "2026-12-26T15:00:00Z"
+    },
+    {
+      "id": 170,
+      "h": 19,
+      "a": 3,
+      "k": "2026-12-26T15:00:00Z"
+    },
+    {
+      "id": 166,
+      "h": 11,
+      "a": 14,
+      "k": "2026-12-26T17:30:00Z"
+    },
+    {
+      "id": 169,
+      "h": 17,
+      "a": 15,
+      "k": "2026-12-26T20:00:00Z"
+    },
+    {
+      "id": 162,
+      "h": 7,
+      "a": 6,
+      "k": "2026-12-27T14:00:00Z"
+    },
+    {
+      "id": 168,
+      "h": 16,
+      "a": 18,
+      "k": "2026-12-27T16:30:00Z"
+    },
+    {
+      "id": 163,
+      "h": 8,
+      "a": 1,
+      "k": "2026-12-27T19:00:00Z"
+    }
+  ],
   "teams": {
     "1": "ARS",
     "2": "AVL",
@@ -160,24 +221,24 @@
     "20": "SUN"
   },
   "oddsMeta": {
-    "source": "Official FPL expected points (this gameweek)",
-    "basis": "live",
-    "sigma": 9.9
+    "source": "Official FPL expected points (next gameweek)",
+    "basis": "pre-match",
+    "sigma": 10.2
   },
   "lineups": {
     "1377": {
-      "formation": "4-5-1",
-      "expected": 40.8,
+      "formation": "4-3-3",
+      "expected": 43.8,
       "captainId": 53,
-      "locked": true,
+      "locked": false,
       "xi": [
         {
-          "id": 57,
-          "name": "Petrović",
+          "id": 250,
+          "name": "Leno",
           "pos": "GKP",
           "type": 1,
-          "team": "Bournemouth",
-          "teamId": 3,
+          "team": "Fulham",
+          "teamId": 10,
           "ep": 2.6
         },
         {
@@ -190,6 +251,15 @@
           "ep": 4.2
         },
         {
+          "id": 332,
+          "name": "Justin",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Leeds",
+          "teamId": 13,
+          "ep": 3.8
+        },
+        {
           "id": 358,
           "name": "Kerkez",
           "pos": "DEF",
@@ -197,15 +267,6 @@
           "team": "Liverpool",
           "teamId": 14,
           "ep": 3.2
-        },
-        {
-          "id": 332,
-          "name": "Justin",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Leeds",
-          "teamId": 13,
-          "ep": 2.8
         },
         {
           "id": 389,
@@ -244,24 +305,6 @@
           "ep": 4.4
         },
         {
-          "id": 260,
-          "name": "Wilson",
-          "pos": "MID",
-          "type": 3,
-          "team": "Leeds",
-          "teamId": 13,
-          "ep": 2.2
-        },
-        {
-          "id": 397,
-          "name": "Semenyo",
-          "pos": "MID",
-          "type": 3,
-          "team": "Man City",
-          "teamId": 15,
-          "ep": 1.2
-        },
-        {
           "id": 167,
           "name": "Delap",
           "pos": "FWD",
@@ -269,26 +312,6 @@
           "team": "Nott'm Forest",
           "teamId": 18,
           "ep": 4.8
-        }
-      ],
-      "bench": [
-        {
-          "id": 250,
-          "name": "Leno",
-          "pos": "GKP",
-          "type": 1,
-          "team": "Fulham",
-          "teamId": 10,
-          "ep": 2.6
-        },
-        {
-          "id": 152,
-          "name": "Palestra",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Chelsea",
-          "teamId": 6,
-          "ep": 1.6
         },
         {
           "id": 553,
@@ -308,22 +331,60 @@
           "teamId": 18,
           "ep": 2.2
         }
+      ],
+      "bench": [
+        {
+          "id": 57,
+          "name": "Petrović",
+          "pos": "GKP",
+          "type": 1,
+          "team": "Bournemouth",
+          "teamId": 3,
+          "ep": 2.6
+        },
+        {
+          "id": 152,
+          "name": "Palestra",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Chelsea",
+          "teamId": 6,
+          "ep": 1.6
+        },
+        {
+          "id": 260,
+          "name": "Wilson",
+          "pos": "MID",
+          "type": 3,
+          "team": "Leeds",
+          "teamId": 13,
+          "ep": 2.2
+        },
+        {
+          "id": 397,
+          "name": "Semenyo",
+          "pos": "MID",
+          "type": 3,
+          "team": "Man City",
+          "teamId": 15,
+          "ep": 1.2
+        }
       ]
     },
     "1425": {
-      "formation": "5-4-1",
-      "expected": 30.7,
+      "formation": "4-4-2",
+      "expected": 32.9,
       "captainId": 362,
-      "locked": true,
+      "locked": false,
       "xi": [
         {
-          "id": 198,
-          "name": "Henderson",
+          "id": 496,
+          "name": "Kinsky",
           "pos": "GKP",
           "type": 1,
-          "team": "Crystal Palace",
-          "teamId": 8,
-          "ep": 2.4
+          "team": "Spurs",
+          "teamId": 19,
+          "ep": 2.8
         },
         {
           "id": 362,
@@ -362,24 +423,6 @@
           "ep": 3
         },
         {
-          "id": 130,
-          "name": "Wieffer",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Brighton",
-          "teamId": 5,
-          "ep": 0.7
-        },
-        {
-          "id": 338,
-          "name": "Ampadu",
-          "pos": "MID",
-          "type": 3,
-          "team": "Leeds",
-          "teamId": 13,
-          "ep": 3.8
-        },
-        {
           "id": 68,
           "name": "Tavernier",
           "pos": "MID",
@@ -398,6 +441,15 @@
           "ep": 3.2
         },
         {
+          "id": 428,
+          "name": "Cunha",
+          "pos": "MID",
+          "type": 3,
+          "team": "Man Utd",
+          "teamId": 16,
+          "ep": 3
+        },
+        {
           "id": 96,
           "name": "Damsgaard",
           "pos": "MID",
@@ -405,35 +457,6 @@
           "team": "Brentford",
           "teamId": 4,
           "ep": 2.3
-        },
-        {
-          "id": 165,
-          "name": "João Pedro",
-          "pos": "FWD",
-          "type": 4,
-          "team": "Chelsea",
-          "teamId": 6,
-          "ep": 0.2
-        }
-      ],
-      "bench": [
-        {
-          "id": 496,
-          "name": "Kinsky",
-          "pos": "GKP",
-          "type": 1,
-          "team": "Spurs",
-          "teamId": 19,
-          "ep": 2.8
-        },
-        {
-          "id": 428,
-          "name": "Cunha",
-          "pos": "MID",
-          "type": 3,
-          "team": "Man Utd",
-          "teamId": 16,
-          "ep": 2.2
         },
         {
           "id": 316,
@@ -453,13 +476,51 @@
           "teamId": 5,
           "ep": 1.5
         }
+      ],
+      "bench": [
+        {
+          "id": 198,
+          "name": "Henderson",
+          "pos": "GKP",
+          "type": 1,
+          "team": "Crystal Palace",
+          "teamId": 8,
+          "ep": 2.4
+        },
+        {
+          "id": 130,
+          "name": "Wieffer",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Brighton",
+          "teamId": 5,
+          "ep": 0.7
+        },
+        {
+          "id": 338,
+          "name": "Ampadu",
+          "pos": "MID",
+          "type": 3,
+          "team": "Leeds",
+          "teamId": 13,
+          "ep": 0
+        },
+        {
+          "id": 165,
+          "name": "João Pedro",
+          "pos": "FWD",
+          "type": 4,
+          "team": "Chelsea",
+          "teamId": 6,
+          "ep": 0.2
+        }
       ]
     },
     "1471": {
-      "formation": "5-4-1",
-      "expected": 49.6,
+      "formation": "5-3-2",
+      "expected": 46.9,
       "captainId": 636,
-      "locked": true,
+      "locked": false,
       "xi": [
         {
           "id": 385,
@@ -489,22 +550,22 @@
           "ep": 5.2
         },
         {
-          "id": 448,
-          "name": "Burn",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Newcastle",
-          "teamId": 17,
-          "ep": 4.2
-        },
-        {
           "id": 328,
           "name": "Struijk",
           "pos": "DEF",
           "type": 2,
           "team": "Brighton",
           "teamId": 5,
-          "ep": 2.6
+          "ep": 3.5
+        },
+        {
+          "id": 448,
+          "name": "Burn",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Newcastle",
+          "teamId": 17,
+          "ep": 3.2
         },
         {
           "id": 5,
@@ -534,15 +595,6 @@
           "ep": 5.6
         },
         {
-          "id": 239,
-          "name": "Garner",
-          "pos": "MID",
-          "type": 3,
-          "team": "Everton",
-          "teamId": 9,
-          "ep": 4
-        },
-        {
           "id": 40,
           "name": "Rogers",
           "pos": "MID",
@@ -559,6 +611,15 @@
           "team": "Fulham",
           "teamId": 10,
           "ep": 4.6
+        },
+        {
+          "id": 136,
+          "name": "Welbeck",
+          "pos": "FWD",
+          "type": 4,
+          "team": "Chelsea",
+          "teamId": 6,
+          "ep": 1.4
         }
       ],
       "bench": [
@@ -581,13 +642,13 @@
           "ep": 0.1
         },
         {
-          "id": 136,
-          "name": "Welbeck",
-          "pos": "FWD",
-          "type": 4,
-          "team": "Chelsea",
-          "teamId": 6,
-          "ep": 1.4
+          "id": 239,
+          "name": "Garner",
+          "pos": "MID",
+          "type": 3,
+          "team": "Everton",
+          "teamId": 9,
+          "ep": 0
         },
         {
           "id": 569,
@@ -601,19 +662,19 @@
       ]
     },
     "1501": {
-      "formation": "4-4-2",
-      "expected": 41.7,
+      "formation": "3-5-2",
+      "expected": 43.2,
       "captainId": 449,
-      "locked": true,
+      "locked": false,
       "xi": [
         {
-          "id": 82,
-          "name": "Kelleher",
+          "id": 529,
+          "name": "Roefs",
           "pos": "GKP",
           "type": 1,
-          "team": "Brentford",
-          "teamId": 4,
-          "ep": 4.7
+          "team": "Sunderland",
+          "teamId": 20,
+          "ep": 2.8
         },
         {
           "id": 449,
@@ -643,15 +704,6 @@
           "ep": 2.2
         },
         {
-          "id": 229,
-          "name": "Tarkowski",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Everton",
-          "teamId": 9,
-          "ep": 0.3
-        },
-        {
           "id": 339,
           "name": "Longstaff",
           "pos": "MID",
@@ -670,13 +722,13 @@
           "ep": 4.7
         },
         {
-          "id": 237,
-          "name": "Ndiaye",
+          "id": 286,
+          "name": "Belloumi",
           "pos": "MID",
           "type": 3,
-          "team": "Man City",
-          "teamId": 15,
-          "ep": 3.4
+          "team": "Hull City",
+          "teamId": 11,
+          "ep": 3.7
         },
         {
           "id": 154,
@@ -685,6 +737,15 @@
           "type": 3,
           "team": "Chelsea",
           "teamId": 6,
+          "ep": 3.4
+        },
+        {
+          "id": 237,
+          "name": "Ndiaye",
+          "pos": "MID",
+          "type": 3,
+          "team": "Man City",
+          "teamId": 15,
           "ep": 3.4
         },
         {
@@ -708,13 +769,22 @@
       ],
       "bench": [
         {
-          "id": 529,
-          "name": "Roefs",
+          "id": 82,
+          "name": "Kelleher",
           "pos": "GKP",
           "type": 1,
-          "team": "Sunderland",
-          "teamId": 20,
-          "ep": 2.8
+          "team": "Brentford",
+          "teamId": 4,
+          "ep": 0
+        },
+        {
+          "id": 229,
+          "name": "Tarkowski",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Everton",
+          "teamId": 9,
+          "ep": 0.3
         },
         {
           "id": 116,
@@ -724,15 +794,6 @@
           "team": "Brighton",
           "teamId": 5,
           "ep": 0
-        },
-        {
-          "id": 286,
-          "name": "Belloumi",
-          "pos": "MID",
-          "type": 3,
-          "team": "Hull City",
-          "teamId": 11,
-          "ep": 3.7
         },
         {
           "id": 492,
@@ -746,10 +807,10 @@
       ]
     },
     "1530": {
-      "formation": "4-5-1",
-      "expected": 45.9,
+      "formation": "3-5-2",
+      "expected": 46.9,
       "captainId": 52,
-      "locked": true,
+      "locked": false,
       "xi": [
         {
           "id": 110,
@@ -770,13 +831,13 @@
           "ep": 3.8
         },
         {
-          "id": 149,
-          "name": "Colwill",
+          "id": 151,
+          "name": "Acheampong",
           "pos": "DEF",
           "type": 2,
           "team": "Chelsea",
           "teamId": 6,
-          "ep": 3.6
+          "ep": 3
         },
         {
           "id": 503,
@@ -786,15 +847,6 @@
           "team": "Spurs",
           "teamId": 19,
           "ep": 2.6
-        },
-        {
-          "id": 6,
-          "name": "Saliba",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Arsenal",
-          "teamId": 1,
-          "ep": 1
         },
         {
           "id": 52,
@@ -842,6 +894,15 @@
           "ep": 2.4
         },
         {
+          "id": 582,
+          "name": "Madjo",
+          "pos": "FWD",
+          "type": 4,
+          "team": "Aston Villa",
+          "teamId": 2,
+          "ep": 2.6
+        },
+        {
           "id": 465,
           "name": "Osula",
           "pos": "FWD",
@@ -862,22 +923,22 @@
           "ep": 1.4
         },
         {
-          "id": 151,
-          "name": "Acheampong",
+          "id": 6,
+          "name": "Saliba",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Arsenal",
+          "teamId": 1,
+          "ep": 1
+        },
+        {
+          "id": 149,
+          "name": "Colwill",
           "pos": "DEF",
           "type": 2,
           "team": "Chelsea",
           "teamId": 6,
-          "ep": 3
-        },
-        {
-          "id": 582,
-          "name": "Madjo",
-          "pos": "FWD",
-          "type": 4,
-          "team": "Aston Villa",
-          "teamId": 2,
-          "ep": 2.6
+          "ep": 0
         },
         {
           "id": 646,
@@ -891,10 +952,10 @@
       ]
     },
     "1857": {
-      "formation": "4-4-2",
-      "expected": 45.5,
+      "formation": "5-3-2",
+      "expected": 46.6,
       "captainId": 411,
-      "locked": true,
+      "locked": false,
       "xi": [
         {
           "id": 566,
@@ -922,6 +983,15 @@
           "team": "Sunderland",
           "teamId": 20,
           "ep": 4.6
+        },
+        {
+          "id": 387,
+          "name": "O'Reilly",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Man City",
+          "teamId": 15,
+          "ep": 2.8
         },
         {
           "id": 581,
@@ -966,16 +1036,7 @@
           "type": 3,
           "team": "Bournemouth",
           "teamId": 3,
-          "ep": 2.2
-        },
-        {
-          "id": 78,
-          "name": "Kroupi.Jr",
-          "pos": "MID",
-          "type": 3,
-          "team": "Bournemouth",
-          "teamId": 3,
-          "ep": 1.2
+          "ep": 1.7
         },
         {
           "id": 411,
@@ -1007,15 +1068,6 @@
           "ep": 4
         },
         {
-          "id": 387,
-          "name": "O'Reilly",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Man City",
-          "teamId": 15,
-          "ep": 2.8
-        },
-        {
           "id": 429,
           "name": "Rashford",
           "pos": "MID",
@@ -1023,6 +1075,15 @@
           "team": "Man Utd",
           "teamId": 16,
           "ep": 1.3
+        },
+        {
+          "id": 78,
+          "name": "Kroupi.Jr",
+          "pos": "MID",
+          "type": 3,
+          "team": "Bournemouth",
+          "teamId": 3,
+          "ep": 1.2
         },
         {
           "id": 526,
@@ -1036,10 +1097,10 @@
       ]
     },
     "1947": {
-      "formation": "3-5-2",
-      "expected": 39.9,
+      "formation": "4-4-2",
+      "expected": 41.5,
       "captainId": 555,
-      "locked": true,
+      "locked": false,
       "xi": [
         {
           "id": 467,
@@ -1067,6 +1128,15 @@
           "team": "Sunderland",
           "teamId": 20,
           "ep": 4
+        },
+        {
+          "id": 472,
+          "name": "Murillo",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Nott'm Forest",
+          "teamId": 18,
+          "ep": 3.6
         },
         {
           "id": 202,
@@ -1114,15 +1184,6 @@
           "ep": 3.6
         },
         {
-          "id": 67,
-          "name": "Rayan",
-          "pos": "MID",
-          "type": 3,
-          "team": "Bournemouth",
-          "teamId": 3,
-          "ep": 2
-        },
-        {
           "id": 194,
           "name": "Thomas-Asante",
           "pos": "FWD",
@@ -1161,13 +1222,13 @@
           "ep": 0.6
         },
         {
-          "id": 472,
-          "name": "Murillo",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Nott'm Forest",
-          "teamId": 18,
-          "ep": 0
+          "id": 67,
+          "name": "Rayan",
+          "pos": "MID",
+          "type": 3,
+          "team": "Bournemouth",
+          "teamId": 3,
+          "ep": 2
         },
         {
           "id": 439,
@@ -1181,10 +1242,10 @@
       ]
     },
     "10210": {
-      "formation": "4-4-2",
-      "expected": 31.6,
+      "formation": "4-5-1",
+      "expected": 34.4,
       "captainId": 86,
-      "locked": true,
+      "locked": false,
       "xi": [
         {
           "id": 1,
@@ -1223,13 +1284,13 @@
           "ep": 3.6
         },
         {
-          "id": 233,
-          "name": "Mykolenko",
+          "id": 417,
+          "name": "Dalot",
           "pos": "DEF",
           "type": 2,
-          "team": "Everton",
-          "teamId": 9,
-          "ep": 1.3
+          "team": "Man Utd",
+          "teamId": 16,
+          "ep": 1.7
         },
         {
           "id": 86,
@@ -1241,15 +1302,6 @@
           "ep": 5.7
         },
         {
-          "id": 628,
-          "name": "Barcola",
-          "pos": "MID",
-          "type": 3,
-          "team": "Liverpool",
-          "teamId": 14,
-          "ep": 2.8
-        },
-        {
           "id": 214,
           "name": "Kamada",
           "pos": "MID",
@@ -1259,6 +1311,24 @@
           "ep": 2.8
         },
         {
+          "id": 628,
+          "name": "Barcola",
+          "pos": "MID",
+          "type": 3,
+          "team": "Liverpool",
+          "teamId": 14,
+          "ep": 2.8
+        },
+        {
+          "id": 591,
+          "name": "Enciso",
+          "pos": "MID",
+          "type": 3,
+          "team": "Ipswich Town",
+          "teamId": 12,
+          "ep": 2.6
+        },
+        {
           "id": 556,
           "name": "M.Sangaré",
           "pos": "MID",
@@ -1266,6 +1336,35 @@
           "team": "Brentford",
           "teamId": 4,
           "ep": 2.5
+        },
+        {
+          "id": 598,
+          "name": "Cherif",
+          "pos": "FWD",
+          "type": 4,
+          "team": "Coventry City",
+          "teamId": 7,
+          "ep": 1.2
+        }
+      ],
+      "bench": [
+        {
+          "id": 2,
+          "name": "Arrizabalaga",
+          "pos": "GKP",
+          "type": 1,
+          "team": "Arsenal",
+          "teamId": 1,
+          "ep": 0
+        },
+        {
+          "id": 233,
+          "name": "Mykolenko",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Everton",
+          "teamId": 9,
+          "ep": 1.3
         },
         {
           "id": 25,
@@ -1283,53 +1382,15 @@
           "type": 4,
           "team": "Newcastle",
           "teamId": 17,
-          "ep": 0.4
-        }
-      ],
-      "bench": [
-        {
-          "id": 2,
-          "name": "Arrizabalaga",
-          "pos": "GKP",
-          "type": 1,
-          "team": "Arsenal",
-          "teamId": 1,
           "ep": 0
-        },
-        {
-          "id": 417,
-          "name": "Dalot",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Man Utd",
-          "teamId": 16,
-          "ep": 1.7
-        },
-        {
-          "id": 591,
-          "name": "Enciso",
-          "pos": "MID",
-          "type": 3,
-          "team": "Ipswich Town",
-          "teamId": 12,
-          "ep": 2.6
-        },
-        {
-          "id": 598,
-          "name": "Cherif",
-          "pos": "FWD",
-          "type": 4,
-          "team": "Coventry City",
-          "teamId": 7,
-          "ep": 1.2
         }
       ]
     },
     "10375": {
-      "formation": "5-3-2",
-      "expected": 39,
-      "captainId": 279,
-      "locked": true,
+      "formation": "4-4-2",
+      "expected": 44,
+      "captainId": 346,
+      "locked": false,
       "xi": [
         {
           "id": 384,
@@ -1377,13 +1438,13 @@
           "ep": 2.8
         },
         {
-          "id": 112,
-          "name": "Van Hecke",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Spurs",
-          "teamId": 19,
-          "ep": 2.4
+          "id": 159,
+          "name": "Caicedo",
+          "pos": "MID",
+          "type": 3,
+          "team": "Chelsea",
+          "teamId": 6,
+          "ep": 5.6
         },
         {
           "id": 512,
@@ -1419,7 +1480,7 @@
           "type": 4,
           "team": "Leeds",
           "teamId": 13,
-          "ep": 5.2
+          "ep": 7
         },
         {
           "id": 379,
@@ -1442,13 +1503,13 @@
           "ep": 2.4
         },
         {
-          "id": 159,
-          "name": "Caicedo",
-          "pos": "MID",
-          "type": 3,
-          "team": "Chelsea",
-          "teamId": 6,
-          "ep": 5.6
+          "id": 112,
+          "name": "Van Hecke",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Spurs",
+          "teamId": 19,
+          "ep": 2.4
         },
         {
           "id": 54,
@@ -1457,7 +1518,7 @@
           "type": 3,
           "team": "Aston Villa",
           "teamId": 2,
-          "ep": 5
+          "ep": 0
         },
         {
           "id": 295,
@@ -1471,10 +1532,10 @@
       ]
     },
     "26227": {
-      "formation": "5-4-1",
-      "expected": 40.1,
+      "formation": "5-3-2",
+      "expected": 41.1,
       "captainId": 156,
-      "locked": true,
+      "locked": false,
       "xi": [
         {
           "id": 597,
@@ -1558,15 +1619,6 @@
           "ep": 2.6
         },
         {
-          "id": 399,
-          "name": "Cherki",
-          "pos": "MID",
-          "type": 3,
-          "team": "Man City",
-          "teamId": 15,
-          "ep": 1
-        },
-        {
           "id": 166,
           "name": "N.Jackson",
           "pos": "FWD",
@@ -1574,6 +1626,15 @@
           "team": "Aston Villa",
           "teamId": 2,
           "ep": 5.4
+        },
+        {
+          "id": 401,
+          "name": "Marmoush",
+          "pos": "FWD",
+          "type": 4,
+          "team": "Spurs",
+          "teamId": 19,
+          "ep": 2
         }
       ],
       "bench": [
@@ -1587,6 +1648,15 @@
           "ep": 0
         },
         {
+          "id": 399,
+          "name": "Cherki",
+          "pos": "MID",
+          "type": 3,
+          "team": "Man City",
+          "teamId": 15,
+          "ep": 1
+        },
+        {
           "id": 12,
           "name": "Saka",
           "pos": "MID",
@@ -1594,15 +1664,6 @@
           "team": "Arsenal",
           "teamId": 1,
           "ep": 0
-        },
-        {
-          "id": 401,
-          "name": "Marmoush",
-          "pos": "FWD",
-          "type": 4,
-          "team": "Spurs",
-          "teamId": 19,
-          "ep": 2
         },
         {
           "id": 380,
@@ -1616,10 +1677,10 @@
       ]
     },
     "29975": {
-      "formation": "4-4-2",
-      "expected": 45.1,
-      "captainId": 223,
-      "locked": true,
+      "formation": "3-5-2",
+      "expected": 41.5,
+      "captainId": 534,
+      "locked": false,
       "xi": [
         {
           "id": 109,
@@ -1638,15 +1699,6 @@
           "team": "Sunderland",
           "teamId": 20,
           "ep": 6
-        },
-        {
-          "id": 580,
-          "name": "Araujo",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Liverpool",
-          "teamId": 14,
-          "ep": 3.3
         },
         {
           "id": 390,
@@ -1703,13 +1755,22 @@
           "ep": 2.2
         },
         {
+          "id": 123,
+          "name": "Hinshelwood",
+          "pos": "MID",
+          "type": 3,
+          "team": "Brighton",
+          "teamId": 5,
+          "ep": 1.5
+        },
+        {
           "id": 223,
           "name": "Mateta",
           "pos": "FWD",
           "type": 4,
           "team": "Crystal Palace",
           "teamId": 8,
-          "ep": 7
+          "ep": 5.2
         },
         {
           "id": 26,
@@ -1741,13 +1802,13 @@
           "ep": 0.8
         },
         {
-          "id": 123,
-          "name": "Hinshelwood",
-          "pos": "MID",
-          "type": 3,
-          "team": "Brighton",
-          "teamId": 5,
-          "ep": 1.5
+          "id": 580,
+          "name": "Araujo",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Liverpool",
+          "teamId": 14,
+          "ep": 0
         },
         {
           "id": 108,
@@ -1761,10 +1822,10 @@
       ]
     },
     "99786": {
-      "formation": "5-4-1",
-      "expected": 46.5,
+      "formation": "4-5-1",
+      "expected": 49.8,
       "captainId": 453,
-      "locked": true,
+      "locked": false,
       "xi": [
         {
           "id": 571,
@@ -1774,6 +1835,15 @@
           "team": "Hull City",
           "teamId": 11,
           "ep": 5.8
+        },
+        {
+          "id": 331,
+          "name": "Gudmundsson",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Leeds",
+          "teamId": 13,
+          "ep": 5.4
         },
         {
           "id": 115,
@@ -1794,15 +1864,6 @@
           "ep": 4.2
         },
         {
-          "id": 331,
-          "name": "Gudmundsson",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Leeds",
-          "teamId": 13,
-          "ep": 4.1
-        },
-        {
           "id": 10,
           "name": "White",
           "pos": "DEF",
@@ -1810,15 +1871,6 @@
           "team": "Arsenal",
           "teamId": 1,
           "ep": 3.6
-        },
-        {
-          "id": 61,
-          "name": "Truffert",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Bournemouth",
-          "teamId": 3,
-          "ep": 1.8
         },
         {
           "id": 453,
@@ -1837,6 +1889,15 @@
           "team": "Brentford",
           "teamId": 4,
           "ep": 4.8
+        },
+        {
+          "id": 457,
+          "name": "J.Murphy",
+          "pos": "MID",
+          "type": 3,
+          "team": "Newcastle",
+          "teamId": 17,
+          "ep": 3.8
         },
         {
           "id": 13,
@@ -1877,13 +1938,13 @@
           "ep": 1.5
         },
         {
-          "id": 457,
-          "name": "J.Murphy",
-          "pos": "MID",
-          "type": 3,
-          "team": "Newcastle",
-          "teamId": 17,
-          "ep": 3.8
+          "id": 61,
+          "name": "Truffert",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Bournemouth",
+          "teamId": 3,
+          "ep": 1.8
         },
         {
           "id": 222,
@@ -1907,7 +1968,7 @@
     }
   },
   "lineupsMeta": {
-    "gw": 16,
-    "source": "Official FPL expected points (this gameweek)"
+    "gw": 17,
+    "source": "Official FPL expected points (next gameweek)"
   }
 }

@@ -7,10 +7,10 @@
     "facts": {
       "managerId": 1501,
       "wins": 1,
-      "played": 1,
+      "played": 2,
       "length": 3
     },
-    "gw": 15
+    "gw": 16
   },
   "lifeAfterMark": {
     "type": "lu-post-mark-tracker",
@@ -20,9 +20,9 @@
     "facts": {
       "managerId": 1377,
       "rank": 10,
-      "total": 18
+      "total": 21
     },
-    "gw": 15
+    "gw": 16
   },
   "generationWar": {
     "matrix": {
@@ -49,10 +49,10 @@
       "01s|2000s": {
         "wins": 6,
         "draws": 0,
-        "losses": 7
+        "losses": 8
       },
       "2000s|01s": {
-        "wins": 7,
+        "wins": 8,
         "draws": 0,
         "losses": 6
       },
@@ -77,20 +77,20 @@
         "losses": 5
       },
       "ancient|97s": {
-        "wins": 3,
+        "wins": 4,
         "draws": 0,
         "losses": 1
       },
       "97s|ancient": {
         "wins": 1,
         "draws": 0,
-        "losses": 3
+        "losses": 4
       }
     },
     "oneOhOnesVsRest": {
       "wins": 17,
       "draws": 0,
-      "losses": 20
+      "losses": 21
     }
   }
 }

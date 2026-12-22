@@ -1,0 +1,84 @@
+{
+  "gw": 16,
+  "headline": {
+    "type": "bridesmaid-costly-loss",
+    "personKeys": [
+      "pat"
+    ],
+    "text": "Pat Takala just lost an important one. Bridesmaid history says this is exactly when it happens.",
+    "facts": {
+      "managerId": 26227,
+      "gw": 16,
+      "importance": 2.83
+    },
+    "gw": 16
+  },
+  "secondaries": [
+    {
+      "type": "table-exit-top4",
+      "personKeys": [
+        "carmine"
+      ],
+      "text": "Carmine Francella slips to 5 and loses their top-4 spot.",
+      "facts": {
+        "managerId": 1501,
+        "rank": 5
+      },
+      "gw": 16
+    },
+    {
+      "type": "lu-post-mark-tracker",
+      "personKeys": [
+        "lu"
+      ],
+      "text": "Lu, defending without Mark, currently sits 10.",
+      "facts": {
+        "managerId": 1377,
+        "rank": 10,
+        "total": 21
+      },
+      "gw": 16
+    },
+    {
+      "type": "trade-waiver-outscores-r1",
+      "personKeys": [
+        "muk"
+      ],
+      "text": "Gomez was a free pickup for Muk. This week, worth more than any round-1 pick.",
+      "facts": {
+        "managerId": 1530,
+        "elementId": 127,
+        "playerName": "Gomez",
+        "points": 16,
+        "bestRound1": 15
+      },
+      "gw": 16
+    },
+    {
+      "type": "gauntlet-progress",
+      "personKeys": [
+        "carmine"
+      ],
+      "text": "Gauntlet update: Carmine Francella is 1-for-2 through the Palladino run.",
+      "facts": {
+        "managerId": 1501,
+        "wins": 1,
+        "played": 2,
+        "length": 3
+      },
+      "gw": 16
+    },
+    {
+      "type": "table-enter-top4",
+      "personKeys": [
+        "mitch"
+      ],
+      "text": "Mitch Grice joins the top 4 at 4.",
+      "facts": {
+        "managerId": 1947,
+        "rank": 4
+      },
+      "gw": 16
+    }
+  ]
+}
