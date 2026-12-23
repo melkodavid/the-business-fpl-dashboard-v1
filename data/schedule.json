@@ -15,11 +15,11 @@
       "importance": 3.45,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 51,
+        "homeWinPct": 54,
         "drawPct": 3,
-        "awayWinPct": 46,
+        "awayWinPct": 43,
         "homeExpected": 48.6,
-        "awayExpected": 47.6,
+        "awayExpected": 46.5,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -103,10 +103,10 @@
       "importance": 2.01,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 82,
+        "homeWinPct": 83,
         "drawPct": 2,
-        "awayWinPct": 16,
-        "homeExpected": 46,
+        "awayWinPct": 15,
+        "homeExpected": 46.5,
         "awayExpected": 32.1,
         "homeSoFar": null,
         "awaySoFar": null
@@ -125,11 +125,11 @@
       "importance": 0.9,
       "tag": "Midtable Clash",
       "odds": {
-        "homeWinPct": 26,
+        "homeWinPct": 33,
         "drawPct": 2,
-        "awayWinPct": 72,
+        "awayWinPct": 65,
         "homeExpected": 41.7,
-        "awayExpected": 50.4,
+        "awayExpected": 47.7,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -518,7 +518,7 @@
     },
     "1471": {
       "formation": "5-3-2",
-      "expected": 47.6,
+      "expected": 46.5,
       "captainId": 636,
       "locked": false,
       "xi": [
@@ -565,7 +565,7 @@
           "type": 2,
           "team": "Newcastle",
           "teamId": 17,
-          "ep": 3.2
+          "ep": 2.1
         },
         {
           "id": 5,
@@ -953,7 +953,7 @@
     },
     "1857": {
       "formation": "5-3-2",
-      "expected": 46,
+      "expected": 46.5,
       "captainId": 411,
       "locked": false,
       "xi": [
@@ -1036,7 +1036,7 @@
           "type": 3,
           "team": "Bournemouth",
           "teamId": 3,
-          "ep": 1.7
+          "ep": 2.2
         },
         {
           "id": 411,
@@ -1823,7 +1823,7 @@
     },
     "99786": {
       "formation": "4-5-1",
-      "expected": 50.4,
+      "expected": 47.7,
       "captainId": 453,
       "locked": false,
       "xi": [
@@ -1846,15 +1846,6 @@
           "ep": 5.8
         },
         {
-          "id": 331,
-          "name": "Gudmundsson",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Leeds",
-          "teamId": 13,
-          "ep": 5.4
-        },
-        {
           "id": 88,
           "name": "Kayode",
           "pos": "DEF",
@@ -1871,6 +1862,15 @@
           "team": "Arsenal",
           "teamId": 1,
           "ep": 3.6
+        },
+        {
+          "id": 331,
+          "name": "Gudmundsson",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Leeds",
+          "teamId": 13,
+          "ep": 2.7
         },
         {
           "id": 453,
@@ -1962,7 +1962,7 @@
           "type": 4,
           "team": "Sunderland",
           "teamId": 20,
-          "ep": 0.2
+          "ep": 0
         }
       ]
     }
