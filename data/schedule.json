@@ -81,11 +81,11 @@
       "importance": 2.11,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 28,
-        "drawPct": 2,
-        "awayWinPct": 70,
+        "homeWinPct": 39,
+        "drawPct": 3,
+        "awayWinPct": 58,
         "homeExpected": 34.3,
-        "awayExpected": 42.3,
+        "awayExpected": 37.9,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -1677,8 +1677,8 @@
       ]
     },
     "29975": {
-      "formation": "3-5-2",
-      "expected": 42.3,
+      "formation": "4-5-1",
+      "expected": 37.9,
       "captainId": 109,
       "locked": false,
       "xi": [
@@ -1717,6 +1717,15 @@
           "team": "Arsenal",
           "teamId": 1,
           "ep": 1.4
+        },
+        {
+          "id": 499,
+          "name": "Pedro Porro",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Spurs",
+          "teamId": 19,
+          "ep": 0.8
         },
         {
           "id": 515,
@@ -1764,15 +1773,6 @@
           "ep": 1.6
         },
         {
-          "id": 223,
-          "name": "Mateta",
-          "pos": "FWD",
-          "type": 4,
-          "team": "Crystal Palace",
-          "teamId": 8,
-          "ep": 5.2
-        },
-        {
           "id": 26,
           "name": "Havertz",
           "pos": "FWD",
@@ -1793,15 +1793,6 @@
           "ep": 0
         },
         {
-          "id": 499,
-          "name": "Pedro Porro",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Spurs",
-          "teamId": 19,
-          "ep": 0.8
-        },
-        {
           "id": 580,
           "name": "Araujo",
           "pos": "DEF",
@@ -1817,6 +1808,15 @@
           "type": 4,
           "team": "Brentford",
           "teamId": 4,
+          "ep": 0
+        },
+        {
+          "id": 223,
+          "name": "Mateta",
+          "pos": "FWD",
+          "type": 4,
+          "team": "Crystal Palace",
+          "teamId": 8,
           "ep": 0
         }
       ]
@@ -1953,7 +1953,7 @@
           "type": 4,
           "team": "Crystal Palace",
           "teamId": 8,
-          "ep": 1.4
+          "ep": 1
         },
         {
           "id": 552,
