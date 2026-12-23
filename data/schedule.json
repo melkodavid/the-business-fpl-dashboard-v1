@@ -125,10 +125,10 @@
       "importance": 0.9,
       "tag": "Midtable Clash",
       "odds": {
-        "homeWinPct": 33,
+        "homeWinPct": 30,
         "drawPct": 2,
-        "awayWinPct": 65,
-        "homeExpected": 41.7,
+        "awayWinPct": 68,
+        "homeExpected": 40.5,
         "awayExpected": 47.7,
         "homeSoFar": null,
         "awaySoFar": null
@@ -1098,7 +1098,7 @@
     },
     "1947": {
       "formation": "4-4-2",
-      "expected": 41.7,
+      "expected": 40.5,
       "captainId": 555,
       "locked": false,
       "xi": [
@@ -1157,15 +1157,6 @@
           "ep": 5.2
         },
         {
-          "id": 183,
-          "name": "Rudoni",
-          "pos": "MID",
-          "type": 3,
-          "team": "Coventry City",
-          "teamId": 7,
-          "ep": 4.8
-        },
-        {
           "id": 236,
           "name": "Dewsbury-Hall",
           "pos": "MID",
@@ -1173,6 +1164,15 @@
           "team": "Everton",
           "teamId": 9,
           "ep": 3.8
+        },
+        {
+          "id": 183,
+          "name": "Rudoni",
+          "pos": "MID",
+          "type": 3,
+          "team": "Coventry City",
+          "teamId": 7,
+          "ep": 3.6
         },
         {
           "id": 614,
