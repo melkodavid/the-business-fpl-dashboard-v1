@@ -15,11 +15,11 @@
       "importance": 3.45,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 56,
+        "homeWinPct": 52,
         "drawPct": 3,
-        "awayWinPct": 41,
+        "awayWinPct": 45,
         "homeExpected": 49.4,
-        "awayExpected": 46.5,
+        "awayExpected": 48.3,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -125,11 +125,11 @@
       "importance": 0.9,
       "tag": "Midtable Clash",
       "odds": {
-        "homeWinPct": 35,
+        "homeWinPct": 40,
         "drawPct": 3,
-        "awayWinPct": 62,
+        "awayWinPct": 57,
         "homeExpected": 41.4,
-        "awayExpected": 46.3,
+        "awayExpected": 44.5,
         "homeSoFar": null,
         "awaySoFar": null
       }
@@ -518,7 +518,7 @@
     },
     "1471": {
       "formation": "5-3-2",
-      "expected": 46.5,
+      "expected": 48.3,
       "captainId": 636,
       "locked": false,
       "xi": [
@@ -559,6 +559,15 @@
           "ep": 4.2
         },
         {
+          "id": 88,
+          "name": "Kayode",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Brentford",
+          "teamId": 4,
+          "ep": 3.8
+        },
+        {
           "id": 448,
           "name": "Burn",
           "pos": "DEF",
@@ -566,15 +575,6 @@
           "team": "Newcastle",
           "teamId": 17,
           "ep": 2.1
-        },
-        {
-          "id": 5,
-          "name": "J.Timber",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Arsenal",
-          "teamId": 1,
-          "ep": 2
         },
         {
           "id": 636,
@@ -1823,7 +1823,7 @@
     },
     "99786": {
       "formation": "4-5-1",
-      "expected": 46.3,
+      "expected": 44.5,
       "captainId": 453,
       "locked": false,
       "xi": [
@@ -1846,15 +1846,6 @@
           "ep": 5.8
         },
         {
-          "id": 88,
-          "name": "Kayode",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Brentford",
-          "teamId": 4,
-          "ep": 3.8
-        },
-        {
           "id": 10,
           "name": "White",
           "pos": "DEF",
@@ -1871,6 +1862,15 @@
           "team": "Leeds",
           "teamId": 13,
           "ep": 2.7
+        },
+        {
+          "id": 5,
+          "name": "J.Timber",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Arsenal",
+          "teamId": 1,
+          "ep": 2
         },
         {
           "id": 453,

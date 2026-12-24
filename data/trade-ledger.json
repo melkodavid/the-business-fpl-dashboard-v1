@@ -2126,6 +2126,56 @@
           "resultImpact": []
         }
       ]
+    },
+    {
+      "tradeId": 559347,
+      "gw": 17,
+      "sides": [
+        {
+          "managerId": 99786,
+          "received": [
+            {
+              "elementId": 5,
+              "playerName": "J.Timber",
+              "points": 0
+            }
+          ],
+          "given": [
+            {
+              "elementId": 88,
+              "playerName": "Kayode",
+              "points": 0,
+              "positionRipple": null
+            }
+          ],
+          "gained": 0,
+          "givenUp": 0,
+          "netValue": 0,
+          "resultImpact": []
+        },
+        {
+          "managerId": 1471,
+          "received": [
+            {
+              "elementId": 88,
+              "playerName": "Kayode",
+              "points": 0
+            }
+          ],
+          "given": [
+            {
+              "elementId": 5,
+              "playerName": "J.Timber",
+              "points": 0,
+              "positionRipple": null
+            }
+          ],
+          "gained": 0,
+          "givenUp": 0,
+          "netValue": 0,
+          "resultImpact": []
+        }
+      ]
     }
   ],
   "leaderboard": [
@@ -2269,6 +2319,25 @@
       "flips": []
     },
     {
+      "managerId": 99786,
+      "managerName": "Patso Ball Fc",
+      "tradeCount": 1,
+      "actual": {
+        "w": 8,
+        "d": 0,
+        "l": 8
+      },
+      "withoutTrades": {
+        "w": 8,
+        "d": 0,
+        "l": 8
+      },
+      "winsDelta": 0,
+      "lossesDelta": 0,
+      "pointsDelta": 0,
+      "flips": []
+    },
+    {
       "managerId": 10375,
       "managerName": "NEEN FC",
       "tradeCount": 0,
@@ -2307,28 +2376,9 @@
       "flips": []
     },
     {
-      "managerId": 99786,
-      "managerName": "Patso Ball Fc",
-      "tradeCount": 0,
-      "actual": {
-        "w": 8,
-        "d": 0,
-        "l": 8
-      },
-      "withoutTrades": {
-        "w": 8,
-        "d": 0,
-        "l": 8
-      },
-      "winsDelta": 0,
-      "lossesDelta": 0,
-      "pointsDelta": 0,
-      "flips": []
-    },
-    {
       "managerId": 1471,
       "managerName": "🥶CPR🥶",
-      "tradeCount": 2,
+      "tradeCount": 3,
       "actual": {
         "w": 10,
         "d": 0,
