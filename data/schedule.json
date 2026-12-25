@@ -37,10 +37,10 @@
       "importance": 2.2,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 45,
+        "homeWinPct": 49,
         "drawPct": 3,
-        "awayWinPct": 52,
-        "homeExpected": 42.8,
+        "awayWinPct": 48,
+        "homeExpected": 44.2,
         "awayExpected": 44,
         "homeSoFar": null,
         "awaySoFar": null
@@ -228,7 +228,7 @@
   "lineups": {
     "1377": {
       "formation": "3-4-3",
-      "expected": 42.8,
+      "expected": 44.2,
       "captainId": 53,
       "locked": false,
       "xi": [
@@ -296,13 +296,13 @@
           "ep": 4.4
         },
         {
-          "id": 260,
-          "name": "Wilson",
+          "id": 73,
+          "name": "Adams",
           "pos": "MID",
           "type": 3,
-          "team": "Leeds",
-          "teamId": 13,
-          "ep": 2.2
+          "team": "Bournemouth",
+          "teamId": 3,
+          "ep": 3.6
         },
         {
           "id": 167,
