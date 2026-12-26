@@ -1,19 +1,19 @@
 {
   "leaderboard": [
     {
+      "managerId": 1857,
+      "managerName": "i can fix him*",
+      "draftTeamPoints": 764
+    },
+    {
       "managerId": 1425,
       "managerName": "Pearl Street Pirates",
       "draftTeamPoints": 763
     },
     {
-      "managerId": 1857,
-      "managerName": "i can fix him*",
-      "draftTeamPoints": 762
-    },
-    {
       "managerId": 1377,
       "managerName": "Lu’s Rules FC ****",
-      "draftTeamPoints": 754
+      "draftTeamPoints": 760
     },
     {
       "managerId": 10375,
@@ -28,7 +28,7 @@
     {
       "managerId": 29975,
       "managerName": "Zacharias United",
-      "draftTeamPoints": 701
+      "draftTeamPoints": 700
     },
     {
       "managerId": 1501,
@@ -36,14 +36,14 @@
       "draftTeamPoints": 660
     },
     {
-      "managerId": 1947,
-      "managerName": "FC General",
-      "draftTeamPoints": 642
-    },
-    {
       "managerId": 99786,
       "managerName": "Patso Ball Fc",
       "draftTeamPoints": 641
+    },
+    {
+      "managerId": 1947,
+      "managerName": "FC General",
+      "draftTeamPoints": 640
     },
     {
       "managerId": 26227,
@@ -65,7 +65,7 @@
     {
       "pickNumber": 1,
       "round": 1,
-      "seasonPoints": 122,
+      "seasonPoints": 125,
       "managerId": 1857,
       "elementId": 411,
       "playerName": "Haaland",
@@ -415,7 +415,7 @@
     {
       "pickNumber": 36,
       "round": 3,
-      "seasonPoints": 45,
+      "seasonPoints": 52,
       "managerId": 1377,
       "elementId": 400,
       "playerName": "Doku",
@@ -475,7 +475,7 @@
     {
       "pickNumber": 42,
       "round": 4,
-      "seasonPoints": 72,
+      "seasonPoints": 70,
       "managerId": 1947,
       "elementId": 391,
       "playerName": "Gvardiol",
@@ -905,7 +905,7 @@
     {
       "pickNumber": 85,
       "round": 8,
-      "seasonPoints": 51,
+      "seasonPoints": 50,
       "managerId": 1377,
       "elementId": 445,
       "playerName": "Thiaw",
@@ -1495,7 +1495,7 @@
     {
       "pickNumber": 144,
       "round": 12,
-      "seasonPoints": 55,
+      "seasonPoints": 54,
       "managerId": 1857,
       "elementId": 566,
       "playerName": "Horníček",
@@ -1515,7 +1515,7 @@
     {
       "pickNumber": 146,
       "round": 13,
-      "seasonPoints": 79,
+      "seasonPoints": 78,
       "managerId": 29975,
       "elementId": 449,
       "playerName": "Hall",
