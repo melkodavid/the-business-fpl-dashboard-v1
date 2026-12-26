@@ -19,7 +19,7 @@
         "drawPct": 0,
         "awayWinPct": 98,
         "homeExpected": 20.8,
-        "awayExpected": 39.1,
+        "awayExpected": 38.9,
         "homeSoFar": 7,
         "awaySoFar": 23
       }
@@ -37,11 +37,11 @@
       "importance": 2.2,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 24,
+        "homeWinPct": 25,
         "drawPct": 4,
-        "awayWinPct": 72,
-        "homeExpected": 41.1,
-        "awayExpected": 46.8,
+        "awayWinPct": 71,
+        "homeExpected": 40.4,
+        "awayExpected": 45.8,
         "homeSoFar": 24,
         "awaySoFar": 35
       }
@@ -63,7 +63,7 @@
         "drawPct": 1,
         "awayWinPct": 97,
         "homeExpected": 34.5,
-        "awayExpected": 50.4,
+        "awayExpected": 50.1,
         "homeSoFar": 22,
         "awaySoFar": 39
       }
@@ -85,7 +85,7 @@
         "drawPct": 0,
         "awayWinPct": 100,
         "homeExpected": 20.2,
-        "awayExpected": 59.8,
+        "awayExpected": 59.4,
         "homeSoFar": 12,
         "awaySoFar": 49
       }
@@ -103,11 +103,11 @@
       "importance": 2.01,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 49,
+        "homeWinPct": 47,
         "drawPct": 5,
-        "awayWinPct": 46,
-        "homeExpected": 35.3,
-        "awayExpected": 34.9,
+        "awayWinPct": 48,
+        "homeExpected": 34.7,
+        "awayExpected": 34.7,
         "homeSoFar": 23,
         "awaySoFar": 22
       }
@@ -129,7 +129,7 @@
         "drawPct": 1,
         "awayWinPct": 96,
         "homeExpected": 31.5,
-        "awayExpected": 48.2,
+        "awayExpected": 47.3,
         "homeSoFar": 20,
         "awaySoFar": 30
       }
@@ -167,7 +167,7 @@
   "lineups": {
     "1377": {
       "formation": "4-5-1",
-      "expected": 35.3,
+      "expected": 35.6,
       "captainId": 53,
       "locked": true,
       "xi": [
@@ -187,7 +187,7 @@
           "type": 2,
           "team": "Man City",
           "teamId": 15,
-          "ep": 4.2
+          "ep": 4.5
         },
         {
           "id": 358,
@@ -892,7 +892,7 @@
     },
     "1857": {
       "formation": "3-4-3",
-      "expected": 36.8,
+      "expected": 37.3,
       "captainId": 411,
       "locked": true,
       "xi": [
@@ -975,7 +975,7 @@
           "type": 4,
           "team": "Man City",
           "teamId": 15,
-          "ep": 7.8
+          "ep": 8.3
         },
         {
           "id": 249,
@@ -1762,7 +1762,7 @@
     },
     "99786": {
       "formation": "4-5-1",
-      "expected": 38.4,
+      "expected": 38.6,
       "captainId": 453,
       "locked": true,
       "xi": [
@@ -1818,7 +1818,7 @@
           "type": 3,
           "team": "Newcastle",
           "teamId": 17,
-          "ep": 8
+          "ep": 8.2
         },
         {
           "id": 105,
