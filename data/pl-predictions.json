@@ -1362,8 +1362,11 @@
           "key": "pl161",
           "home": 2,
           "away": 13,
-          "score": null,
-          "result": null
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
         },
         {
           "key": "pl164",
@@ -1486,9 +1489,9 @@
     {
       "personKey": "lu",
       "managerId": 1377,
-      "played": 50,
+      "played": 51,
       "correct": 23,
-      "weeks": 5,
+      "weeks": 6,
       "bestWeek": 6,
       "perfectWeeks": 0,
       "streak": 0,
@@ -1515,23 +1518,27 @@
         "16": {
           "correct": 4,
           "total": 10
+        },
+        "17": {
+          "correct": 0,
+          "total": 1
         }
       },
-      "pct": 46,
+      "pct": 45.1,
       "rank": 1
     },
     {
       "personKey": "marshall",
       "managerId": 1471,
-      "played": 70,
-      "correct": 30,
-      "weeks": 7,
+      "played": 71,
+      "correct": 31,
+      "weeks": 8,
       "bestWeek": 7,
       "perfectWeeks": 0,
-      "streak": 0,
+      "streak": 1,
       "bestStreak": 7,
-      "boldCalls": 10,
-      "boldHits": 4,
+      "boldCalls": 11,
+      "boldHits": 5,
       "byWeek": {
         "9": {
           "correct": 5,
@@ -1560,20 +1567,45 @@
         "16": {
           "correct": 7,
           "total": 10
+        },
+        "17": {
+          "correct": 1,
+          "total": 1
         }
       },
-      "pct": 42.9,
+      "pct": 43.7,
       "rank": 2
+    },
+    {
+      "personKey": "carmine",
+      "managerId": 1501,
+      "played": 10,
+      "correct": 4,
+      "weeks": 1,
+      "bestWeek": 4,
+      "perfectWeeks": 0,
+      "streak": 1,
+      "bestStreak": 2,
+      "boldCalls": 2,
+      "boldHits": 1,
+      "byWeek": {
+        "12": {
+          "correct": 4,
+          "total": 10
+        }
+      },
+      "pct": 40,
+      "rank": 3
     },
     {
       "personKey": "anthony",
       "managerId": 10375,
-      "played": 60,
+      "played": 61,
       "correct": 24,
-      "weeks": 6,
+      "weeks": 7,
       "bestWeek": 6,
       "perfectWeeks": 0,
-      "streak": 2,
+      "streak": 0,
       "bestStreak": 4,
       "boldCalls": 8,
       "boldHits": 1,
@@ -1601,41 +1633,24 @@
         "16": {
           "correct": 6,
           "total": 10
+        },
+        "17": {
+          "correct": 0,
+          "total": 1
         }
       },
-      "pct": 40,
-      "rank": 3
-    },
-    {
-      "personKey": "carmine",
-      "managerId": 1501,
-      "played": 10,
-      "correct": 4,
-      "weeks": 1,
-      "bestWeek": 4,
-      "perfectWeeks": 0,
-      "streak": 1,
-      "bestStreak": 2,
-      "boldCalls": 2,
-      "boldHits": 1,
-      "byWeek": {
-        "12": {
-          "correct": 4,
-          "total": 10
-        }
-      },
-      "pct": 40,
+      "pct": 39.3,
       "rank": 4
     },
     {
       "personKey": "david",
       "managerId": 1857,
-      "played": 80,
+      "played": 81,
       "correct": 30,
-      "weeks": 8,
+      "weeks": 9,
       "bestWeek": 6,
       "perfectWeeks": 0,
-      "streak": 3,
+      "streak": 0,
       "bestStreak": 3,
       "boldCalls": 11,
       "boldHits": 3,
@@ -1671,9 +1686,13 @@
         "16": {
           "correct": 6,
           "total": 10
+        },
+        "17": {
+          "correct": 0,
+          "total": 1
         }
       },
-      "pct": 37.5,
+      "pct": 37,
       "rank": 5
     }
   ]
