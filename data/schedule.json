@@ -59,10 +59,10 @@
       "importance": 2.14,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 55,
+        "homeWinPct": 56,
         "drawPct": 3,
-        "awayWinPct": 42,
-        "homeExpected": 45.8,
+        "awayWinPct": 41,
+        "homeExpected": 46,
         "awayExpected": 43.4,
         "homeSoFar": null,
         "awaySoFar": null
@@ -1388,7 +1388,7 @@
     },
     "10375": {
       "formation": "4-5-1",
-      "expected": 45.8,
+      "expected": 46,
       "captainId": 346,
       "locked": false,
       "xi": [
@@ -1429,13 +1429,13 @@
           "ep": 4
         },
         {
-          "id": 536,
-          "name": "Reinildo",
+          "id": 34,
+          "name": "Pau",
           "pos": "DEF",
           "type": 2,
-          "team": "Sunderland",
-          "teamId": 20,
-          "ep": 2.8
+          "team": "Aston Villa",
+          "teamId": 2,
+          "ep": 3
         },
         {
           "id": 159,
