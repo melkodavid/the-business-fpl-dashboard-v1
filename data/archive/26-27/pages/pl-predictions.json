@@ -1442,8 +1442,11 @@
           "key": "pl168",
           "home": 16,
           "away": 18,
-          "score": null,
-          "result": null
+          "score": [
+            2,
+            0
+          ],
+          "result": "H"
         },
         {
           "key": "pl163",
@@ -1510,14 +1513,14 @@
     {
       "personKey": "lu",
       "managerId": 1377,
-      "played": 58,
+      "played": 59,
       "correct": 27,
       "weeks": 6,
       "bestWeek": 6,
       "perfectWeeks": 0,
-      "streak": 2,
+      "streak": 0,
       "bestStreak": 5,
-      "boldCalls": 7,
+      "boldCalls": 8,
       "boldHits": 2,
       "byWeek": {
         "9": {
@@ -1542,21 +1545,21 @@
         },
         "17": {
           "correct": 4,
-          "total": 8
+          "total": 9
         }
       },
-      "pct": 46.6,
+      "pct": 45.8,
       "rank": 1
     },
     {
       "personKey": "marshall",
       "managerId": 1471,
-      "played": 78,
+      "played": 79,
       "correct": 35,
       "weeks": 8,
       "bestWeek": 7,
       "perfectWeeks": 0,
-      "streak": 2,
+      "streak": 0,
       "bestStreak": 7,
       "boldCalls": 12,
       "boldHits": 5,
@@ -1591,21 +1594,21 @@
         },
         "17": {
           "correct": 5,
-          "total": 8
+          "total": 9
         }
       },
-      "pct": 44.9,
+      "pct": 44.3,
       "rank": 2
     },
     {
       "personKey": "anthony",
       "managerId": 10375,
-      "played": 68,
+      "played": 69,
       "correct": 28,
       "weeks": 7,
       "bestWeek": 6,
       "perfectWeeks": 0,
-      "streak": 2,
+      "streak": 0,
       "bestStreak": 4,
       "boldCalls": 9,
       "boldHits": 2,
@@ -1636,10 +1639,10 @@
         },
         "17": {
           "correct": 4,
-          "total": 8
+          "total": 9
         }
       },
-      "pct": 41.2,
+      "pct": 40.6,
       "rank": 3
     },
     {
@@ -1666,15 +1669,15 @@
     {
       "personKey": "david",
       "managerId": 1857,
-      "played": 88,
-      "correct": 33,
+      "played": 89,
+      "correct": 34,
       "weeks": 9,
       "bestWeek": 6,
       "perfectWeeks": 0,
-      "streak": 2,
+      "streak": 3,
       "bestStreak": 3,
-      "boldCalls": 11,
-      "boldHits": 3,
+      "boldCalls": 12,
+      "boldHits": 4,
       "byWeek": {
         "9": {
           "correct": 3,
@@ -1709,11 +1712,11 @@
           "total": 10
         },
         "17": {
-          "correct": 3,
-          "total": 8
+          "correct": 4,
+          "total": 9
         }
       },
-      "pct": 37.5,
+      "pct": 38.2,
       "rank": 5
     }
   ]
