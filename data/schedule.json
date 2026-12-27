@@ -8,19 +8,19 @@
       "awayManagerId": 1471,
       "homeRank": 11,
       "awayRank": 2,
-      "homePoints": 7,
-      "awayPoints": 25,
+      "homePoints": 20,
+      "awayPoints": 34,
       "started": true,
       "finished": false,
       "importance": 3.45,
       "tag": "Title Six-Pointer",
       "odds": {
         "homeWinPct": 0,
-        "drawPct": 1,
-        "awayWinPct": 99,
-        "homeExpected": 24.5,
-        "awayExpected": 35,
-        "homeSoFar": 24,
+        "drawPct": 0,
+        "awayWinPct": 100,
+        "homeExpected": 20,
+        "awayExpected": 34,
+        "homeSoFar": 20,
         "awaySoFar": 34
       }
     },
@@ -30,17 +30,17 @@
       "awayManagerId": 1501,
       "homeRank": 10,
       "awayRank": 5,
-      "homePoints": 25,
-      "awayPoints": 37,
+      "homePoints": 35,
+      "awayPoints": 43,
       "started": true,
       "finished": false,
       "importance": 2.2,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 3,
-        "drawPct": 2,
-        "awayWinPct": 95,
-        "homeExpected": 35.8,
+        "homeWinPct": 2,
+        "drawPct": 1,
+        "awayWinPct": 97,
+        "homeExpected": 35,
         "awayExpected": 43,
         "homeSoFar": 35,
         "awaySoFar": 43
@@ -52,8 +52,8 @@
       "awayManagerId": 26227,
       "homeRank": 3,
       "awayRank": 8,
-      "homePoints": 22,
-      "awayPoints": 40,
+      "homePoints": 31,
+      "awayPoints": 44,
       "started": true,
       "finished": false,
       "importance": 2.14,
@@ -62,7 +62,7 @@
         "homeWinPct": 0,
         "drawPct": 0,
         "awayWinPct": 100,
-        "homeExpected": 32.1,
+        "homeExpected": 31,
         "awayExpected": 44,
         "homeSoFar": 31,
         "awaySoFar": 44
@@ -74,8 +74,8 @@
       "awayManagerId": 29975,
       "homeRank": 12,
       "awayRank": 7,
-      "homePoints": 12,
-      "awayPoints": 57,
+      "homePoints": 27,
+      "awayPoints": 66,
       "started": true,
       "finished": false,
       "importance": 2.11,
@@ -84,9 +84,9 @@
         "homeWinPct": 0,
         "drawPct": 0,
         "awayWinPct": 100,
-        "homeExpected": 31.9,
-        "awayExpected": 67.5,
-        "homeSoFar": 30,
+        "homeExpected": 27,
+        "awayExpected": 66,
+        "homeSoFar": 27,
         "awaySoFar": 66
       }
     },
@@ -96,20 +96,20 @@
       "awayManagerId": 1425,
       "homeRank": 1,
       "awayRank": 9,
-      "homePoints": 30,
-      "awayPoints": 23,
+      "homePoints": 42,
+      "awayPoints": 49,
       "started": true,
       "finished": false,
       "importance": 2.01,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 7,
-        "drawPct": 4,
-        "awayWinPct": 89,
+        "homeWinPct": 3,
+        "drawPct": 2,
+        "awayWinPct": 95,
         "homeExpected": 42,
-        "awayExpected": 47.5,
+        "awayExpected": 49,
         "homeSoFar": 42,
-        "awaySoFar": 46
+        "awaySoFar": 49
       }
     },
     {
@@ -118,8 +118,8 @@
       "awayManagerId": 99786,
       "homeRank": 4,
       "awayRank": 6,
-      "homePoints": 20,
-      "awayPoints": 38,
+      "homePoints": 26,
+      "awayPoints": 44,
       "started": true,
       "finished": false,
       "importance": 0.9,
@@ -129,9 +129,9 @@
         "drawPct": 0,
         "awayWinPct": 100,
         "homeExpected": 26,
-        "awayExpected": 46.3,
+        "awayExpected": 44,
         "homeSoFar": 26,
-        "awaySoFar": 45
+        "awaySoFar": 44
       }
     }
   ],
@@ -312,7 +312,7 @@
     },
     "1425": {
       "formation": "5-4-1",
-      "expected": 35.1,
+      "expected": 35.6,
       "captainId": 211,
       "locked": true,
       "xi": [
@@ -323,7 +323,7 @@
           "type": 1,
           "team": "Crystal Palace",
           "teamId": 8,
-          "ep": 2.5
+          "ep": 2.7
         },
         {
           "id": 330,
@@ -377,7 +377,7 @@
           "type": 3,
           "team": "Crystal Palace",
           "teamId": 8,
-          "ep": 4.2
+          "ep": 4.5
         },
         {
           "id": 68,
@@ -747,7 +747,7 @@
     },
     "1530": {
       "formation": "4-5-1",
-      "expected": 40.4,
+      "expected": 39.7,
       "captainId": 426,
       "locked": true,
       "xi": [
@@ -785,7 +785,7 @@
           "type": 2,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 2.2
+          "ep": 1.5
         },
         {
           "id": 31,
@@ -1158,7 +1158,7 @@
           "type": 2,
           "team": "Crystal Palace",
           "teamId": 8,
-          "ep": 2
+          "ep": 2.3
         },
         {
           "id": 356,
@@ -1182,7 +1182,7 @@
     },
     "10210": {
       "formation": "3-5-2",
-      "expected": 27.3,
+      "expected": 26.8,
       "captainId": 87,
       "locked": true,
       "xi": [
@@ -1193,7 +1193,7 @@
           "type": 1,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 2.8
+          "ep": 2.2
         },
         {
           "id": 87,
@@ -1211,7 +1211,7 @@
           "type": 2,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 4.2
+          "ep": 3.3
         },
         {
           "id": 233,
@@ -1238,7 +1238,7 @@
           "type": 3,
           "team": "Crystal Palace",
           "teamId": 8,
-          "ep": 2.7
+          "ep": 3.5
         },
         {
           "id": 556,
@@ -1274,7 +1274,7 @@
           "type": 4,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 0.8
+          "ep": 1
         },
         {
           "id": 224,
@@ -1762,7 +1762,7 @@
     },
     "99786": {
       "formation": "4-5-1",
-      "expected": 41.1,
+      "expected": 41,
       "captainId": 453,
       "locked": true,
       "xi": [
@@ -1854,7 +1854,7 @@
           "type": 3,
           "team": "Arsenal",
           "teamId": 1,
-          "ep": 2.8
+          "ep": 2.7
         },
         {
           "id": 138,
