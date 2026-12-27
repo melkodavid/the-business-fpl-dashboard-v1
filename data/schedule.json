@@ -85,9 +85,9 @@
         "drawPct": 0,
         "awayWinPct": 100,
         "homeExpected": 21.2,
-        "awayExpected": 64.2,
+        "awayExpected": 63.2,
         "homeSoFar": 13,
-        "awaySoFar": 57
+        "awaySoFar": 56
       }
     },
     {
@@ -424,7 +424,7 @@
           "type": 1,
           "team": "Spurs",
           "teamId": 19,
-          "ep": 3.8
+          "ep": 4
         },
         {
           "id": 338,
@@ -1617,7 +1617,7 @@
     },
     "29975": {
       "formation": "4-5-1",
-      "expected": 40,
+      "expected": 39.8,
       "captainId": 515,
       "locked": true,
       "xi": [
@@ -1673,7 +1673,7 @@
           "type": 3,
           "team": "Spurs",
           "teamId": 19,
-          "ep": 6.7
+          "ep": 6.5
         },
         {
           "id": 400,
