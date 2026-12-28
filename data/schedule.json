@@ -18,7 +18,7 @@
         "homeWinPct": 36,
         "drawPct": 3,
         "awayWinPct": 61,
-        "homeExpected": 42.6,
+        "homeExpected": 42.7,
         "awayExpected": 47.3,
         "homeSoFar": null,
         "awaySoFar": null
@@ -808,7 +808,7 @@
     },
     "1530": {
       "formation": "4-5-1",
-      "expected": 42.6,
+      "expected": 42.7,
       "captainId": 426,
       "locked": false,
       "xi": [
@@ -822,13 +822,13 @@
           "ep": 2.6
         },
         {
-          "id": 503,
-          "name": "Van de Ven",
+          "id": 536,
+          "name": "Reinildo",
           "pos": "DEF",
           "type": 2,
-          "team": "Spurs",
-          "teamId": 19,
-          "ep": 3.2
+          "team": "Sunderland",
+          "teamId": 20,
+          "ep": 3.3
         },
         {
           "id": 151,
@@ -914,13 +914,13 @@
       ],
       "bench": [
         {
-          "id": 661,
-          "name": "Balcombe",
+          "id": 300,
+          "name": "Walton",
           "pos": "GKP",
           "type": 1,
-          "team": "Brentford",
-          "teamId": 4,
-          "ep": 1.2
+          "team": "Ipswich Town",
+          "teamId": 12,
+          "ep": 2.2
         },
         {
           "id": 31,
