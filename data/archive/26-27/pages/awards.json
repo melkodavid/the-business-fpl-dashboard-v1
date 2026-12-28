@@ -563,6 +563,35 @@
         "benchPoints": 10
       },
       "fiftyNineClubInstances": []
+    },
+    {
+      "gw": 17,
+      "topScore": {
+        "managerIds": [
+          29975
+        ],
+        "score": 66
+      },
+      "markOfTheWeek": {
+        "managerIds": [
+          1530,
+          10210
+        ],
+        "score": 28
+      },
+      "blowout": {
+        "title": "Zacharias United took Syria FC** behind the bushes",
+        "winnerId": 29975,
+        "loserId": 10210,
+        "margin": 38
+      },
+      "worstLineup": {
+        "managerIds": [
+          1425
+        ],
+        "benchPoints": 10
+      },
+      "fiftyNineClubInstances": []
     }
   ],
   "hallOfFame": {
@@ -598,12 +627,16 @@
       {
         "managerId": 1530,
         "count": 1
+      },
+      {
+        "managerId": 29975,
+        "count": 1
       }
     ],
     "markOfTheWeek": [
       {
         "managerId": 1530,
-        "count": 5
+        "count": 6
       },
       {
         "managerId": 29975,
@@ -615,6 +648,10 @@
       },
       {
         "managerId": 26227,
+        "count": 2
+      },
+      {
+        "managerId": 10210,
         "count": 2
       },
       {
@@ -631,10 +668,6 @@
       },
       {
         "managerId": 1947,
-        "count": 1
-      },
-      {
-        "managerId": 10210,
         "count": 1
       }
     ],
@@ -656,6 +689,10 @@
         "count": 2
       },
       {
+        "managerId": 29975,
+        "count": 2
+      },
+      {
         "managerId": 99786,
         "count": 1
       },
@@ -665,10 +702,6 @@
       },
       {
         "managerId": 1377,
-        "count": 1
-      },
-      {
-        "managerId": 29975,
         "count": 1
       },
       {
@@ -703,6 +736,10 @@
       },
       {
         "managerId": 1947,
+        "count": 1
+      },
+      {
+        "managerId": 1425,
         "count": 1
       }
     ]

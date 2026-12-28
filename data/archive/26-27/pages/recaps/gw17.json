@@ -1,0 +1,82 @@
+{
+  "gw": 17,
+  "headline": {
+    "type": "table-new-leader",
+    "personKeys": [
+      "marshall",
+      "david"
+    ],
+    "text": "New league leader: Marshall Curtin-Dudzic takes over from David Melko.",
+    "facts": {
+      "newLeaderId": 1471,
+      "previousLeaderId": 1857
+    },
+    "gw": 17
+  },
+  "secondaries": [
+    {
+      "type": "streak",
+      "personKeys": [
+        "ibrahim"
+      ],
+      "text": "Ibrahim Abdulnour makes it 8 on the bounce -- lost every one.",
+      "facts": {
+        "managerId": 10210,
+        "streakType": "L",
+        "length": 8
+      },
+      "gw": 17
+    },
+    {
+      "type": "streak-break",
+      "personKeys": [
+        "noah"
+      ],
+      "text": "The 5-game slide is over for Noah Palladino.",
+      "facts": {
+        "managerId": 1425,
+        "brokenLength": 5
+      },
+      "gw": 17
+    },
+    {
+      "type": "streak",
+      "personKeys": [
+        "zac"
+      ],
+      "text": "The winning streak reaches 3 for Zac Collins.",
+      "facts": {
+        "managerId": 29975,
+        "streakType": "W",
+        "length": 3
+      },
+      "gw": 17
+    },
+    {
+      "type": "generation-sweep",
+      "personKeys": [
+        "noah",
+        "pat"
+      ],
+      "text": "97s vs. everyone else this week: 97s wins all 2.",
+      "facts": {
+        "generation": "97s",
+        "count": 2
+      },
+      "gw": 17
+    },
+    {
+      "type": "trade-value-flip",
+      "personKeys": [
+        "marshall"
+      ],
+      "text": "After a run one way, Marshall Curtin-Dudzic's trades just went the other direction.",
+      "facts": {
+        "managerId": 1471,
+        "tradeId": 559347,
+        "netValue": 5
+      },
+      "gw": 17
+    }
+  ]
+}

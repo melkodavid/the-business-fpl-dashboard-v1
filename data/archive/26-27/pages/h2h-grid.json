@@ -40,18 +40,18 @@
       "managerId": 1377,
       "opponentId": 1501,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "draws": 0,
-      "pointsFor": 26,
-      "pointsAgainst": 39,
+      "pointsFor": 62,
+      "pointsAgainst": 82,
       "streak": {
         "type": "L",
-        "count": 1
+        "count": 2
       },
       "lastMeeting": {
-        "gw": 6,
-        "pointsFor": 26,
-        "pointsAgainst": 39
+        "gw": 17,
+        "pointsFor": 36,
+        "pointsAgainst": 43
       }
     },
     {
@@ -273,19 +273,19 @@
     {
       "managerId": 1425,
       "opponentId": 1857,
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
       "draws": 0,
-      "pointsFor": 54,
-      "pointsAgainst": 40,
+      "pointsFor": 103,
+      "pointsAgainst": 82,
       "streak": {
         "type": "W",
-        "count": 1
+        "count": 2
       },
       "lastMeeting": {
-        "gw": 6,
-        "pointsFor": 54,
-        "pointsAgainst": 40
+        "gw": 17,
+        "pointsFor": 49,
+        "pointsAgainst": 42
       }
     },
     {
@@ -453,19 +453,19 @@
     {
       "managerId": 1471,
       "opponentId": 1530,
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
       "draws": 0,
-      "pointsFor": 41,
-      "pointsAgainst": 23,
+      "pointsFor": 75,
+      "pointsAgainst": 51,
       "streak": {
         "type": "W",
-        "count": 1
+        "count": 2
       },
       "lastMeeting": {
-        "gw": 6,
-        "pointsFor": 41,
-        "pointsAgainst": 23
+        "gw": 17,
+        "pointsFor": 34,
+        "pointsAgainst": 28
       }
     },
     {
@@ -597,19 +597,19 @@
     {
       "managerId": 1501,
       "opponentId": 1377,
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
       "draws": 0,
-      "pointsFor": 39,
-      "pointsAgainst": 26,
+      "pointsFor": 82,
+      "pointsAgainst": 62,
       "streak": {
         "type": "W",
-        "count": 1
+        "count": 2
       },
       "lastMeeting": {
-        "gw": 6,
-        "pointsFor": 39,
-        "pointsAgainst": 26
+        "gw": 17,
+        "pointsFor": 43,
+        "pointsAgainst": 36
       }
     },
     {
@@ -832,18 +832,18 @@
       "managerId": 1530,
       "opponentId": 1471,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "draws": 0,
-      "pointsFor": 23,
-      "pointsAgainst": 41,
+      "pointsFor": 51,
+      "pointsAgainst": 75,
       "streak": {
         "type": "L",
-        "count": 1
+        "count": 2
       },
       "lastMeeting": {
-        "gw": 6,
-        "pointsFor": 23,
-        "pointsAgainst": 41
+        "gw": 17,
+        "pointsFor": 28,
+        "pointsAgainst": 34
       }
     },
     {
@@ -1012,18 +1012,18 @@
       "managerId": 1857,
       "opponentId": 1425,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "draws": 0,
-      "pointsFor": 40,
-      "pointsAgainst": 54,
+      "pointsFor": 82,
+      "pointsAgainst": 103,
       "streak": {
         "type": "L",
-        "count": 1
+        "count": 2
       },
       "lastMeeting": {
-        "gw": 6,
-        "pointsFor": 40,
-        "pointsAgainst": 54
+        "gw": 17,
+        "pointsFor": 42,
+        "pointsAgainst": 49
       }
     },
     {
@@ -1372,18 +1372,18 @@
       "managerId": 1947,
       "opponentId": 99786,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "draws": 0,
-      "pointsFor": 35,
-      "pointsAgainst": 47,
+      "pointsFor": 64,
+      "pointsAgainst": 91,
       "streak": {
         "type": "L",
-        "count": 1
+        "count": 2
       },
       "lastMeeting": {
-        "gw": 6,
-        "pointsFor": 35,
-        "pointsAgainst": 47
+        "gw": 17,
+        "pointsFor": 29,
+        "pointsAgainst": 44
       }
     },
     {
@@ -1552,18 +1552,18 @@
       "managerId": 10210,
       "opponentId": 29975,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "draws": 0,
-      "pointsFor": 29,
-      "pointsAgainst": 40,
+      "pointsFor": 57,
+      "pointsAgainst": 106,
       "streak": {
         "type": "L",
-        "count": 1
+        "count": 2
       },
       "lastMeeting": {
-        "gw": 6,
-        "pointsFor": 29,
-        "pointsAgainst": 40
+        "gw": 17,
+        "pointsFor": 28,
+        "pointsAgainst": 66
       }
     },
     {
@@ -1732,18 +1732,18 @@
       "managerId": 10375,
       "opponentId": 26227,
       "wins": 1,
-      "losses": 0,
+      "losses": 1,
       "draws": 0,
-      "pointsFor": 44,
-      "pointsAgainst": 43,
+      "pointsFor": 81,
+      "pointsAgainst": 87,
       "streak": {
-        "type": "W",
+        "type": "L",
         "count": 1
       },
       "lastMeeting": {
-        "gw": 6,
-        "pointsFor": 44,
-        "pointsAgainst": 43
+        "gw": 17,
+        "pointsFor": 37,
+        "pointsAgainst": 44
       }
     },
     {
@@ -1929,19 +1929,19 @@
     {
       "managerId": 26227,
       "opponentId": 10375,
-      "wins": 0,
+      "wins": 1,
       "losses": 1,
       "draws": 0,
-      "pointsFor": 43,
-      "pointsAgainst": 44,
+      "pointsFor": 87,
+      "pointsAgainst": 81,
       "streak": {
-        "type": "L",
+        "type": "W",
         "count": 1
       },
       "lastMeeting": {
-        "gw": 6,
-        "pointsFor": 43,
-        "pointsAgainst": 44
+        "gw": 17,
+        "pointsFor": 44,
+        "pointsAgainst": 37
       }
     },
     {
@@ -2109,19 +2109,19 @@
     {
       "managerId": 29975,
       "opponentId": 10210,
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
       "draws": 0,
-      "pointsFor": 40,
-      "pointsAgainst": 29,
+      "pointsFor": 106,
+      "pointsAgainst": 57,
       "streak": {
         "type": "W",
-        "count": 1
+        "count": 2
       },
       "lastMeeting": {
-        "gw": 6,
-        "pointsFor": 40,
-        "pointsAgainst": 29
+        "gw": 17,
+        "pointsFor": 66,
+        "pointsAgainst": 28
       }
     },
     {
@@ -2289,19 +2289,19 @@
     {
       "managerId": 99786,
       "opponentId": 1947,
-      "wins": 1,
+      "wins": 2,
       "losses": 0,
       "draws": 0,
-      "pointsFor": 47,
-      "pointsAgainst": 35,
+      "pointsFor": 91,
+      "pointsAgainst": 64,
       "streak": {
         "type": "W",
-        "count": 1
+        "count": 2
       },
       "lastMeeting": {
-        "gw": 6,
-        "pointsFor": 47,
-        "pointsAgainst": 35
+        "gw": 17,
+        "pointsFor": 44,
+        "pointsAgainst": 29
       }
     },
     {
