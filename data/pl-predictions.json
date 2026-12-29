@@ -1518,15 +1518,21 @@
           "key": "pl176",
           "home": 11,
           "away": 13,
-          "score": null,
-          "result": null
+          "score": [
+            0,
+            5
+          ],
+          "result": "A"
         },
         {
           "key": "pl180",
           "home": 19,
           "away": 5,
-          "score": null,
-          "result": null
+          "score": [
+            1,
+            1
+          ],
+          "result": "D"
         },
         {
           "key": "pl174",
@@ -1630,9 +1636,9 @@
     {
       "personKey": "lu",
       "managerId": 1377,
-      "played": 60,
-      "correct": 27,
-      "weeks": 6,
+      "played": 62,
+      "correct": 28,
+      "weeks": 7,
       "bestWeek": 6,
       "perfectWeeks": 0,
       "streak": 0,
@@ -1663,17 +1669,21 @@
         "17": {
           "correct": 4,
           "total": 10
+        },
+        "18": {
+          "correct": 1,
+          "total": 2
         }
       },
-      "pct": 45,
+      "pct": 45.2,
       "rank": 1
     },
     {
       "personKey": "marshall",
       "managerId": 1471,
-      "played": 80,
+      "played": 82,
       "correct": 35,
-      "weeks": 8,
+      "weeks": 9,
       "bestWeek": 7,
       "perfectWeeks": 0,
       "streak": 0,
@@ -1712,9 +1722,13 @@
         "17": {
           "correct": 5,
           "total": 10
+        },
+        "18": {
+          "correct": 0,
+          "total": 2
         }
       },
-      "pct": 43.8,
+      "pct": 42.7,
       "rank": 2
     },
     {
@@ -1786,9 +1800,9 @@
     {
       "personKey": "david",
       "managerId": 1857,
-      "played": 90,
-      "correct": 34,
-      "weeks": 9,
+      "played": 92,
+      "correct": 35,
+      "weeks": 10,
       "bestWeek": 6,
       "perfectWeeks": 0,
       "streak": 0,
@@ -1831,9 +1845,13 @@
         "17": {
           "correct": 4,
           "total": 10
+        },
+        "18": {
+          "correct": 1,
+          "total": 2
         }
       },
-      "pct": 37.8,
+      "pct": 38,
       "rank": 5
     }
   ]
