@@ -15,11 +15,11 @@
       "importance": 3.4,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 38,
+        "homeWinPct": 42,
         "drawPct": 3,
-        "awayWinPct": 59,
+        "awayWinPct": 55,
         "homeExpected": 30.5,
-        "awayExpected": 33.7,
+        "awayExpected": 32.4,
         "homeSoFar": 3,
         "awaySoFar": 12
       }
@@ -40,9 +40,9 @@
         "homeWinPct": 98,
         "drawPct": 0,
         "awayWinPct": 2,
-        "homeExpected": 49.8,
+        "homeExpected": 50.5,
         "awayExpected": 22.8,
-        "homeSoFar": 24,
+        "homeSoFar": 25,
         "awaySoFar": 0
       }
     },
@@ -59,13 +59,13 @@
       "importance": 2.72,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 32,
+        "homeWinPct": 26,
         "drawPct": 3,
-        "awayWinPct": 65,
-        "homeExpected": 28.3,
-        "awayExpected": 33.4,
+        "awayWinPct": 71,
+        "homeExpected": 28.1,
+        "awayExpected": 35.1,
         "homeSoFar": 9,
-        "awaySoFar": 6
+        "awaySoFar": 8
       }
     },
     {
@@ -81,13 +81,13 @@
       "importance": 2.42,
       "tag": "Wooden Spoon Battle",
       "odds": {
-        "homeWinPct": 12,
+        "homeWinPct": 13,
         "drawPct": 2,
-        "awayWinPct": 86,
-        "homeExpected": 25.5,
-        "awayExpected": 38.4,
-        "homeSoFar": 4,
-        "awaySoFar": 13
+        "awayWinPct": 85,
+        "homeExpected": 27.2,
+        "awayExpected": 39.6,
+        "homeSoFar": 6,
+        "awaySoFar": 15
       }
     },
     {
@@ -103,13 +103,13 @@
       "importance": 1.06,
       "tag": "Midtable Clash",
       "odds": {
-        "homeWinPct": 50,
+        "homeWinPct": 48,
         "drawPct": 3,
-        "awayWinPct": 47,
+        "awayWinPct": 49,
         "homeExpected": 34.7,
-        "awayExpected": 34.2,
+        "awayExpected": 34.8,
         "homeSoFar": 11,
-        "awaySoFar": 2
+        "awaySoFar": 3
       }
     },
     {
@@ -125,12 +125,12 @@
       "importance": 0.74,
       "tag": "Midtable Clash",
       "odds": {
-        "homeWinPct": 71,
-        "drawPct": 3,
-        "awayWinPct": 26,
-        "homeExpected": 31.8,
+        "homeWinPct": 87,
+        "drawPct": 2,
+        "awayWinPct": 11,
+        "homeExpected": 37.5,
         "awayExpected": 25.6,
-        "homeSoFar": 13,
+        "homeSoFar": 19,
         "awaySoFar": 10
       }
     }
@@ -457,7 +457,7 @@
     },
     "1471": {
       "formation": "5-4-1",
-      "expected": 43.5,
+      "expected": 43.4,
       "captainId": 599,
       "locked": true,
       "xi": [
@@ -540,7 +540,7 @@
           "type": 3,
           "team": "Everton",
           "teamId": 9,
-          "ep": 3.3
+          "ep": 3.2
         },
         {
           "id": 480,
@@ -1472,7 +1472,7 @@
     },
     "26227": {
       "formation": "4-5-1",
-      "expected": 34.2,
+      "expected": 34,
       "captainId": 166,
       "locked": true,
       "xi": [
@@ -1555,7 +1555,7 @@
           "type": 3,
           "team": "Man City",
           "teamId": 15,
-          "ep": 1.2
+          "ep": 1
         },
         {
           "id": 12,
