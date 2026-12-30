@@ -1562,8 +1562,11 @@
           "key": "pl175",
           "home": 10,
           "away": 1,
-          "score": null,
-          "result": null
+          "score": [
+            1,
+            2
+          ],
+          "result": "A"
         },
         {
           "key": "pl178",
@@ -1639,12 +1642,12 @@
     {
       "personKey": "lu",
       "managerId": 1377,
-      "played": 63,
-      "correct": 28,
+      "played": 64,
+      "correct": 29,
       "weeks": 7,
       "bestWeek": 6,
       "perfectWeeks": 0,
-      "streak": 0,
+      "streak": 1,
       "bestStreak": 5,
       "boldCalls": 8,
       "boldHits": 2,
@@ -1674,22 +1677,22 @@
           "total": 10
         },
         "18": {
-          "correct": 1,
-          "total": 3
+          "correct": 2,
+          "total": 4
         }
       },
-      "pct": 44.4,
+      "pct": 45.3,
       "rank": 1
     },
     {
       "personKey": "marshall",
       "managerId": 1471,
-      "played": 83,
-      "correct": 35,
+      "played": 84,
+      "correct": 36,
       "weeks": 9,
       "bestWeek": 7,
       "perfectWeeks": 0,
-      "streak": 0,
+      "streak": 1,
       "bestStreak": 7,
       "boldCalls": 12,
       "boldHits": 5,
@@ -1727,11 +1730,11 @@
           "total": 10
         },
         "18": {
-          "correct": 0,
-          "total": 3
+          "correct": 1,
+          "total": 4
         }
       },
-      "pct": 42.2,
+      "pct": 42.9,
       "rank": 2
     },
     {
@@ -1803,12 +1806,12 @@
     {
       "personKey": "david",
       "managerId": 1857,
-      "played": 93,
+      "played": 94,
       "correct": 36,
       "weeks": 10,
       "bestWeek": 6,
       "perfectWeeks": 0,
-      "streak": 1,
+      "streak": 0,
       "bestStreak": 3,
       "boldCalls": 12,
       "boldHits": 4,
@@ -1851,10 +1854,10 @@
         },
         "18": {
           "correct": 2,
-          "total": 3
+          "total": 4
         }
       },
-      "pct": 38.7,
+      "pct": 38.3,
       "rank": 5
     }
   ]
