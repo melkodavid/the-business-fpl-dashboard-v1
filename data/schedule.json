@@ -8,20 +8,20 @@
       "awayManagerId": 1857,
       "homeRank": 11,
       "awayRank": 1,
-      "homePoints": 3,
-      "awayPoints": 13,
+      "homePoints": 35,
+      "awayPoints": 52,
       "started": true,
       "finished": false,
       "importance": 3.4,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 4,
-        "drawPct": 2,
-        "awayWinPct": 94,
-        "homeExpected": 36,
-        "awayExpected": 42.7,
+        "homeWinPct": 0,
+        "drawPct": 0,
+        "awayWinPct": 100,
+        "homeExpected": 35,
+        "awayExpected": 52,
         "homeSoFar": 35,
-        "awaySoFar": 42
+        "awaySoFar": 52
       }
     },
     {
@@ -30,8 +30,8 @@
       "awayManagerId": 10210,
       "homeRank": 1,
       "awayRank": 12,
-      "homePoints": 25,
-      "awayPoints": 0,
+      "homePoints": 56,
+      "awayPoints": 21,
       "started": true,
       "finished": false,
       "importance": 3.36,
@@ -40,8 +40,8 @@
         "homeWinPct": 100,
         "drawPct": 0,
         "awayWinPct": 0,
-        "homeExpected": 56.5,
-        "awayExpected": 21.9,
+        "homeExpected": 56,
+        "awayExpected": 21,
         "homeSoFar": 56,
         "awaySoFar": 21
       }
@@ -52,8 +52,8 @@
       "awayManagerId": 1947,
       "homeRank": 3,
       "awayRank": 5,
-      "homePoints": 10,
-      "awayPoints": 8,
+      "homePoints": 34,
+      "awayPoints": 66,
       "started": true,
       "finished": false,
       "importance": 2.72,
@@ -62,9 +62,9 @@
         "homeWinPct": 0,
         "drawPct": 0,
         "awayWinPct": 100,
-        "homeExpected": 31,
-        "awayExpected": 66.3,
-        "homeSoFar": 30,
+        "homeExpected": 34,
+        "awayExpected": 66,
+        "homeSoFar": 34,
         "awaySoFar": 66
       }
     },
@@ -74,8 +74,8 @@
       "awayManagerId": 1377,
       "homeRank": 7,
       "awayRank": 10,
-      "homePoints": 6,
-      "awayPoints": 15,
+      "homePoints": 31,
+      "awayPoints": 52,
       "started": true,
       "finished": false,
       "importance": 2.42,
@@ -84,8 +84,8 @@
         "homeWinPct": 0,
         "drawPct": 0,
         "awayWinPct": 100,
-        "homeExpected": 31.7,
-        "awayExpected": 53.3,
+        "homeExpected": 31,
+        "awayExpected": 52,
         "homeSoFar": 31,
         "awaySoFar": 52
       }
@@ -96,8 +96,8 @@
       "awayManagerId": 26227,
       "homeRank": 6,
       "awayRank": 8,
-      "homePoints": 11,
-      "awayPoints": 4,
+      "homePoints": 44,
+      "awayPoints": 16,
       "started": true,
       "finished": false,
       "importance": 1.06,
@@ -107,9 +107,9 @@
         "drawPct": 0,
         "awayWinPct": 0,
         "homeExpected": 44,
-        "awayExpected": 19.3,
+        "awayExpected": 16,
         "homeSoFar": 44,
-        "awaySoFar": 17
+        "awaySoFar": 16
       }
     },
     {
@@ -118,8 +118,8 @@
       "awayManagerId": 10375,
       "homeRank": 9,
       "awayRank": 4,
-      "homePoints": 20,
-      "awayPoints": 10,
+      "homePoints": 32,
+      "awayPoints": 50,
       "started": true,
       "finished": false,
       "importance": 0.74,
@@ -128,8 +128,8 @@
         "homeWinPct": 0,
         "drawPct": 0,
         "awayWinPct": 100,
-        "homeExpected": 32.7,
-        "awayExpected": 51.1,
+        "homeExpected": 32,
+        "awayExpected": 50,
         "homeSoFar": 32,
         "awaySoFar": 50
       }
@@ -312,7 +312,7 @@
     },
     "1425": {
       "formation": "4-5-1",
-      "expected": 33.1,
+      "expected": 33.5,
       "captainId": 211,
       "locked": true,
       "xi": [
@@ -413,7 +413,7 @@
           "type": 4,
           "team": "Chelsea",
           "teamId": 6,
-          "ep": 2.4
+          "ep": 2.8
         }
       ],
       "bench": [
@@ -457,8 +457,8 @@
     },
     "1471": {
       "formation": "5-4-1",
-      "expected": 48.1,
-      "captainId": 599,
+      "expected": 48.8,
+      "captainId": 40,
       "locked": true,
       "xi": [
         {
@@ -522,7 +522,7 @@
           "type": 3,
           "team": "Chelsea",
           "teamId": 6,
-          "ep": 5.8
+          "ep": 6.5
         },
         {
           "id": 636,
@@ -602,7 +602,7 @@
     },
     "1501": {
       "formation": "3-5-2",
-      "expected": 38,
+      "expected": 38.7,
       "captainId": 504,
       "locked": true,
       "xi": [
@@ -649,7 +649,7 @@
           "type": 3,
           "team": "Liverpool",
           "teamId": 14,
-          "ep": 4.3
+          "ep": 5
         },
         {
           "id": 154,
@@ -859,7 +859,7 @@
           "type": 1,
           "team": "Ipswich Town",
           "teamId": 12,
-          "ep": 2.5
+          "ep": 2.3
         },
         {
           "id": 536,
@@ -877,7 +877,7 @@
           "type": 4,
           "team": "Aston Villa",
           "teamId": 2,
-          "ep": 2.2
+          "ep": 2.3
         },
         {
           "id": 465,
@@ -892,7 +892,7 @@
     },
     "1857": {
       "formation": "3-4-3",
-      "expected": 41.4,
+      "expected": 43,
       "captainId": 411,
       "locked": true,
       "xi": [
@@ -933,6 +933,15 @@
           "ep": 2.7
         },
         {
+          "id": 366,
+          "name": "Wirtz",
+          "pos": "MID",
+          "type": 3,
+          "team": "Liverpool",
+          "teamId": 14,
+          "ep": 6.3
+        },
+        {
           "id": 429,
           "name": "Rashford",
           "pos": "MID",
@@ -940,15 +949,6 @@
           "team": "Man Utd",
           "teamId": 16,
           "ep": 5.5
-        },
-        {
-          "id": 366,
-          "name": "Wirtz",
-          "pos": "MID",
-          "type": 3,
-          "team": "Liverpool",
-          "teamId": 14,
-          "ep": 4.7
         },
         {
           "id": 481,
@@ -1472,7 +1472,7 @@
     },
     "26227": {
       "formation": "4-5-1",
-      "expected": 36.4,
+      "expected": 36.3,
       "captainId": 166,
       "locked": true,
       "xi": [
@@ -1483,7 +1483,7 @@
           "type": 1,
           "team": "Aston Villa",
           "teamId": 2,
-          "ep": 4.3
+          "ep": 4.2
         },
         {
           "id": 533,
