@@ -1,0 +1,301 @@
+{
+  "since": "26/27",
+  "throughGw": 18,
+  "weekly": [
+    {
+      "key": "highScore",
+      "label": "Highest score",
+      "value": 71,
+      "holders": [
+        {
+          "season": "26/27",
+          "gw": 2,
+          "personKey": "carmine",
+          "oppKey": "zac",
+          "score": 71,
+          "oppScore": 47,
+          "value": 71
+        }
+      ]
+    },
+    {
+      "key": "lowScore",
+      "label": "Lowest score",
+      "value": 17,
+      "holders": [
+        {
+          "season": "26/27",
+          "gw": 14,
+          "personKey": "lu",
+          "oppKey": "anthony",
+          "score": 17,
+          "oppScore": 64,
+          "value": 17
+        }
+      ]
+    },
+    {
+      "key": "bigWin",
+      "label": "Biggest win",
+      "value": 47,
+      "holders": [
+        {
+          "season": "26/27",
+          "gw": 14,
+          "personKey": "anthony",
+          "oppKey": "lu",
+          "score": 64,
+          "oppScore": 17,
+          "value": 47
+        }
+      ]
+    },
+    {
+      "key": "lossPoints",
+      "label": "Most points in a defeat",
+      "value": 55,
+      "holders": [
+        {
+          "season": "26/27",
+          "gw": 4,
+          "personKey": "carmine",
+          "oppKey": "noah",
+          "score": 55,
+          "oppScore": 68,
+          "value": 55
+        },
+        {
+          "season": "26/27",
+          "gw": 15,
+          "personKey": "marshall",
+          "oppKey": "lu",
+          "score": 55,
+          "oppScore": 67,
+          "value": 55
+        }
+      ]
+    },
+    {
+      "key": "winPoints",
+      "label": "Fewest points in a win",
+      "value": 29,
+      "holders": [
+        {
+          "season": "26/27",
+          "gw": 14,
+          "personKey": "pat",
+          "oppKey": "ibrahim",
+          "score": 29,
+          "oppScore": 22,
+          "value": 29
+        }
+      ]
+    },
+    {
+      "key": "bench",
+      "label": "Most bench points",
+      "value": 32,
+      "holders": [
+        {
+          "season": "26/27",
+          "gw": 5,
+          "personKey": "ostap",
+          "oppKey": "ibrahim",
+          "score": 43,
+          "oppScore": 37,
+          "value": 32
+        }
+      ]
+    },
+    {
+      "key": "winStreak",
+      "label": "Longest winning streak",
+      "value": 6,
+      "holders": [
+        {
+          "season": "26/27",
+          "personKey": "marshall",
+          "from": 5,
+          "to": 10,
+          "value": 6
+        }
+      ]
+    },
+    {
+      "key": "loseStreak",
+      "label": "Longest losing streak",
+      "value": 9,
+      "holders": [
+        {
+          "season": "26/27",
+          "personKey": "ibrahim",
+          "from": 10,
+          "to": 18,
+          "value": 9
+        }
+      ]
+    }
+  ],
+  "season": [
+    {
+      "key": "seasonPoints",
+      "label": "Most points",
+      "value": 81,
+      "holders": [
+        {
+          "season": "18/19",
+          "personKey": "lu",
+          "name": "Lucas",
+          "value": 81,
+          "games": 35,
+          "perGame": 2.31
+        },
+        {
+          "season": "20/21",
+          "personKey": "lu",
+          "name": "Lu",
+          "value": 81,
+          "games": 38,
+          "perGame": 2.13
+        }
+      ],
+      "bestPerGame": [
+        {
+          "season": "18/19",
+          "personKey": "lu",
+          "name": "Lucas",
+          "value": 81,
+          "games": 35,
+          "perGame": 2.31
+        }
+      ],
+      "chase": {
+        "value": 36,
+        "holders": [
+          {
+            "season": "26/27",
+            "personKey": "marshall",
+            "name": "Marshall Curtin-Dudzic",
+            "value": 36,
+            "games": 18,
+            "perGame": 2
+          },
+          {
+            "season": "26/27",
+            "personKey": "david",
+            "name": "David Melko",
+            "value": 36,
+            "games": 18,
+            "perGame": 2
+          }
+        ],
+        "gamesLeft": 20
+      }
+    },
+    {
+      "key": "seasonWins",
+      "label": "Most wins",
+      "value": 27,
+      "holders": [
+        {
+          "season": "18/19",
+          "personKey": "lu",
+          "name": "Lucas",
+          "value": 27,
+          "games": 35,
+          "perGame": 0.77
+        },
+        {
+          "season": "20/21",
+          "personKey": "lu",
+          "name": "Lu",
+          "value": 27,
+          "games": 38,
+          "perGame": 0.71
+        }
+      ],
+      "bestPerGame": [
+        {
+          "season": "18/19",
+          "personKey": "lu",
+          "name": "Lucas",
+          "value": 27,
+          "games": 35,
+          "perGame": 0.77
+        }
+      ],
+      "chase": {
+        "value": 12,
+        "holders": [
+          {
+            "season": "26/27",
+            "personKey": "marshall",
+            "name": "Marshall Curtin-Dudzic",
+            "value": 12,
+            "games": 18,
+            "perGame": 0.67
+          },
+          {
+            "season": "26/27",
+            "personKey": "david",
+            "name": "David Melko",
+            "value": 12,
+            "games": 18,
+            "perGame": 0.67
+          }
+        ],
+        "gamesLeft": 20
+      }
+    },
+    {
+      "key": "seasonScored",
+      "label": "Most points scored",
+      "value": 1848,
+      "holders": [
+        {
+          "season": "20/21",
+          "personKey": "lu",
+          "name": "Lu",
+          "value": 1848,
+          "games": 38,
+          "perGame": 48.63
+        }
+      ],
+      "bestPerGame": [
+        {
+          "season": "20/21",
+          "personKey": "lu",
+          "name": "Lu",
+          "value": 1848,
+          "games": 38,
+          "perGame": 48.63
+        }
+      ],
+      "chase": {
+        "value": 799,
+        "holders": [
+          {
+            "season": "26/27",
+            "personKey": "marshall",
+            "name": "Marshall Curtin-Dudzic",
+            "value": 799,
+            "games": 18,
+            "perGame": 44.39
+          }
+        ],
+        "gamesLeft": 20
+      }
+    }
+  ],
+  "alerts": [
+    {
+      "kind": "broken",
+      "key": "loseStreak",
+      "label": "Longest losing streak",
+      "personKey": "ibrahim",
+      "gw": 18,
+      "value": 9,
+      "record": 8
+    }
+  ]
+}
