@@ -1606,7 +1606,14 @@
               "elementId": 418,
               "playerName": "Maguire",
               "points": 0,
-              "positionRipple": null
+              "positionRipple": {
+                "elementId": 502,
+                "playerName": "Robertson",
+                "position": "DEF",
+                "acquiredGw": 19,
+                "gwsStarted": 0,
+                "points": 0
+              }
             },
             {
               "elementId": 15,
