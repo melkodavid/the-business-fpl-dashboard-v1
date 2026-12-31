@@ -50,6 +50,7 @@ import { computeTurnarounds } from "./stats/turnarounds.js";
 import { loadRecordings } from "./archive/recordings.js";
 import { computeRecords } from "./stats/records.js";
 import { pastSeasons } from "./archive/pastSeasons.js";
+import { computeMatchStories } from "./stats/matchStories.js";
 import { buildNarrativeLayer } from "./narrative/index.js";
 import { writeRecapArchive } from "./narrative/archive.js";
 
@@ -300,6 +301,7 @@ async function main() {
   // after the archive, so this build's newest match recordings are included
   const recordings = MOCK ? new Map() : loadRecordings(join(DATA_DIR, "archive", seasonFolder(currentSeasonLabel)), raw.events, projections);
   writeData("turnarounds.json", computeTurnarounds(context, recordings));
+  writeData("match-stories.json", computeMatchStories(context, recordings));
 
   const loreRaw = readJson(join(ROOT, "data", "league-lore.json"));
   const templates = readJson(join(__dirname, "narrative", "templates.json"));

@@ -11,7 +11,8 @@ import { escapeHtml } from "../format.js";
 import { getIdentity } from "../identity.js";
 import { computeLive, liveTable, cupTieLive, cupOdds } from "../lib/liveScoring.js";
 import { needsLine } from "../lib/needs.js";
-import { shareButton, matchSpec } from "../lib/shareCard.js";
+import { shareButton } from "../lib/shareCard.js";
+import { matchSpec } from "../lib/shareSpecs.js";
 
 const REFRESH_MS = 60 * 1000;
 // The page's look (css/style.css, .lv-<theme>). A container can ask for another
@@ -114,10 +115,13 @@ function lineupHtml(m, managers, preview) {
 }
 
 // a match or cup tie as a share card; a cup score is the aggregate and only the last leg settles it
-function shareHtml({ key, homeId, awayId, homeScore, awayScore, settled, cup }, managers) {
+function shareHtml({ key, homeId, awayId, homeScore, awayScore, settled, cup, home, away, note }, managers) {
   const gw = shareCtx.gw;
+  // this week's best three, for a card drawn before the week's write-up exists
+  const best = (side) => [...(side?.xi ?? [])].sort((a, b) => b.points - a.points).slice(0, 3).map((p) => ({ name: p.name, points: p.points }));
   const spec = matchSpec(managers, {
-    gw, homeId, awayId, homeScore, awayScore, live: !settled,
+    gw, homeId, awayId, homeScore, awayScore, live: !settled, cup, stories: shareCtx.data.matchStories, note,
+    top: { [homeId]: best(home), [awayId]: best(away) },
     kicker: cup ? `Grassroots Cup · ${cup.label}${settled ? " · Full time" : ""}` : undefined,
   });
   return `<div class="lv-share">${shareButton(`gw${gw}-${key}`, spec, shareCtx)}</div>`;
@@ -178,7 +182,7 @@ function matchCard({ key, homeId, awayId, home, away, odds = null, cup = null },
       ${need ? `<p class="lv-need">${escapeHtml(need)}</p>` : ""}
       ${cupNote}
       ${allDone && !cup && !preview ? turnaroundHtml(turnaround, homeId, awayId, managers) : ""}
-      ${anyPlayed && !preview ? shareHtml({ key, homeId, awayId, homeScore, awayScore, settled: cup ? settled : Boolean(allDone), cup }, managers) : ""}
+      ${anyPlayed && !preview ? shareHtml({ key, homeId, awayId, homeScore, awayScore, settled: cup ? settled : Boolean(allDone), cup, home, away, note: need }, managers) : ""}
       <div class="lv-detail"${isOpen ? "" : " hidden"}>${lineupHtml(home, managers, preview)}${lineupHtml(away, managers, preview)}</div>
     </article>`;
 }

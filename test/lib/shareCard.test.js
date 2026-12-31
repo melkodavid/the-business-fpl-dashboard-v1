@@ -1,8 +1,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { pickLine, matchKind, matchSpec } from "../../js/lib/shareCard.js";
-import { tradeSpec, awardSpecs } from "../../js/lib/shareSpecs.js";
+import { pickLine } from "../../js/lib/shareCard.js";
+import { tradeSpec, awardSpecs, matchKind, matchSpec } from "../../js/lib/shareSpecs.js";
+import { facts, headline } from "../../js/lib/matchFacts.js";
 
 const banter = JSON.parse(readFileSync(new URL("../../data/banter.json", import.meta.url)));
 const managers = { playerName: (id) => ({ 1: "Ann Lee", 2: "Bo Day" })[id] ?? "", name: (id) => `Team ${id}` };
@@ -25,10 +26,14 @@ test("banter: matches sort into the right kind, and every kind used has lines", 
 
 test("match card: scores keep their sides, the banter is written from the winner's", () => {
   const spec = matchSpec(managers, { gw: 4, homeId: 1, awayId: 2, homeScore: 30, awayScore: 44 });
-  assert.deepEqual(spec.sides.map((s) => s.score), [30, 44]);
+  assert.deepEqual(spec.boxes.map((b) => [b.value, b.dim]), [[30, true], [44, false]]);
+  assert.equal(spec.hero, 2);
+  assert.equal(spec.headline, "Bo takes the points");
   assert.equal(spec.banter.w, "Bo");
   assert.equal(spec.banter.l, "Ann");
-  assert.equal(spec.kicker, "Gameweek 4 · Full time");
+  assert.equal(spec.kicker, "Gameweek 4");
+  assert.deepEqual(spec.columns, []);
+  assert.equal(spec.chart, null);
 });
 
 test("trade card: a big gap names who's winning it", () => {
@@ -36,7 +41,8 @@ test("trade card: a big gap names who's winning it", () => {
   const spec = tradeSpec(managers, { tradeId: 7, gw: 2, sides: [side(1, -25, 1), side(2, 25, 6)] });
   assert.equal(spec.banter.kind, "tradeLopsided");
   assert.equal(spec.banter.w, "Bo");
-  assert.equal(spec.sides[1].lines.filter((l) => l.text === "and 2 more").length, 1);
+  assert.equal(spec.headline, "Bo wins the swap");
+  assert.equal(spec.columns[1].rows.at(-1).name, "and 2 more");
 });
 
 test("award cards: one per award the week actually has", () => {

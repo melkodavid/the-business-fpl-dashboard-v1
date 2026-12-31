@@ -34,6 +34,7 @@ const FILES = {
   turnarounds: "turnarounds.json",
   records: "records.json",
   banter: "banter.json",
+  matchStories: "match-stories.json",
 };
 
 // Tries three times: a phone losing signal for a second, or the host mid-deploy,

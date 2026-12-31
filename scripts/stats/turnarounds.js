@@ -28,6 +28,14 @@ function payloadFor(context, gw, row, fixtures, games) {
   };
 }
 
+/** Each recorded moment scored like the Live page: an array of live match lists, or null if too thin. */
+export function replayGameweek(context, gw, { rows, fixtures, projections } = {}) {
+  if (!rows || rows.length < MIN_SNAPSHOTS || !fixtures?.length) return null;
+  const games = context.matches.filter((m) => m.event === gw && m.finished);
+  return rows.filter((row) => row.picks && row.fx)
+    .map((row) => computeLive(payloadFor(context, gw, row, fixtures, games), { ep: projections ?? new Map(), sigma: SIGMA }).matches);
+}
+
 export function turnaroundsFor(context, gw, { rows, fixtures, projections }) {
   if (!rows || rows.length < MIN_SNAPSHOTS || !fixtures?.length) return null;
   const games = context.matches.filter((m) => m.event === gw && m.finished);
