@@ -32,6 +32,7 @@ const FILES = {
   gotAway: "got-away.json",
   seasonOdds: "season-odds.json",
   turnarounds: "turnarounds.json",
+  records: "records.json",
 };
 
 // Tries three times: a phone losing signal for a second, or the host mid-deploy,

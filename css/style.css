@@ -3697,3 +3697,24 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
 .lv-turn b { display: block; font: 800 0.62rem "Archivo", sans-serif; letter-spacing: 0.14em; text-transform: uppercase; }
 .lv-comeback b { color: var(--lime); }
 .lv-collapse b { color: #ff7a7a; }
+
+/* ---- Record Book ---- */
+.rb-alerts { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 8px; }
+.rb-alert { padding: 10px 14px; border-left: 3px solid var(--gold); border-radius: 0 10px 10px 0; background: rgba(201,166,96,0.1); font-size: 0.88rem; }
+.rb-alert b { display: block; font: 800 0.66rem "Archivo", sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-bright); margin-bottom: 2px; }
+.rb-alert.is-close { border-left-color: var(--lime); }
+.rb-alert.is-close b { color: var(--lime); }
+.rb-h { margin: 22px 0 2px; }
+.rb-h small { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-left: 6px; }
+.rb-sub { font-size: 0.8rem; color: var(--text-muted); line-height: 1.5; margin: 4px 0 12px; }
+.rb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+.rb-card { min-width: 0; padding: 14px; border: 1px solid var(--edge-bright); border-radius: 12px; background: rgba(8,20,14,0.6); }
+.rb-card h4 { margin: 0; font: 800 0.66rem "Archivo", sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-muted); }
+.rb-value { margin: 4px 0 8px; }
+.rb-value b { font-size: 2.2rem; line-height: 1.1; color: var(--gold-bright); font-variant-numeric: tabular-nums; }
+.rb-value span { font-size: 0.78rem; color: var(--text-muted); }
+.rb-holders { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.rb-holders small { display: block; font-size: 0.75rem; color: var(--text-muted); }
+.rb-who { display: inline-flex; align-items: center; gap: 7px; font-weight: 700; }
+.rb-more summary { cursor: pointer; font-size: 0.78rem; color: var(--gold-bright); padding: 8px 0 4px; }
+.rb-note { margin: 10px 0 0; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 0.78rem; line-height: 1.5; }

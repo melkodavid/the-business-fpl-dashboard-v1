@@ -48,6 +48,8 @@ import { loadProjections } from "./archive/projections.js";
 import { computeSeasonOdds } from "./stats/seasonOdds.js";
 import { computeTurnarounds } from "./stats/turnarounds.js";
 import { loadRecordings } from "./archive/recordings.js";
+import { computeRecords } from "./stats/records.js";
+import { pastSeasons } from "./archive/pastSeasons.js";
 import { buildNarrativeLayer } from "./narrative/index.js";
 import { writeRecapArchive } from "./narrative/archive.js";
 
@@ -199,6 +201,9 @@ async function main() {
   const waiverHitRate = computeWaiverHitRate(context);
 
   writeData("history.json", history);
+  // weekly records carry over: earlier archived seasons, then this one
+  const archived = MOCK ? [] : pastSeasons(join(DATA_DIR, "archive"), seasonFolder(currentSeasonLabel));
+  writeData("records.json", computeRecords([...archived, { label: currentSeasonLabel, context }], history));
   writeData("standings.json", computeStandings(context));
   writeData("all-play.json", allPlay);
   writeData("h2h-grid.json", computeH2HGrid(context));
