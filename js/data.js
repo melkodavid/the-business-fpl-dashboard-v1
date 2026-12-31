@@ -30,6 +30,7 @@ const FILES = {
   badges: "badges.json",
   teamOfWeek: "team-of-week.json",
   gotAway: "got-away.json",
+  seasonOdds: "season-odds.json",
 };
 
 // Tries three times: a phone losing signal for a second, or the host mid-deploy,

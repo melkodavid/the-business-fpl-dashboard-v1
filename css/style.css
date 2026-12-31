@@ -3670,3 +3670,23 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
 .mbadge-giantKiller { border-color: rgba(201,166,96,0.7); }
 .mbadge ul { list-style: none; margin: 0; padding: 0 12px 8px; color: var(--text-muted); }
 .mbadge-why { color: var(--text); }
+
+/* ---- Season Odds ---- */
+.so-swing { margin: 0 0 12px; padding: 10px 14px; border-left: 3px solid var(--gold); border-radius: 0 10px 10px 0; background: rgba(201,166,96,0.1); }
+.so-swing small { display: block; font: 800 0.62rem "Archivo", sans-serif; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 3px; }
+.so-swing b { color: var(--gold-bright); }
+.so-metrics { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.so-metric { cursor: pointer; min-height: 38px; padding: 6px 14px; border-radius: 99px; border: 1px solid var(--edge-bright); background: none; color: var(--text); font: 700 0.82rem "Archivo", sans-serif; }
+.so-metric[aria-pressed="true"] { border-color: var(--lime); background: rgba(0,255,133,0.14); color: var(--lime); }
+.so-table td, .so-table th { padding-left: 6px; padding-right: 6px; font-variant-numeric: tabular-nums; }
+.so-table .is-sorted { color: var(--gold-bright); font-weight: 800; }
+.so-table tr.is-picked { background: rgba(201,166,96,0.12); }
+.so-who { cursor: pointer; font: inherit; color: inherit; background: none; border: 0; padding: 4px 0; min-height: 34px; text-align: left; }
+.so-how { font-size: 0.8rem; color: var(--text-muted); line-height: 1.5; }
+@media (max-width: 480px) {
+  .so-table table { font-size: 0.8rem; }
+  .so-table td, .so-table th { padding-left: 3px; padding-right: 3px; }
+  .so-table th { font-size: 0.62rem; letter-spacing: 0; }
+  .so-table td:not(:first-child), .so-table th:not(:first-child) { text-align: right; }
+  .so-who { max-width: 126px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; display: block; }
+}

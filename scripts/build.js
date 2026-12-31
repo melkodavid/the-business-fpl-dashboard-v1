@@ -45,6 +45,7 @@ import { computeBadges } from "./stats/badges.js";
 import { computeTeamOfWeek } from "./stats/teamOfWeek.js";
 import { computeGotAway } from "./stats/gotAway.js";
 import { loadProjections } from "./archive/projections.js";
+import { computeSeasonOdds } from "./stats/seasonOdds.js";
 import { buildNarrativeLayer } from "./narrative/index.js";
 import { writeRecapArchive } from "./narrative/archive.js";
 
@@ -217,6 +218,7 @@ async function main() {
   const projections = MOCK ? new Map() : loadProjections(join(DATA_DIR, "archive", seasonFolder(currentSeasonLabel)));
   writeData("team-of-week.json", computeTeamOfWeek(context, projections));
   writeData("got-away.json", computeGotAway(context));
+  writeData("season-odds.json", computeSeasonOdds(context));
   writeData("form-guide.json", computeFormGuide(context));
   const schedule = computeSchedule(context);
   // When this gameweek's lineups lock (the FPL deadline) -- for countdowns.
