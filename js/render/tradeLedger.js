@@ -1,4 +1,6 @@
 import { signed, signedClass, escapeHtml, luckPillHtml } from "../format.js";
+import { shareButton } from "../lib/shareCard.js";
+import { tradeSpec } from "../lib/shareSpecs.js";
 
 const rec = (r) => `${r.w}-${r.d}-${r.l}`;
 
@@ -122,7 +124,7 @@ function impactHtml(impacts, managers) {
   return `<div class="trade-impact"><ul>${lines}</ul></div>`;
 }
 
-function tradeItemHtml(trade, managers) {
+function tradeItemHtml(trade, managers, data) {
   const swings = trade.sides.reduce((n, s) => n + (s.resultImpact?.length ?? 0), 0);
   const parties = trade.sides.map((s) => managers.clubHtml(s.managerId)).join(' <span class="trade-swap">&#8644;</span> ');
   const nets = trade.sides.map((s) => `<span class="trade-net">${luckPillHtml(s.netValue)}</span>`).join("");
@@ -149,12 +151,12 @@ function tradeItemHtml(trade, managers) {
         ${swings ? `<span class="trade-flag" title="This trade alone would have changed a result">changed ${swings} result${swings === 1 ? "" : "s"}</span>` : ""}
         <span class="trade-id">#${trade.tradeId}</span>
       </summary>
-      <div class="trade-body">${sidesHtml}</div>
+      <div class="trade-body">${sidesHtml}<div class="trade-share">${shareButton(`trade-${trade.tradeId}`, tradeSpec(managers, trade), { managers, data }, "Share this trade")}</div></div>
     </details>`;
 }
 
 export function render(container, data, managers) {
-  const history = [...data.tradeLedger.log].reverse().map((t) => tradeItemHtml(t, managers)).join("");
+  const history = [...data.tradeLedger.log].reverse().map((t) => tradeItemHtml(t, managers, data)).join("");
 
   container.innerHTML = `
     <h2 class="section-title">Trade Ledger</h2>

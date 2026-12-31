@@ -33,6 +33,7 @@ const FILES = {
   seasonOdds: "season-odds.json",
   turnarounds: "turnarounds.json",
   records: "records.json",
+  banter: "banter.json",
 };
 
 // Tries three times: a phone losing signal for a second, or the host mid-deploy,

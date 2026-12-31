@@ -1,5 +1,6 @@
 import { getIdentity } from "../identity.js";
 import { meetings } from "../lib/h2hMeetings.js";
+import { shareButton, matchSpec } from "../lib/shareCard.js";
 
 function streakText(streak) {
   return streak ? `${streak.type}${streak.count}` : "-";
@@ -63,7 +64,7 @@ export function render(container, data, managers) {
         <button type="button" class="h2h-close" aria-label="Close">✕</button>
       </div>
       <p class="h2h-sum">${cell.wins} won · ${cell.losses} lost · ${cell.draws} drawn · points ${cell.pointsFor}-${cell.pointsAgainst} · streak ${streakText(cell.streak)}</p>
-      <ul>${games.map((g) => `<li><span>GW${g.gw}</span><b>${g.score}-${g.oppScore}</b><i class="h2h-${g.result}">${g.result}</i></li>`).join("") || "<li>No finished meetings yet.</li>"}</ul>`;
+      <ul>${games.map((g) => `<li><span>GW${g.gw}</span><b>${g.score}-${g.oppScore}</b><i class="h2h-${g.result}">${g.result}</i>${shareButton(`gw${g.gw}-h2h-${rowId}-${colId}`, matchSpec(managers, { gw: g.gw, homeId: rowId, awayId: colId, homeScore: g.score, awayScore: g.oppScore }), { managers, data }, "")}</li>`).join("") || "<li>No finished meetings yet.</li>"}</ul>`;
     detail.hidden = false;
     detail.querySelector(".h2h-close").addEventListener("click", close);
   });

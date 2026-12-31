@@ -11,11 +11,13 @@ import { escapeHtml } from "../format.js";
 import { getIdentity } from "../identity.js";
 import { computeLive, liveTable, cupTieLive, cupOdds } from "../lib/liveScoring.js";
 import { needsLine } from "../lib/needs.js";
+import { shareButton, matchSpec } from "../lib/shareCard.js";
 
 const REFRESH_MS = 60 * 1000;
 // The page's look (css/style.css, .lv-<theme>). A container can ask for another
 // with data-lv-theme -- the theme sampler in design-samples/ does.
 const DEFAULT_THEME = "lv-house";
+let shareCtx = null; // { managers, data } for the Share buttons
 const themeOf = (el) => el?.dataset?.lvTheme ?? DEFAULT_THEME;
 let pollTimer = null;
 let tickTimer = null;
@@ -111,6 +113,16 @@ function lineupHtml(m, managers, preview) {
     </div>`;
 }
 
+// a match or cup tie as a share card; a cup score is the aggregate and only the last leg settles it
+function shareHtml({ key, homeId, awayId, homeScore, awayScore, settled, cup }, managers) {
+  const gw = shareCtx.gw;
+  const spec = matchSpec(managers, {
+    gw, homeId, awayId, homeScore, awayScore, live: !settled,
+    kicker: cup ? `Grassroots Cup · ${cup.label}${settled ? " · Full time" : ""}` : undefined,
+  });
+  return `<div class="lv-share">${shareButton(`gw${gw}-${key}`, spec, shareCtx)}</div>`;
+}
+
 const firstName = (managers, id) => managers.playerName(id).split(" ")[0] || clean(managers.name(id));
 
 // the week's biggest comeback and collapse, once it's over (league matches)
@@ -166,6 +178,7 @@ function matchCard({ key, homeId, awayId, home, away, odds = null, cup = null },
       ${need ? `<p class="lv-need">${escapeHtml(need)}</p>` : ""}
       ${cupNote}
       ${allDone && !cup && !preview ? turnaroundHtml(turnaround, homeId, awayId, managers) : ""}
+      ${anyPlayed && !preview ? shareHtml({ key, homeId, awayId, homeScore, awayScore, settled: cup ? settled : Boolean(allDone), cup }, managers) : ""}
       <div class="lv-detail"${isOpen ? "" : " hidden"}>${lineupHtml(home, managers, preview)}${lineupHtml(away, managers, preview)}</div>
     </article>`;
 }
@@ -190,7 +203,7 @@ function tableHtml(rows, managers, myId) {
 // Cup ties being played in this gameweek, or (before kick-off) the next ones.
 // A tie that finished level is replayed the following gameweek, so a replay
 // week shows those ties too (a fresh one-gameweek match, no earlier legs).
-const withOdds = (tie, legsLeft, data) => ({ ...tie, legsLeft, odds: cupOdds(tie, { legsLeft, sigma: data.schedule?.oddsMeta?.sigma }) });
+const withOdds = (tie, legsLeft, data, label) => ({ ...tie, label, legsLeft, odds: cupOdds(tie, { legsLeft, sigma: data.schedule?.oddsMeta?.sigma }) });
 
 function cupSection(data, live, managers, myId, preview) {
   const rounds = data.cup?.rounds ?? {};
@@ -201,13 +214,13 @@ function cupSection(data, live, managers, myId, preview) {
   if (entry) {
     const [key, round] = entry;
     const legsLeft = round.gws.filter((gw) => gw > live.gw).length;
-    const ties = round.draw.filter((t) => t.managerAId && t.managerBId).map((t) => withOdds(cupTieLive(t, live.managers, { legs: round.legs ?? {}, liveGw: live.gw }), legsLeft, data));
+    const ties = round.draw.filter((t) => t.managerAId && t.managerBId).map((t) => withOdds(cupTieLive(t, live.managers, { legs: round.legs ?? {}, liveGw: live.gw }), legsLeft, data, `${ROUND_NAME[key] ?? key}${round.gws.length > 1 ? ` · leg ${round.gws.indexOf(live.gw) + 1} of ${round.gws.length}` : ""}`));
     const legNote = round.gws.length > 1 ? ` · leg ${round.gws.indexOf(live.gw) + 1} of ${round.gws.length}` : "";
     html += `<p class="lv-sub">${ROUND_NAME[key] ?? key} · GW${round.gws.join(" + GW")}${legNote}</p><div class="lv-grid">${ties.map(card).join("")}</div>`;
   }
   if (replays.length) {
     const ties = replays.map(({ round, match }) => ({
-      ...withOdds(cupTieLive(match, live.managers, { liveGw: live.gw }), 0, data),
+      ...withOdds(cupTieLive(match, live.managers, { liveGw: live.gw }), 0, data, "Replay"),
       replayOf: { gw: (match.replays?.at(-1)?.gw ?? Math.max(...round.gws)), score: `${match.replays?.at(-1)?.scoreA ?? match.scoreA}-${match.replays?.at(-1)?.scoreB ?? match.scoreB}` },
     }));
     html += `<p class="lv-sub">Replay${ties.length > 1 ? "s" : ""} · ${ROUND_NAME[replays[0].key] ?? replays[0].key} · GW${live.gw}</p><div class="lv-grid">${ties.map(card).join("")}</div>`;
@@ -257,6 +270,7 @@ function draw(root, data, managers, current) {
   const preview = viewMode === "preview" && Boolean(previewable);
   const payload = preview ? previewable : current;
   const live = computeLive(payload, { ep: epMap(data, payload.gw), sigma: data.schedule?.oddsMeta?.sigma });
+  shareCtx = { managers, data, gw: payload.gw };
   const includesGw = (data.meta?.finishedThroughGw ?? 0) >= payload.gw;
   const isLive = live.anyStarted && !payload.finished;
   const upcomingGw = preview ? null : nextGw;
