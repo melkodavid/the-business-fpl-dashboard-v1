@@ -195,6 +195,19 @@ export function liveTable(rows, matches, { includesGw = false } = {}) {
   return live.map((r, i) => ({ ...r, liveRank: i + 1, move: r.rank - (i + 1) }));
 }
 
+// Chances of taking a cup tie: the aggregate, this week's football still to
+// come, and a whole week's swing for each later leg. `draw` is a replay when
+// this is the last leg.
+export function cupOdds(tie, { legsLeft = 0, sigma = 11 } = {}) {
+  const { a, b, scoreA, scoreB } = tie;
+  if (!a || !b) return null;
+  if (!legsLeft && a.toPlay + a.playing + b.toPlay + b.playing === 0) {
+    return { home: scoreA > scoreB ? 100 : 0, draw: scoreA === scoreB ? 100 : 0, away: scoreB > scoreA ? 100 : 0 };
+  }
+  const side = (live, score) => ({ expected: live.expected + (score - live.points), remainingShare: live.remainingShare + legsLeft });
+  return matchPercents(side(a, scoreA), side(b, scoreB), sigma);
+}
+
 // A cup tie as it stands: this gameweek's live score plus any earlier legs,
 // or `level` -- which, if it stays that way, means a replay next gameweek.
 export function cupTieLive(tie, managers, { legs = {}, liveGw } = {}) {

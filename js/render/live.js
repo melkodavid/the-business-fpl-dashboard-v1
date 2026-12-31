@@ -9,7 +9,8 @@
 // Every match card opens into both line-ups. Styles: css/style.css, .lv-*.
 import { escapeHtml } from "../format.js";
 import { getIdentity } from "../identity.js";
-import { computeLive, liveTable, cupTieLive } from "../lib/liveScoring.js";
+import { computeLive, liveTable, cupTieLive, cupOdds } from "../lib/liveScoring.js";
+import { needsLine } from "../lib/needs.js";
 
 const REFRESH_MS = 60 * 1000;
 // The page's look (css/style.css, .lv-<theme>). A container can ask for another
@@ -110,7 +111,21 @@ function lineupHtml(m, managers, preview) {
     </div>`;
 }
 
-function matchCard({ key, homeId, awayId, home, away, odds = null, cup = null }, managers, myId, preview = false) {
+const firstName = (managers, id) => managers.playerName(id).split(" ")[0] || clean(managers.name(id));
+
+// the week's biggest comeback and collapse, once it's over (league matches)
+function turnaroundHtml(turnaround, homeId, awayId, managers) {
+  if (!turnaround) return "";
+  return [["comeback", "🔁 Comeback of the week", "won after being", "down to"], ["collapse", "💥 Collapse of the week", "lost after being", "up to"]]
+    .map(([key, label, verb, upTo]) => {
+      const t = turnaround[key];
+      if (!t || (t.managerId !== homeId && t.managerId !== awayId)) return "";
+      return `<p class="lv-turn lv-${key}"><b>${label}</b> ${escapeHtml(firstName(managers, t.managerId))} ${verb} ${t.margin} ${key === "comeback" ? "behind" : "ahead"}, with the win chance ${upTo} ${t.chance}%.</p>`;
+    })
+    .join("");
+}
+
+function matchCard({ key, homeId, awayId, home, away, odds = null, cup = null }, managers, myId, preview = false, turnaround = null) {
   const hp = home?.points ?? 0, ap = away?.points ?? 0;
   const homeScore = cup ? cup.scoreA : hp;
   const awayScore = cup ? cup.scoreB : ap;
@@ -119,9 +134,22 @@ function matchCard({ key, homeId, awayId, home, away, odds = null, cup = null },
   const isOpen = open.has(key);
   const anyPlayed = Boolean(home?.started || away?.started);
   const allDone = home && away && !home.toPlay && !home.playing && !away.toPlay && !away.playing;
-  const cupNote = cup && anyPlayed
-    ? `<p class="lv-cupnote">${cup.leaderId ? `${allDone ? "Through" : "Going through"}: <b>${escapeHtml(clean(managers.name(cup.leaderId)))}</b>` : ""}${cup.level ? (allDone ? "<b>Level</b> · it goes to a replay next gameweek" : "Level right now · if it ends level, it's replayed next gameweek") : ""}${cup.replayOf ? ` · replay of the GW${cup.replayOf.gw} tie (${cup.replayOf.score})` : cup.twoLegs ? " · aggregate over both gameweeks" : ""}</p>`
+  // nothing is settled while a later leg is still to be played
+  const legsLeft = cup?.legsLeft ?? 0;
+  const settled = allDone && !legsLeft;
+  const leading = legsLeft ? "Ahead after this leg" : allDone ? "Through" : "Going through";
+  const levelNote = legsLeft ? "<b>Level</b> on aggregate" : allDone ? "<b>Level</b> · it goes to a replay next gameweek" : "Level right now · if it ends level, it's replayed next gameweek";
+  const need = anyPlayed && !allDone ? needsLine(
+    { name: firstName(managers, homeId), score: homeScore, side: home },
+    { name: firstName(managers, awayId), score: awayScore, side: away },
+    cup ? { legsLeft } : null,
+  ) : "";
+  const shown = cup ? cup.odds : odds;
+  const drawLabel = !cup ? "draw" : legsLeft ? "level" : "replay";
+  const cupText = cup && anyPlayed
+    ? `${cup.leaderId && !(legsLeft && !allDone) ? `${leading}: <b>${escapeHtml(clean(managers.name(cup.leaderId)))}</b>` : ""}${cup.level && !(legsLeft && !allDone) ? levelNote : ""}${cup.replayOf ? ` · replay of the GW${cup.replayOf.gw} tie (${cup.replayOf.score})` : cup.twoLegs ? " · aggregate over both gameweeks" : ""}`
     : "";
+  const cupNote = cupText ? `<p class="lv-cupnote">${cupText}</p>` : "";
   return `
     <article class="lv-match${cup ? " is-cup" : ""}${isMine ? " is-you" : ""}${isOpen ? " is-open" : ""}" data-key="${key}">
       <button type="button" class="lv-sum" aria-expanded="${isOpen}">
@@ -132,10 +160,12 @@ function matchCard({ key, homeId, awayId, home, away, odds = null, cup = null },
           ${allDone ? "" : `<small>proj ${home?.projected ?? "–"}–${away?.projected ?? "–"}</small>`}
         </div>
         <div class="lv-side lv-away${lead === "away" ? " lead" : ""}">${managers.clubHtml(awayId, { short: true })}${progressHtml(away)}</div>
-        ${odds && !cup && !allDone ? `<div class="lv-odds" title="${anyPlayed ? "Live" : "Pre-match"} win chance"><i style="width:${odds.home}%"></i><span>${odds.home}%</span><span class="lv-draw">${odds.draw}% draw</span><span>${odds.away}%</span></div>` : ""}
+        ${shown && !(cup ? settled : allDone) ? `<div class="lv-odds" title="${anyPlayed ? "Live" : "Pre-match"} chance of ${cup ? "winning the tie" : "winning"}"><i style="width:${shown.home}%"></i><span>${shown.home}%</span><span class="lv-draw">${shown.draw}% ${drawLabel}</span><span>${shown.away}%</span></div>` : ""}
         <span class="lv-chev" aria-hidden="true">▾</span>
       </button>
+      ${need ? `<p class="lv-need">${escapeHtml(need)}</p>` : ""}
       ${cupNote}
+      ${allDone && !cup && !preview ? turnaroundHtml(turnaround, homeId, awayId, managers) : ""}
       <div class="lv-detail"${isOpen ? "" : " hidden"}>${lineupHtml(home, managers, preview)}${lineupHtml(away, managers, preview)}</div>
     </article>`;
 }
@@ -160,6 +190,8 @@ function tableHtml(rows, managers, myId) {
 // Cup ties being played in this gameweek, or (before kick-off) the next ones.
 // A tie that finished level is replayed the following gameweek, so a replay
 // week shows those ties too (a fresh one-gameweek match, no earlier legs).
+const withOdds = (tie, legsLeft, data) => ({ ...tie, legsLeft, odds: cupOdds(tie, { legsLeft, sigma: data.schedule?.oddsMeta?.sigma }) });
+
 function cupSection(data, live, managers, myId, preview) {
   const rounds = data.cup?.rounds ?? {};
   const entry = Object.entries(rounds).find(([, r]) => (r.gws ?? []).includes(live.gw) && r.draw?.length);
@@ -168,13 +200,14 @@ function cupSection(data, live, managers, myId, preview) {
   let html = "";
   if (entry) {
     const [key, round] = entry;
-    const ties = round.draw.filter((t) => t.managerAId && t.managerBId).map((t) => cupTieLive(t, live.managers, { legs: round.legs ?? {}, liveGw: live.gw }));
+    const legsLeft = round.gws.filter((gw) => gw > live.gw).length;
+    const ties = round.draw.filter((t) => t.managerAId && t.managerBId).map((t) => withOdds(cupTieLive(t, live.managers, { legs: round.legs ?? {}, liveGw: live.gw }), legsLeft, data));
     const legNote = round.gws.length > 1 ? ` · leg ${round.gws.indexOf(live.gw) + 1} of ${round.gws.length}` : "";
     html += `<p class="lv-sub">${ROUND_NAME[key] ?? key} · GW${round.gws.join(" + GW")}${legNote}</p><div class="lv-grid">${ties.map(card).join("")}</div>`;
   }
   if (replays.length) {
     const ties = replays.map(({ round, match }) => ({
-      ...cupTieLive(match, live.managers, { liveGw: live.gw }),
+      ...withOdds(cupTieLive(match, live.managers, { liveGw: live.gw }), 0, data),
       replayOf: { gw: (match.replays?.at(-1)?.gw ?? Math.max(...round.gws)), score: `${match.replays?.at(-1)?.scoreA ?? match.scoreA}-${match.replays?.at(-1)?.scoreB ?? match.scoreB}` },
     }));
     html += `<p class="lv-sub">Replay${ties.length > 1 ? "s" : ""} · ${ROUND_NAME[replays[0].key] ?? replays[0].key} · GW${live.gw}</p><div class="lv-grid">${ties.map(card).join("")}</div>`;
@@ -258,7 +291,7 @@ function draw(root, data, managers, current) {
       ${banner}
       <nav class="lv-jump"><a href="#live" data-jump="lv-league">League</a><a href="#live" data-jump="lv-cup">Cup</a><a href="#live" data-jump="lv-pl"><span class="lv-long">Premier League</span><span class="lv-short">Prem</span></a><a href="#live" data-jump="lv-table">Table</a></nav>
       <section id="lv-league"><h3 class="lv-h3">The league</h3>
-        <div class="lv-grid">${matches.map((m) => matchCard(m, managers, myId, preview)).join("")}</div>
+        <div class="lv-grid">${matches.map((m) => matchCard(m, managers, myId, preview, data.turnarounds?.weeks.find((w) => w.gw === payload.gw))).join("")}</div>
       </section>
       <section id="lv-cup"><h3 class="lv-h3">🏆 The Grassroots Cup</h3>${cupSection(data, live, managers, myId, preview)}</section>
       <section id="lv-pl"><h3 class="lv-h3">Premier League</h3>${plSection(payload, myId)}</section>

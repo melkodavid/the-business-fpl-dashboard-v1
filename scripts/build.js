@@ -46,6 +46,8 @@ import { computeTeamOfWeek } from "./stats/teamOfWeek.js";
 import { computeGotAway } from "./stats/gotAway.js";
 import { loadProjections } from "./archive/projections.js";
 import { computeSeasonOdds } from "./stats/seasonOdds.js";
+import { computeTurnarounds } from "./stats/turnarounds.js";
+import { loadRecordings } from "./archive/recordings.js";
 import { buildNarrativeLayer } from "./narrative/index.js";
 import { writeRecapArchive } from "./narrative/archive.js";
 
@@ -289,6 +291,10 @@ async function main() {
       fetchLiveLog: (gw) => fetchLiveLog(predictionsEndpoint, gw),
     });
   }
+
+  // after the archive, so this build's newest match recordings are included
+  const recordings = MOCK ? new Map() : loadRecordings(join(DATA_DIR, "archive", seasonFolder(currentSeasonLabel)), raw.events, projections);
+  writeData("turnarounds.json", computeTurnarounds(context, recordings));
 
   const loreRaw = readJson(join(ROOT, "data", "league-lore.json"));
   const templates = readJson(join(__dirname, "narrative", "templates.json"));

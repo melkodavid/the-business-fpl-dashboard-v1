@@ -3690,3 +3690,10 @@ section[id^="lv-"] { scroll-margin-top: 8rem; }
   .so-table td:not(:first-child), .so-table th:not(:first-child) { text-align: right; }
   .so-who { max-width: 126px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; display: block; }
 }
+
+/* ---- Live: what the manager behind needs, and the week's turnarounds ---- */
+.lv-need, .lv-turn { margin: 0; padding: 7px 14px 9px; font-size: 0.8rem; line-height: 1.45; border-top: 1px solid rgba(255,255,255,0.08); }
+.lv-need { color: var(--text); }
+.lv-turn b { display: block; font: 800 0.62rem "Archivo", sans-serif; letter-spacing: 0.14em; text-transform: uppercase; }
+.lv-comeback b { color: var(--lime); }
+.lv-collapse b { color: #ff7a7a; }
