@@ -1,0 +1,17 @@
+{
+  "_comment": "Lines printed on share cards -- edit freely. {w} = who's ahead or won, {l} = who's behind or lost, {name} = the manager, {score} and {margin} = the numbers.",
+  "win": ["{w} did what needed doing.", "Three points to {w}. {l} has some thinking to do.", "{l} turned up. That's about it."],
+  "narrow": ["{margin} in it. {l} will be thinking about this all week.", "{w} got away with one.", "Somewhere, {l} is recounting the bonus points."],
+  "rout": ["{w} won by {margin}. Someone check on {l}.", "Not a match. A {margin}-point lesson.", "{l} has asked for this one not to be mentioned."],
+  "draw": ["A point each and nobody's happy.", "All that football and we learned nothing.", "Dead level. Run it back."],
+  "live": ["Still going. Don't message {l} yet.", "{w} is in front and already unbearable.", "Nothing's decided. Nerves are."],
+  "liveLevel": ["Dead level and still going.", "Next point wins the group chat.", "Nobody breathe."],
+  "trade": ["Both sides think they won this one.", "A deal was done. Friendships may not survive.", "Time will tell who got robbed."],
+  "tradeLopsided": ["{w} is winning this trade by {margin}. {l} would like it back.", "{margin} points in {w}'s favour. Call the commissioner.", "{l} did the deal. {w} did the business."],
+  "topScore": ["{score} points. {name} would like you all to know.", "Top of the week. Frame it, {name}.", "{name} put up {score}. Show-off."],
+  "mark": ["{score} points. {name} was technically there.", "{name} scored {score}. The bar was on the floor.", "A brave effort from {name}. Well, an effort."],
+  "bench": ["{score} points on the bench. Selection masterclass, {name}.", "{name}'s best players had a lovely rest.", "The bench scored {score}. Promote the bench."],
+  "comeback": ["{name} was dead and buried. Apparently not.", "Never write off {name}. Or do, it's funnier.", "From {margin} behind. Disgusting scenes."],
+  "collapse": ["{name} had it won. Had.", "{margin} points up and still lost. Art.", "{name} would like to talk about anything else."],
+  "fiftyNine": ["59 minutes. Not 60. Never 60.", "{name} was one minute from glory.", "The cruellest number in football."]
+}
