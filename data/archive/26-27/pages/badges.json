@@ -1,0 +1,101 @@
+{
+  "throughGw": 18,
+  "managers": {
+    "1377": {
+      "giantKiller": [],
+      "robbed": [
+        {
+          "gw": 10,
+          "opponentId": 1857,
+          "score": 50,
+          "oppScore": 52
+        }
+      ]
+    },
+    "1425": {
+      "giantKiller": [],
+      "robbed": [
+        {
+          "gw": 8,
+          "opponentId": 10210,
+          "score": 45,
+          "oppScore": 48
+        }
+      ]
+    },
+    "1471": {
+      "giantKiller": [],
+      "robbed": [
+        {
+          "gw": 1,
+          "opponentId": 1425,
+          "score": 51,
+          "oppScore": 68
+        },
+        {
+          "gw": 15,
+          "opponentId": 1377,
+          "score": 55,
+          "oppScore": 67
+        }
+      ]
+    },
+    "1501": {
+      "giantKiller": [],
+      "robbed": [
+        {
+          "gw": 4,
+          "opponentId": 1425,
+          "score": 55,
+          "oppScore": 68
+        }
+      ]
+    },
+    "1530": {
+      "giantKiller": [],
+      "robbed": []
+    },
+    "1857": {
+      "giantKiller": [],
+      "robbed": []
+    },
+    "1947": {
+      "giantKiller": [],
+      "robbed": []
+    },
+    "10210": {
+      "giantKiller": [],
+      "robbed": []
+    },
+    "10375": {
+      "giantKiller": [],
+      "robbed": []
+    },
+    "26227": {
+      "giantKiller": [],
+      "robbed": []
+    },
+    "29975": {
+      "giantKiller": [
+        {
+          "gw": 11,
+          "opponentId": 1471,
+          "score": 51,
+          "oppScore": 38
+        }
+      ],
+      "robbed": []
+    },
+    "99786": {
+      "giantKiller": [],
+      "robbed": [
+        {
+          "gw": 7,
+          "opponentId": 26227,
+          "score": 46,
+          "oppScore": 56
+        }
+      ]
+    }
+  }
+}

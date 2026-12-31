@@ -1,0 +1,4685 @@
+{
+  "throughGw": 18,
+  "rows": [
+    {
+      "managerId": 1471,
+      "elementId": 112,
+      "name": "Van Hecke",
+      "pos": "DEF",
+      "team": "Spurs",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 84,
+      "bestWeek": {
+        "gw": 9,
+        "points": 15
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 26227,
+      "elementId": 127,
+      "name": "Gomez",
+      "pos": "MID",
+      "team": "Brighton",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 78,
+      "bestWeek": {
+        "gw": 16,
+        "points": 16
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 1425,
+      "elementId": 95,
+      "name": "O.Dango",
+      "pos": "MID",
+      "team": "Brentford",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 65,
+      "bestWeek": {
+        "gw": 12,
+        "points": 14
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 99786,
+      "elementId": 113,
+      "name": "F.Kadıoğlu",
+      "pos": "DEF",
+      "team": "Brighton",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 64,
+      "bestWeek": {
+        "gw": 13,
+        "points": 10
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 1857,
+      "elementId": 87,
+      "name": "Ajer",
+      "pos": "DEF",
+      "team": "Brentford",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 64,
+      "bestWeek": {
+        "gw": 12,
+        "points": 14
+      },
+      "ownerId": 10210
+    },
+    {
+      "managerId": 1857,
+      "elementId": 129,
+      "name": "Ayari",
+      "pos": "MID",
+      "team": "Brighton",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 62,
+      "bestWeek": {
+        "gw": 7,
+        "points": 13
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 599,
+      "name": "Elvedi",
+      "pos": "DEF",
+      "team": "Leeds",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 62,
+      "bestWeek": {
+        "gw": 18,
+        "points": 14
+      },
+      "ownerId": 1471
+    },
+    {
+      "managerId": 1425,
+      "elementId": 159,
+      "name": "Caicedo",
+      "pos": "MID",
+      "team": "Chelsea",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 60,
+      "bestWeek": {
+        "gw": 14,
+        "points": 16
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 1530,
+      "elementId": 114,
+      "name": "Boscagli",
+      "pos": "DEF",
+      "team": "Brighton",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 58,
+      "bestWeek": {
+        "gw": 7,
+        "points": 10
+      },
+      "ownerId": 1425
+    },
+    {
+      "managerId": 29975,
+      "elementId": 43,
+      "name": "Tielemans",
+      "pos": "MID",
+      "team": "Man Utd",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 57,
+      "bestWeek": {
+        "gw": 17,
+        "points": 9
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 211,
+      "name": "Yeremy",
+      "pos": "MID",
+      "team": "Crystal Palace",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 57,
+      "bestWeek": {
+        "gw": 11,
+        "points": 12
+      },
+      "ownerId": 1425
+    },
+    {
+      "managerId": 10375,
+      "elementId": 502,
+      "name": "Robertson",
+      "pos": "DEF",
+      "team": "Spurs",
+      "droppedGw": 3,
+      "weeks": 15,
+      "points": 56,
+      "bestWeek": {
+        "gw": 12,
+        "points": 11
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 113,
+      "name": "F.Kadıoğlu",
+      "pos": "DEF",
+      "team": "Brighton",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 56,
+      "bestWeek": {
+        "gw": 13,
+        "points": 10
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 1501,
+      "elementId": 515,
+      "name": "Maddison",
+      "pos": "MID",
+      "team": "Spurs",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 54,
+      "bestWeek": {
+        "gw": 12,
+        "points": 16
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 1377,
+      "elementId": 400,
+      "name": "Doku",
+      "pos": "MID",
+      "team": "Man City",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 53,
+      "bestWeek": {
+        "gw": 6,
+        "points": 12
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 1501,
+      "elementId": 70,
+      "name": "Kluivert",
+      "pos": "MID",
+      "team": "Bournemouth",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 53,
+      "bestWeek": {
+        "gw": 18,
+        "points": 14
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 1857,
+      "elementId": 159,
+      "name": "Caicedo",
+      "pos": "MID",
+      "team": "Chelsea",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 53,
+      "bestWeek": {
+        "gw": 14,
+        "points": 16
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 1857,
+      "elementId": 483,
+      "name": "Ndoye",
+      "pos": "MID",
+      "team": "Nott'm Forest",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 52,
+      "bestWeek": {
+        "gw": 15,
+        "points": 13
+      },
+      "ownerId": 26227
+    },
+    {
+      "managerId": 1947,
+      "elementId": 70,
+      "name": "Kluivert",
+      "pos": "MID",
+      "team": "Bournemouth",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 52,
+      "bestWeek": {
+        "gw": 18,
+        "points": 14
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 10375,
+      "elementId": 233,
+      "name": "Mykolenko",
+      "pos": "DEF",
+      "team": "Everton",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 51,
+      "bestWeek": {
+        "gw": 4,
+        "points": 11
+      },
+      "ownerId": 10210
+    },
+    {
+      "managerId": 10375,
+      "elementId": 372,
+      "name": "Mac Allister",
+      "pos": "MID",
+      "team": "Liverpool",
+      "droppedGw": 3,
+      "weeks": 14,
+      "points": 51,
+      "bestWeek": {
+        "gw": 10,
+        "points": 9
+      },
+      "ownerId": 10210
+    },
+    {
+      "managerId": 10375,
+      "elementId": 43,
+      "name": "Tielemans",
+      "pos": "MID",
+      "team": "Man Utd",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 51,
+      "bestWeek": {
+        "gw": 17,
+        "points": 9
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1947,
+      "elementId": 512,
+      "name": "Kudus",
+      "pos": "MID",
+      "team": "Spurs",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 50,
+      "bestWeek": {
+        "gw": 14,
+        "points": 10
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 26227,
+      "elementId": 586,
+      "name": "Mendy",
+      "pos": "DEF",
+      "team": "Hull City",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 49,
+      "bestWeek": {
+        "gw": 3,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 210,
+      "name": "Wharton",
+      "pos": "MID",
+      "team": "Crystal Palace",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 48,
+      "bestWeek": {
+        "gw": 12,
+        "points": 10
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 99786,
+      "elementId": 279,
+      "name": "Ajayi",
+      "pos": "DEF",
+      "team": "Hull City",
+      "droppedGw": 7,
+      "weeks": 12,
+      "points": 48,
+      "bestWeek": {
+        "gw": 15,
+        "points": 9
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 26227,
+      "elementId": 457,
+      "name": "J.Murphy",
+      "pos": "MID",
+      "team": "Newcastle",
+      "droppedGw": 7,
+      "weeks": 12,
+      "points": 48,
+      "bestWeek": {
+        "gw": 15,
+        "points": 11
+      },
+      "ownerId": 99786
+    },
+    {
+      "managerId": 1425,
+      "elementId": 271,
+      "name": "Muniz",
+      "pos": "FWD",
+      "team": "Fulham",
+      "droppedGw": 1,
+      "weeks": 18,
+      "points": 47,
+      "bestWeek": {
+        "gw": 13,
+        "points": 9
+      },
+      "ownerId": 1471
+    },
+    {
+      "managerId": 1425,
+      "elementId": 45,
+      "name": "McGinn",
+      "pos": "MID",
+      "team": "Aston Villa",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 47,
+      "bestWeek": {
+        "gw": 18,
+        "points": 14
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 533,
+      "name": "Mukiele",
+      "pos": "DEF",
+      "team": "Sunderland",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 47,
+      "bestWeek": {
+        "gw": 10,
+        "points": 9
+      },
+      "ownerId": 26227
+    },
+    {
+      "managerId": 1425,
+      "elementId": 502,
+      "name": "Robertson",
+      "pos": "DEF",
+      "team": "Spurs",
+      "droppedGw": 5,
+      "weeks": 12,
+      "points": 46,
+      "bestWeek": {
+        "gw": 12,
+        "points": 11
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 277,
+      "name": "Egan",
+      "pos": "DEF",
+      "team": "Hull City",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 45,
+      "bestWeek": {
+        "gw": 14,
+        "points": 8
+      },
+      "ownerId": 1501
+    },
+    {
+      "managerId": 1530,
+      "elementId": 105,
+      "name": "Anthony",
+      "pos": "MID",
+      "team": "Brentford",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 45,
+      "bestWeek": {
+        "gw": 11,
+        "points": 10
+      },
+      "ownerId": 99786
+    },
+    {
+      "managerId": 1530,
+      "elementId": 553,
+      "name": "Isidor",
+      "pos": "FWD",
+      "team": "Sunderland",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 44,
+      "bestWeek": {
+        "gw": 2,
+        "points": 8
+      },
+      "ownerId": 1377
+    },
+    {
+      "managerId": 10375,
+      "elementId": 110,
+      "name": "Rushworth",
+      "pos": "GKP",
+      "team": "Coventry City",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 44,
+      "bestWeek": {
+        "gw": 5,
+        "points": 11
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 1425,
+      "elementId": 210,
+      "name": "Wharton",
+      "pos": "MID",
+      "team": "Crystal Palace",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 44,
+      "bestWeek": {
+        "gw": 12,
+        "points": 10
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 268,
+      "name": "King",
+      "pos": "MID",
+      "team": "Fulham",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 43,
+      "bestWeek": {
+        "gw": 3,
+        "points": 10
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 202,
+      "name": "Richards",
+      "pos": "DEF",
+      "team": "Crystal Palace",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 43,
+      "bestWeek": {
+        "gw": 5,
+        "points": 8
+      },
+      "ownerId": 1947
+    },
+    {
+      "managerId": 1501,
+      "elementId": 173,
+      "name": "Thomas",
+      "pos": "DEF",
+      "team": "Coventry City",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 43,
+      "bestWeek": {
+        "gw": 5,
+        "points": 9
+      },
+      "ownerId": 1857
+    },
+    {
+      "managerId": 1471,
+      "elementId": 149,
+      "name": "Colwill",
+      "pos": "DEF",
+      "team": "Chelsea",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 43,
+      "bestWeek": {
+        "gw": 13,
+        "points": 8
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 26227,
+      "elementId": 331,
+      "name": "Gudmundsson",
+      "pos": "DEF",
+      "team": "Leeds",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 43,
+      "bestWeek": {
+        "gw": 12,
+        "points": 11
+      },
+      "ownerId": 99786
+    },
+    {
+      "managerId": 1857,
+      "elementId": 455,
+      "name": "Tonali",
+      "pos": "MID",
+      "team": "Spurs",
+      "droppedGw": 1,
+      "weeks": 16,
+      "points": 42,
+      "bestWeek": {
+        "gw": 6,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10210,
+      "elementId": 116,
+      "name": "Dunk",
+      "pos": "DEF",
+      "team": "Brighton",
+      "droppedGw": 1,
+      "weeks": 18,
+      "points": 42,
+      "bestWeek": {
+        "gw": 4,
+        "points": 12
+      },
+      "ownerId": 1501
+    },
+    {
+      "managerId": 10210,
+      "elementId": 377,
+      "name": "Munoz",
+      "pos": "MID",
+      "team": "Liverpool",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 42,
+      "bestWeek": {
+        "gw": 7,
+        "points": 9
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1947,
+      "elementId": 43,
+      "name": "Tielemans",
+      "pos": "MID",
+      "team": "Man Utd",
+      "droppedGw": 7,
+      "weeks": 12,
+      "points": 42,
+      "bestWeek": {
+        "gw": 17,
+        "points": 9
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1471,
+      "elementId": 279,
+      "name": "Ajayi",
+      "pos": "DEF",
+      "team": "Hull City",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 42,
+      "bestWeek": {
+        "gw": 15,
+        "points": 9
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 29975,
+      "elementId": 534,
+      "name": "Hume",
+      "pos": "DEF",
+      "team": "Sunderland",
+      "droppedGw": 4,
+      "weeks": 11,
+      "points": 41,
+      "bestWeek": {
+        "gw": 14,
+        "points": 14
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 29975,
+      "elementId": 591,
+      "name": "Enciso",
+      "pos": "MID",
+      "team": "Ipswich Town",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 41,
+      "bestWeek": {
+        "gw": 8,
+        "points": 10
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 515,
+      "name": "Maddison",
+      "pos": "MID",
+      "team": "Spurs",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 41,
+      "bestWeek": {
+        "gw": 12,
+        "points": 16
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 1530,
+      "elementId": 45,
+      "name": "McGinn",
+      "pos": "MID",
+      "team": "Aston Villa",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 41,
+      "bestWeek": {
+        "gw": 18,
+        "points": 14
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 99786,
+      "elementId": 95,
+      "name": "O.Dango",
+      "pos": "MID",
+      "team": "Brentford",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 41,
+      "bestWeek": {
+        "gw": 12,
+        "points": 14
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 29975,
+      "elementId": 41,
+      "name": "Buendía",
+      "pos": "MID",
+      "team": "Aston Villa",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 40,
+      "bestWeek": {
+        "gw": 5,
+        "points": 12
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 99786,
+      "elementId": 483,
+      "name": "Ndoye",
+      "pos": "MID",
+      "team": "Nott'm Forest",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 40,
+      "bestWeek": {
+        "gw": 15,
+        "points": 13
+      },
+      "ownerId": 26227
+    },
+    {
+      "managerId": 10375,
+      "elementId": 567,
+      "name": "Schlager",
+      "pos": "MID",
+      "team": "Nott'm Forest",
+      "droppedGw": 7,
+      "weeks": 12,
+      "points": 40,
+      "bestWeek": {
+        "gw": 10,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 10,
+      "name": "White",
+      "pos": "DEF",
+      "team": "Arsenal",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 39,
+      "bestWeek": {
+        "gw": 8,
+        "points": 10
+      },
+      "ownerId": 99786
+    },
+    {
+      "managerId": 10375,
+      "elementId": 85,
+      "name": "Van den Berg",
+      "pos": "DEF",
+      "team": "Brentford",
+      "droppedGw": 8,
+      "weeks": 9,
+      "points": 39,
+      "bestWeek": {
+        "gw": 9,
+        "points": 10
+      },
+      "ownerId": 26227
+    },
+    {
+      "managerId": 1501,
+      "elementId": 36,
+      "name": "Maatsen",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 2,
+      "weeks": 16,
+      "points": 38,
+      "bestWeek": {
+        "gw": 15,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 29975,
+      "elementId": 526,
+      "name": "Solanke",
+      "pos": "FWD",
+      "team": "Spurs",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 38,
+      "bestWeek": {
+        "gw": 6,
+        "points": 7
+      },
+      "ownerId": 1857
+    },
+    {
+      "managerId": 1857,
+      "elementId": 405,
+      "name": "N.Gonzalez",
+      "pos": "MID",
+      "team": "Newcastle",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 38,
+      "bestWeek": {
+        "gw": 6,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 254,
+      "name": "Robinson",
+      "pos": "DEF",
+      "team": "Fulham",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 38,
+      "bestWeek": {
+        "gw": 7,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 114,
+      "name": "Boscagli",
+      "pos": "DEF",
+      "team": "Brighton",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 38,
+      "bestWeek": {
+        "gw": 16,
+        "points": 9
+      },
+      "ownerId": 1425
+    },
+    {
+      "managerId": 1530,
+      "elementId": 204,
+      "name": "Mitchell",
+      "pos": "DEF",
+      "team": "Crystal Palace",
+      "droppedGw": 2,
+      "weeks": 16,
+      "points": 36,
+      "bestWeek": {
+        "gw": 3,
+        "points": 15
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 123,
+      "name": "Hinshelwood",
+      "pos": "MID",
+      "team": "Brighton",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 36,
+      "bestWeek": {
+        "gw": 17,
+        "points": 16
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 1947,
+      "elementId": 36,
+      "name": "Maatsen",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 36,
+      "bestWeek": {
+        "gw": 15,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 34,
+      "name": "Pau",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 36,
+      "bestWeek": {
+        "gw": 16,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 534,
+      "name": "Hume",
+      "pos": "DEF",
+      "team": "Sunderland",
+      "droppedGw": 13,
+      "weeks": 6,
+      "points": 36,
+      "bestWeek": {
+        "gw": 14,
+        "points": 14
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 26227,
+      "elementId": 232,
+      "name": "O'Brien",
+      "pos": "DEF",
+      "team": "Everton",
+      "droppedGw": 2,
+      "weeks": 16,
+      "points": 35,
+      "bestWeek": {
+        "gw": 13,
+        "points": 10
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 244,
+      "name": "Armstrong",
+      "pos": "MID",
+      "team": "Everton",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 35,
+      "bestWeek": {
+        "gw": 16,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1947,
+      "elementId": 418,
+      "name": "Maguire",
+      "pos": "DEF",
+      "team": "Man Utd",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 35,
+      "bestWeek": {
+        "gw": 18,
+        "points": 10
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 1530,
+      "elementId": 14,
+      "name": "Eze",
+      "pos": "MID",
+      "team": "Arsenal",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 35,
+      "bestWeek": {
+        "gw": 11,
+        "points": 10
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 99786,
+      "elementId": 415,
+      "name": "Dorgu",
+      "pos": "MID",
+      "team": "Man Utd",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 34,
+      "bestWeek": {
+        "gw": 10,
+        "points": 11
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 525,
+      "name": "Fernandes",
+      "pos": "MID",
+      "team": "Spurs",
+      "droppedGw": 5,
+      "weeks": 12,
+      "points": 34,
+      "bestWeek": {
+        "gw": 8,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10210,
+      "elementId": 153,
+      "name": "Disasi",
+      "pos": "DEF",
+      "team": "Crystal Palace",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 34,
+      "bestWeek": {
+        "gw": 17,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 161,
+      "name": "Lavia",
+      "pos": "MID",
+      "team": "Chelsea",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 34,
+      "bestWeek": {
+        "gw": 9,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 586,
+      "name": "Mendy",
+      "pos": "DEF",
+      "team": "Hull City",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 34,
+      "bestWeek": {
+        "gw": 14,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 429,
+      "name": "Rashford",
+      "pos": "MID",
+      "team": "Man Utd",
+      "droppedGw": 7,
+      "weeks": 12,
+      "points": 33,
+      "bestWeek": {
+        "gw": 18,
+        "points": 14
+      },
+      "ownerId": 1857
+    },
+    {
+      "managerId": 99786,
+      "elementId": 503,
+      "name": "Van de Ven",
+      "pos": "DEF",
+      "team": "Spurs",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 33,
+      "bestWeek": {
+        "gw": 9,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 423,
+      "name": "Shaw",
+      "pos": "DEF",
+      "team": "Man Utd",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 32,
+      "bestWeek": {
+        "gw": 13,
+        "points": 7
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 29975,
+      "elementId": 553,
+      "name": "Isidor",
+      "pos": "FWD",
+      "team": "Sunderland",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 32,
+      "bestWeek": {
+        "gw": 13,
+        "points": 8
+      },
+      "ownerId": 1377
+    },
+    {
+      "managerId": 29975,
+      "elementId": 277,
+      "name": "Egan",
+      "pos": "DEF",
+      "team": "Hull City",
+      "droppedGw": 6,
+      "weeks": 12,
+      "points": 32,
+      "bestWeek": {
+        "gw": 14,
+        "points": 8
+      },
+      "ownerId": 1501
+    },
+    {
+      "managerId": 26227,
+      "elementId": 336,
+      "name": "Okafor",
+      "pos": "MID",
+      "team": "Leeds",
+      "droppedGw": 6,
+      "weeks": 12,
+      "points": 32,
+      "bestWeek": {
+        "gw": 11,
+        "points": 15
+      },
+      "ownerId": 1501
+    },
+    {
+      "managerId": 10375,
+      "elementId": 358,
+      "name": "Kerkez",
+      "pos": "DEF",
+      "team": "Liverpool",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 32,
+      "bestWeek": {
+        "gw": 15,
+        "points": 7
+      },
+      "ownerId": 1377
+    },
+    {
+      "managerId": 1471,
+      "elementId": 34,
+      "name": "Pau",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 32,
+      "bestWeek": {
+        "gw": 16,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 369,
+      "name": "Ngumoha",
+      "pos": "MID",
+      "team": "Liverpool",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 31,
+      "bestWeek": {
+        "gw": 11,
+        "points": 13
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 474,
+      "name": "Jair Cunha",
+      "pos": "DEF",
+      "team": "Nott'm Forest",
+      "droppedGw": 7,
+      "weeks": 12,
+      "points": 31,
+      "bestWeek": {
+        "gw": 10,
+        "points": 9
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 459,
+      "name": "L.Miley",
+      "pos": "MID",
+      "team": "Newcastle",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 30,
+      "bestWeek": {
+        "gw": 5,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 483,
+      "name": "Ndoye",
+      "pos": "MID",
+      "team": "Nott'm Forest",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 30,
+      "bestWeek": {
+        "gw": 15,
+        "points": 13
+      },
+      "ownerId": 26227
+    },
+    {
+      "managerId": 10375,
+      "elementId": 149,
+      "name": "Colwill",
+      "pos": "DEF",
+      "team": "Chelsea",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 30,
+      "bestWeek": {
+        "gw": 13,
+        "points": 8
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 26227,
+      "elementId": 211,
+      "name": "Yeremy",
+      "pos": "MID",
+      "team": "Crystal Palace",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 29,
+      "bestWeek": {
+        "gw": 14,
+        "points": 12
+      },
+      "ownerId": 1425
+    },
+    {
+      "managerId": 10375,
+      "elementId": 32,
+      "name": "Cash",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 28,
+      "bestWeek": {
+        "gw": 7,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 631,
+      "name": "Mbaye",
+      "pos": "MID",
+      "team": "Aston Villa",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 28,
+      "bestWeek": {
+        "gw": 14,
+        "points": 10
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 260,
+      "name": "Wilson",
+      "pos": "MID",
+      "team": "Leeds",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 28,
+      "bestWeek": {
+        "gw": 16,
+        "points": 6
+      },
+      "ownerId": 1425
+    },
+    {
+      "managerId": 10375,
+      "elementId": 499,
+      "name": "Pedro Porro",
+      "pos": "DEF",
+      "team": "Spurs",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 28,
+      "bestWeek": {
+        "gw": 11,
+        "points": 11
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 1377,
+      "elementId": 418,
+      "name": "Maguire",
+      "pos": "DEF",
+      "team": "Man Utd",
+      "droppedGw": 7,
+      "weeks": 12,
+      "points": 28,
+      "bestWeek": {
+        "gw": 18,
+        "points": 10
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 1471,
+      "elementId": 553,
+      "name": "Isidor",
+      "pos": "FWD",
+      "team": "Sunderland",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 28,
+      "bestWeek": {
+        "gw": 13,
+        "points": 8
+      },
+      "ownerId": 1377
+    },
+    {
+      "managerId": 1857,
+      "elementId": 432,
+      "name": "Mainoo",
+      "pos": "MID",
+      "team": "Man Utd",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 28,
+      "bestWeek": {
+        "gw": 13,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 99786,
+      "elementId": 214,
+      "name": "Kamada",
+      "pos": "MID",
+      "team": "Crystal Palace",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 28,
+      "bestWeek": {
+        "gw": 17,
+        "points": 7
+      },
+      "ownerId": 10210
+    },
+    {
+      "managerId": 26227,
+      "elementId": 5,
+      "name": "J.Timber",
+      "pos": "DEF",
+      "team": "Arsenal",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 27,
+      "bestWeek": {
+        "gw": 10,
+        "points": 6
+      },
+      "ownerId": 99786
+    },
+    {
+      "managerId": 29975,
+      "elementId": 96,
+      "name": "Damsgaard",
+      "pos": "MID",
+      "team": "Brentford",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 27,
+      "bestWeek": {
+        "gw": 17,
+        "points": 5
+      },
+      "ownerId": 1425
+    },
+    {
+      "managerId": 1425,
+      "elementId": 501,
+      "name": "Danso",
+      "pos": "DEF",
+      "team": "Sunderland",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 27,
+      "bestWeek": {
+        "gw": 16,
+        "points": 9
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 536,
+      "name": "Reinildo",
+      "pos": "DEF",
+      "team": "Sunderland",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 27,
+      "bestWeek": {
+        "gw": 14,
+        "points": 8
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 99786,
+      "elementId": 581,
+      "name": "Diomande",
+      "pos": "DEF",
+      "team": "Nott'm Forest",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 26,
+      "bestWeek": {
+        "gw": 14,
+        "points": 7
+      },
+      "ownerId": 1857
+    },
+    {
+      "managerId": 1857,
+      "elementId": 203,
+      "name": "Canvot",
+      "pos": "DEF",
+      "team": "Crystal Palace",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 26,
+      "bestWeek": {
+        "gw": 5,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 99786,
+      "elementId": 14,
+      "name": "Eze",
+      "pos": "MID",
+      "team": "Arsenal",
+      "droppedGw": 10,
+      "weeks": 7,
+      "points": 26,
+      "bestWeek": {
+        "gw": 11,
+        "points": 10
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 586,
+      "name": "Mendy",
+      "pos": "DEF",
+      "team": "Hull City",
+      "droppedGw": 13,
+      "weeks": 6,
+      "points": 26,
+      "bestWeek": {
+        "gw": 14,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10210,
+      "elementId": 514,
+      "name": "Tel",
+      "pos": "MID",
+      "team": "Spurs",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 25,
+      "bestWeek": {
+        "gw": 8,
+        "points": 11
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 37,
+      "name": "Lindelöf",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 25,
+      "bestWeek": {
+        "gw": 7,
+        "points": 9
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 282,
+      "name": "Giles",
+      "pos": "DEF",
+      "team": "Hull City",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 25,
+      "bestWeek": {
+        "gw": 15,
+        "points": 10
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 29975,
+      "elementId": 649,
+      "name": "Fernandez-Pardo",
+      "pos": "FWD",
+      "team": "Newcastle",
+      "droppedGw": 13,
+      "weeks": 6,
+      "points": 25,
+      "bestWeek": {
+        "gw": 15,
+        "points": 13
+      },
+      "ownerId": 1501
+    },
+    {
+      "managerId": 29975,
+      "elementId": 45,
+      "name": "McGinn",
+      "pos": "MID",
+      "team": "Aston Villa",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 25,
+      "bestWeek": {
+        "gw": 18,
+        "points": 14
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 9,
+      "name": "Hincapie",
+      "pos": "DEF",
+      "team": "Arsenal",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 24,
+      "bestWeek": {
+        "gw": 18,
+        "points": 8
+      },
+      "ownerId": 1425
+    },
+    {
+      "managerId": 26227,
+      "elementId": 533,
+      "name": "Mukiele",
+      "pos": "DEF",
+      "team": "Sunderland",
+      "droppedGw": 4,
+      "weeks": 8,
+      "points": 24,
+      "bestWeek": {
+        "gw": 10,
+        "points": 9
+      },
+      "ownerId": 26227
+    },
+    {
+      "managerId": 1857,
+      "elementId": 173,
+      "name": "Thomas",
+      "pos": "DEF",
+      "team": "Coventry City",
+      "droppedGw": 5,
+      "weeks": 8,
+      "points": 24,
+      "bestWeek": {
+        "gw": 5,
+        "points": 9
+      },
+      "ownerId": 1857
+    },
+    {
+      "managerId": 10375,
+      "elementId": 448,
+      "name": "Burn",
+      "pos": "DEF",
+      "team": "Newcastle",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 24,
+      "bestWeek": {
+        "gw": 15,
+        "points": 7
+      },
+      "ownerId": 1471
+    },
+    {
+      "managerId": 10375,
+      "elementId": 422,
+      "name": "Mazraoui",
+      "pos": "DEF",
+      "team": "Man Utd",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 23,
+      "bestWeek": {
+        "gw": 17,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 200,
+      "name": "Lacroix",
+      "pos": "DEF",
+      "team": "Chelsea",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 23,
+      "bestWeek": {
+        "gw": 7,
+        "points": 6
+      },
+      "ownerId": 1377
+    },
+    {
+      "managerId": 1857,
+      "elementId": 254,
+      "name": "Robinson",
+      "pos": "DEF",
+      "team": "Fulham",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 23,
+      "bestWeek": {
+        "gw": 8,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 592,
+      "name": "Ouattara",
+      "pos": "DEF",
+      "team": "Ipswich Town",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 23,
+      "bestWeek": {
+        "gw": 17,
+        "points": 11
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 474,
+      "name": "Jair Cunha",
+      "pos": "DEF",
+      "team": "Nott'm Forest",
+      "droppedGw": 10,
+      "weeks": 7,
+      "points": 23,
+      "bestWeek": {
+        "gw": 10,
+        "points": 9
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 153,
+      "name": "Disasi",
+      "pos": "DEF",
+      "team": "Crystal Palace",
+      "droppedGw": 13,
+      "weeks": 6,
+      "points": 23,
+      "bestWeek": {
+        "gw": 17,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 123,
+      "name": "Hinshelwood",
+      "pos": "MID",
+      "team": "Brighton",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 23,
+      "bestWeek": {
+        "gw": 17,
+        "points": 16
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 1857,
+      "elementId": 328,
+      "name": "Struijk",
+      "pos": "DEF",
+      "team": "Brighton",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 23,
+      "bestWeek": {
+        "gw": 14,
+        "points": 6
+      },
+      "ownerId": 1471
+    },
+    {
+      "managerId": 1857,
+      "elementId": 36,
+      "name": "Maatsen",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 23,
+      "bestWeek": {
+        "gw": 15,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 209,
+      "name": "Johnson",
+      "pos": "MID",
+      "team": "Everton",
+      "droppedGw": 1,
+      "weeks": 18,
+      "points": 22,
+      "bestWeek": {
+        "gw": 4,
+        "points": 3
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1471,
+      "elementId": 471,
+      "name": "Milenković",
+      "pos": "DEF",
+      "team": "Nott'm Forest",
+      "droppedGw": 2,
+      "weeks": 15,
+      "points": 22,
+      "bestWeek": {
+        "gw": 3,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 570,
+      "name": "Palacios",
+      "pos": "MID",
+      "team": "Fulham",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 22,
+      "bestWeek": {
+        "gw": 3,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10210,
+      "elementId": 242,
+      "name": "George",
+      "pos": "MID",
+      "team": "Everton",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 22,
+      "bestWeek": {
+        "gw": 9,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10210,
+      "elementId": 506,
+      "name": "Udogie",
+      "pos": "DEF",
+      "team": "Spurs",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 22,
+      "bestWeek": {
+        "gw": 17,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1947,
+      "elementId": 486,
+      "name": "McAtee",
+      "pos": "MID",
+      "team": "Nott'm Forest",
+      "droppedGw": 7,
+      "weeks": 12,
+      "points": 22,
+      "bestWeek": {
+        "gw": 8,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 640,
+      "name": "Affengruber",
+      "pos": "DEF",
+      "team": "Fulham",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 22,
+      "bestWeek": {
+        "gw": 11,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 157,
+      "name": "Estêvão",
+      "pos": "MID",
+      "team": "Chelsea",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 22,
+      "bestWeek": {
+        "gw": 13,
+        "points": 9
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 99786,
+      "elementId": 161,
+      "name": "Lavia",
+      "pos": "MID",
+      "team": "Chelsea",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 22,
+      "bestWeek": {
+        "gw": 18,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 214,
+      "name": "Kamada",
+      "pos": "MID",
+      "team": "Crystal Palace",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 22,
+      "bestWeek": {
+        "gw": 17,
+        "points": 7
+      },
+      "ownerId": 10210
+    },
+    {
+      "managerId": 1501,
+      "elementId": 502,
+      "name": "Robertson",
+      "pos": "DEF",
+      "team": "Spurs",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 22,
+      "bestWeek": {
+        "gw": 12,
+        "points": 11
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1947,
+      "elementId": 162,
+      "name": "Andrey Santos",
+      "pos": "MID",
+      "team": "Man Utd",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 21,
+      "bestWeek": {
+        "gw": 14,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 29975,
+      "elementId": 580,
+      "name": "Araujo",
+      "pos": "DEF",
+      "team": "Liverpool",
+      "droppedGw": 3,
+      "weeks": 3,
+      "points": 21,
+      "bestWeek": {
+        "gw": 3,
+        "points": 8
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 10375,
+      "elementId": 159,
+      "name": "Caicedo",
+      "pos": "MID",
+      "team": "Chelsea",
+      "droppedGw": 3,
+      "weeks": 11,
+      "points": 21,
+      "bestWeek": {
+        "gw": 12,
+        "points": 4
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 1530,
+      "elementId": 305,
+      "name": "Davis",
+      "pos": "DEF",
+      "team": "Ipswich Town",
+      "droppedGw": 7,
+      "weeks": 12,
+      "points": 21,
+      "bestWeek": {
+        "gw": 12,
+        "points": 9
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 583,
+      "name": "Chavarria",
+      "pos": "DEF",
+      "team": "Chelsea",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 21,
+      "bestWeek": {
+        "gw": 14,
+        "points": 6
+      },
+      "ownerId": 1377
+    },
+    {
+      "managerId": 10375,
+      "elementId": 455,
+      "name": "Tonali",
+      "pos": "MID",
+      "team": "Spurs",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 21,
+      "bestWeek": {
+        "gw": 8,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 47,
+      "name": "Kamara",
+      "pos": "MID",
+      "team": "Aston Villa",
+      "droppedGw": 9,
+      "weeks": 8,
+      "points": 21,
+      "bestWeek": {
+        "gw": 15,
+        "points": 5
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 10375,
+      "elementId": 280,
+      "name": "Coyle",
+      "pos": "DEF",
+      "team": "Hull City",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 21,
+      "bestWeek": {
+        "gw": 11,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 417,
+      "name": "Dalot",
+      "pos": "DEF",
+      "team": "Man Utd",
+      "droppedGw": 7,
+      "weeks": 12,
+      "points": 20,
+      "bestWeek": {
+        "gw": 14,
+        "points": 5
+      },
+      "ownerId": 10210
+    },
+    {
+      "managerId": 26227,
+      "elementId": 506,
+      "name": "Udogie",
+      "pos": "DEF",
+      "team": "Spurs",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 20,
+      "bestWeek": {
+        "gw": 17,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 29975,
+      "elementId": 377,
+      "name": "Munoz",
+      "pos": "MID",
+      "team": "Liverpool",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 20,
+      "bestWeek": {
+        "gw": 11,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1471,
+      "elementId": 304,
+      "name": "O'Shea",
+      "pos": "DEF",
+      "team": "Ipswich Town",
+      "droppedGw": 9,
+      "weeks": 9,
+      "points": 20,
+      "bestWeek": {
+        "gw": 17,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1471,
+      "elementId": 119,
+      "name": "Costinha",
+      "pos": "DEF",
+      "team": "Brighton",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 20,
+      "bestWeek": {
+        "gw": 10,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 630,
+      "name": "Harwood-Bellis",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 20,
+      "bestWeek": {
+        "gw": 15,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 99786,
+      "elementId": 372,
+      "name": "Mac Allister",
+      "pos": "MID",
+      "team": "Liverpool",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 20,
+      "bestWeek": {
+        "gw": 17,
+        "points": 9
+      },
+      "ownerId": 10210
+    },
+    {
+      "managerId": 1857,
+      "elementId": 418,
+      "name": "Maguire",
+      "pos": "DEF",
+      "team": "Man Utd",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 20,
+      "bestWeek": {
+        "gw": 18,
+        "points": 10
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 1530,
+      "elementId": 337,
+      "name": "Aaronson",
+      "pos": "MID",
+      "team": "Leeds",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 19,
+      "bestWeek": {
+        "gw": 11,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 151,
+      "name": "Acheampong",
+      "pos": "DEF",
+      "team": "Chelsea",
+      "droppedGw": 3,
+      "weeks": 7,
+      "points": 19,
+      "bestWeek": {
+        "gw": 7,
+        "points": 7
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 10210,
+      "elementId": 454,
+      "name": "Elanga",
+      "pos": "MID",
+      "team": "Newcastle",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 19,
+      "bestWeek": {
+        "gw": 13,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1471,
+      "elementId": 581,
+      "name": "Diomande",
+      "pos": "DEF",
+      "team": "Nott'm Forest",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 19,
+      "bestWeek": {
+        "gw": 14,
+        "points": 7
+      },
+      "ownerId": 1857
+    },
+    {
+      "managerId": 1501,
+      "elementId": 389,
+      "name": "Matheus N.",
+      "pos": "DEF",
+      "team": "Man City",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 19,
+      "bestWeek": {
+        "gw": 13,
+        "points": 9
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 393,
+      "name": "Khusanov",
+      "pos": "DEF",
+      "team": "Man City",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 19,
+      "bestWeek": {
+        "gw": 13,
+        "points": 8
+      },
+      "ownerId": 26227
+    },
+    {
+      "managerId": 26227,
+      "elementId": 78,
+      "name": "Kroupi.Jr",
+      "pos": "MID",
+      "team": "Bournemouth",
+      "droppedGw": 1,
+      "weeks": 18,
+      "points": 18,
+      "bestWeek": {
+        "gw": 9,
+        "points": 4
+      },
+      "ownerId": 1857
+    },
+    {
+      "managerId": 1501,
+      "elementId": 136,
+      "name": "Welbeck",
+      "pos": "FWD",
+      "team": "Chelsea",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 18,
+      "bestWeek": {
+        "gw": 5,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 347,
+      "name": "Nmecha",
+      "pos": "FWD",
+      "team": "Leeds",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 18,
+      "bestWeek": {
+        "gw": 14,
+        "points": 4
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 1377,
+      "elementId": 145,
+      "name": "Fofana",
+      "pos": "DEF",
+      "team": "Chelsea",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 18,
+      "bestWeek": {
+        "gw": 9,
+        "points": 11
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1471,
+      "elementId": 595,
+      "name": "Dedić",
+      "pos": "DEF",
+      "team": "Newcastle",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 18,
+      "bestWeek": {
+        "gw": 8,
+        "points": 11
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1471,
+      "elementId": 257,
+      "name": "Bassey",
+      "pos": "DEF",
+      "team": "Fulham",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 18,
+      "bestWeek": {
+        "gw": 18,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 305,
+      "name": "Davis",
+      "pos": "DEF",
+      "team": "Ipswich Town",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 18,
+      "bestWeek": {
+        "gw": 12,
+        "points": 9
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 10,
+      "name": "White",
+      "pos": "DEF",
+      "team": "Arsenal",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 18,
+      "bestWeek": {
+        "gw": 13,
+        "points": 8
+      },
+      "ownerId": 99786
+    },
+    {
+      "managerId": 10210,
+      "elementId": 41,
+      "name": "Buendía",
+      "pos": "MID",
+      "team": "Aston Villa",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 18,
+      "bestWeek": {
+        "gw": 14,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 591,
+      "name": "Enciso",
+      "pos": "MID",
+      "team": "Ipswich Town",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 18,
+      "bestWeek": {
+        "gw": 12,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 335,
+      "name": "Stach",
+      "pos": "MID",
+      "team": "Leeds",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 18,
+      "bestWeek": {
+        "gw": 18,
+        "points": 14
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 264,
+      "name": "Bobb",
+      "pos": "MID",
+      "team": "Fulham",
+      "droppedGw": 3,
+      "weeks": 12,
+      "points": 17,
+      "bestWeek": {
+        "gw": 11,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 108,
+      "name": "Wilson",
+      "pos": "FWD",
+      "team": "Brentford",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 17,
+      "bestWeek": {
+        "gw": 12,
+        "points": 12
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 152,
+      "name": "Palestra",
+      "pos": "DEF",
+      "team": "Chelsea",
+      "droppedGw": 5,
+      "weeks": 13,
+      "points": 17,
+      "bestWeek": {
+        "gw": 9,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 148,
+      "name": "Hato",
+      "pos": "DEF",
+      "team": "Chelsea",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 17,
+      "bestWeek": {
+        "gw": 7,
+        "points": 11
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 32,
+      "name": "Cash",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 17,
+      "bestWeek": {
+        "gw": 16,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 259,
+      "name": "Diop",
+      "pos": "DEF",
+      "team": "Ipswich Town",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 17,
+      "bestWeek": {
+        "gw": 17,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1471,
+      "elementId": 640,
+      "name": "Affengruber",
+      "pos": "DEF",
+      "team": "Fulham",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 17,
+      "bestWeek": {
+        "gw": 11,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 41,
+      "name": "Buendía",
+      "pos": "MID",
+      "team": "Aston Villa",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 17,
+      "bestWeek": {
+        "gw": 14,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 34,
+      "name": "Pau",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 13,
+      "weeks": 6,
+      "points": 17,
+      "bestWeek": {
+        "gw": 16,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 630,
+      "name": "Harwood-Bellis",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 17,
+      "bestWeek": {
+        "gw": 15,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 45,
+      "name": "McGinn",
+      "pos": "MID",
+      "team": "Aston Villa",
+      "droppedGw": 17,
+      "weeks": 2,
+      "points": 17,
+      "bestWeek": {
+        "gw": 18,
+        "points": 14
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 581,
+      "name": "Diomande",
+      "pos": "DEF",
+      "team": "Nott'm Forest",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 16,
+      "bestWeek": {
+        "gw": 14,
+        "points": 7
+      },
+      "ownerId": 1857
+    },
+    {
+      "managerId": 1947,
+      "elementId": 469,
+      "name": "N.Williams",
+      "pos": "DEF",
+      "team": "Nott'm Forest",
+      "droppedGw": 10,
+      "weeks": 8,
+      "points": 16,
+      "bestWeek": {
+        "gw": 14,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 85,
+      "name": "Van den Berg",
+      "pos": "DEF",
+      "team": "Brentford",
+      "droppedGw": 10,
+      "weeks": 4,
+      "points": 16,
+      "bestWeek": {
+        "gw": 12,
+        "points": 7
+      },
+      "ownerId": 26227
+    },
+    {
+      "managerId": 1377,
+      "elementId": 440,
+      "name": "Zirkzee",
+      "pos": "FWD",
+      "team": "Man Utd",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 16,
+      "bestWeek": {
+        "gw": 10,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 119,
+      "name": "Costinha",
+      "pos": "DEF",
+      "team": "Brighton",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 16,
+      "bestWeek": {
+        "gw": 13,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 454,
+      "name": "Elanga",
+      "pos": "MID",
+      "team": "Newcastle",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 15,
+      "bestWeek": {
+        "gw": 13,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1471,
+      "elementId": 582,
+      "name": "Madjo",
+      "pos": "FWD",
+      "team": "Aston Villa",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 15,
+      "bestWeek": {
+        "gw": 13,
+        "points": 7
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 99786,
+      "elementId": 474,
+      "name": "Jair Cunha",
+      "pos": "DEF",
+      "team": "Nott'm Forest",
+      "droppedGw": 13,
+      "weeks": 6,
+      "points": 15,
+      "bestWeek": {
+        "gw": 14,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 149,
+      "name": "Colwill",
+      "pos": "DEF",
+      "team": "Chelsea",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 15,
+      "bestWeek": {
+        "gw": 18,
+        "points": 6
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 1377,
+      "elementId": 43,
+      "name": "Tielemans",
+      "pos": "MID",
+      "team": "Man Utd",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 15,
+      "bestWeek": {
+        "gw": 17,
+        "points": 9
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 608,
+      "name": "Yalcouyé",
+      "pos": "MID",
+      "team": "Brighton",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 14,
+      "bestWeek": {
+        "gw": 4,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 620,
+      "name": "Diouf",
+      "pos": "DEF",
+      "team": "Brentford",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 14,
+      "bestWeek": {
+        "gw": 4,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 203,
+      "name": "Canvot",
+      "pos": "DEF",
+      "team": "Crystal Palace",
+      "droppedGw": 7,
+      "weeks": 11,
+      "points": 14,
+      "bestWeek": {
+        "gw": 15,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 393,
+      "name": "Khusanov",
+      "pos": "DEF",
+      "team": "Man City",
+      "droppedGw": 7,
+      "weeks": 6,
+      "points": 14,
+      "bestWeek": {
+        "gw": 9,
+        "points": 4
+      },
+      "ownerId": 26227
+    },
+    {
+      "managerId": 1530,
+      "elementId": 91,
+      "name": "Pinnock",
+      "pos": "DEF",
+      "team": "Coventry City",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 14,
+      "bestWeek": {
+        "gw": 13,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 214,
+      "name": "Kamada",
+      "pos": "MID",
+      "team": "Crystal Palace",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 14,
+      "bestWeek": {
+        "gw": 17,
+        "points": 7
+      },
+      "ownerId": 10210
+    },
+    {
+      "managerId": 1530,
+      "elementId": 34,
+      "name": "Pau",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 14,
+      "bestWeek": {
+        "gw": 16,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 490,
+      "name": "Wood",
+      "pos": "FWD",
+      "team": "Nott'm Forest",
+      "droppedGw": 1,
+      "weeks": 18,
+      "points": 13,
+      "bestWeek": {
+        "gw": 1,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 431,
+      "name": "Amad",
+      "pos": "MID",
+      "team": "Man Utd",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 13,
+      "bestWeek": {
+        "gw": 7,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 327,
+      "name": "Bijol",
+      "pos": "DEF",
+      "team": "Leeds",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 13,
+      "bestWeek": {
+        "gw": 8,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 238,
+      "name": "Grealish",
+      "pos": "MID",
+      "team": "Everton",
+      "droppedGw": 7,
+      "weeks": 12,
+      "points": 13,
+      "bestWeek": {
+        "gw": 13,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 29975,
+      "elementId": 129,
+      "name": "Ayari",
+      "pos": "MID",
+      "team": "Brighton",
+      "droppedGw": 13,
+      "weeks": 6,
+      "points": 13,
+      "bestWeek": {
+        "gw": 17,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 210,
+      "name": "Wharton",
+      "pos": "MID",
+      "team": "Crystal Palace",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 13,
+      "bestWeek": {
+        "gw": 16,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 432,
+      "name": "Mainoo",
+      "pos": "MID",
+      "team": "Man Utd",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 13,
+      "bestWeek": {
+        "gw": 17,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 195,
+      "name": "Simms",
+      "pos": "FWD",
+      "team": "Coventry City",
+      "droppedGw": 1,
+      "weeks": 18,
+      "points": 12,
+      "bestWeek": {
+        "gw": 6,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10210,
+      "elementId": 498,
+      "name": "Senesi",
+      "pos": "DEF",
+      "team": "Spurs",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 12,
+      "bestWeek": {
+        "gw": 11,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 81,
+      "name": "Rodríguez",
+      "pos": "FWD",
+      "team": "Bournemouth",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 12,
+      "bestWeek": {
+        "gw": 18,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 116,
+      "name": "Dunk",
+      "pos": "DEF",
+      "team": "Brighton",
+      "droppedGw": 5,
+      "weeks": 11,
+      "points": 12,
+      "bestWeek": {
+        "gw": 9,
+        "points": 6
+      },
+      "ownerId": 1501
+    },
+    {
+      "managerId": 10375,
+      "elementId": 37,
+      "name": "Lindelöf",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 12,
+      "bestWeek": {
+        "gw": 12,
+        "points": 3
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 471,
+      "name": "Milenković",
+      "pos": "DEF",
+      "team": "Nott'm Forest",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 12,
+      "bestWeek": {
+        "gw": 16,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 257,
+      "name": "Bassey",
+      "pos": "DEF",
+      "team": "Fulham",
+      "droppedGw": 11,
+      "weeks": 6,
+      "points": 12,
+      "bestWeek": {
+        "gw": 18,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 32,
+      "name": "Cash",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 12,
+      "bestWeek": {
+        "gw": 16,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 6,
+      "name": "Saliba",
+      "pos": "DEF",
+      "team": "Arsenal",
+      "droppedGw": 1,
+      "weeks": 18,
+      "points": 11,
+      "bestWeek": {
+        "gw": 17,
+        "points": 4
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 10210,
+      "elementId": 403,
+      "name": "Sávio",
+      "pos": "MID",
+      "team": "Spurs",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 11,
+      "bestWeek": {
+        "gw": 3,
+        "points": 3
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 29975,
+      "elementId": 268,
+      "name": "King",
+      "pos": "MID",
+      "team": "Fulham",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 11,
+      "bestWeek": {
+        "gw": 12,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 127,
+      "name": "Gomez",
+      "pos": "MID",
+      "team": "Brighton",
+      "droppedGw": 15,
+      "weeks": 1,
+      "points": 11,
+      "bestWeek": {
+        "gw": 15,
+        "points": 11
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 1530,
+      "elementId": 211,
+      "name": "Yeremy",
+      "pos": "MID",
+      "team": "Crystal Palace",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 11,
+      "bestWeek": {
+        "gw": 16,
+        "points": 5
+      },
+      "ownerId": 1425
+    },
+    {
+      "managerId": 1501,
+      "elementId": 339,
+      "name": "Longstaff",
+      "pos": "MID",
+      "team": "Leeds",
+      "droppedGw": 18,
+      "weeks": 1,
+      "points": 11,
+      "bestWeek": {
+        "gw": 18,
+        "points": 11
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1471,
+      "elementId": 587,
+      "name": "Rulli",
+      "pos": "GKP",
+      "team": "Man City",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 10,
+      "bestWeek": {
+        "gw": 18,
+        "points": 10
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 320,
+      "name": "Akpom",
+      "pos": "FWD",
+      "team": "Ipswich Town",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 10,
+      "bestWeek": {
+        "gw": 5,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1471,
+      "elementId": 450,
+      "name": "Livramento",
+      "pos": "DEF",
+      "team": "Newcastle",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 10,
+      "bestWeek": {
+        "gw": 12,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1471,
+      "elementId": 599,
+      "name": "Elvedi",
+      "pos": "DEF",
+      "team": "Leeds",
+      "droppedGw": 9,
+      "weeks": 2,
+      "points": 10,
+      "bestWeek": {
+        "gw": 10,
+        "points": 8
+      },
+      "ownerId": 1471
+    },
+    {
+      "managerId": 1530,
+      "elementId": 136,
+      "name": "Welbeck",
+      "pos": "FWD",
+      "team": "Chelsea",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 10,
+      "bestWeek": {
+        "gw": 14,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 588,
+      "name": "Khalaili",
+      "pos": "DEF",
+      "team": "Crystal Palace",
+      "droppedGw": 10,
+      "weeks": 9,
+      "points": 10,
+      "bestWeek": {
+        "gw": 17,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 254,
+      "name": "Robinson",
+      "pos": "DEF",
+      "team": "Fulham",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 10,
+      "bestWeek": {
+        "gw": 13,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 304,
+      "name": "O'Shea",
+      "pos": "DEF",
+      "team": "Ipswich Town",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 10,
+      "bestWeek": {
+        "gw": 17,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 506,
+      "name": "Udogie",
+      "pos": "DEF",
+      "team": "Spurs",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 10,
+      "bestWeek": {
+        "gw": 17,
+        "points": 8
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 10,
+      "name": "White",
+      "pos": "DEF",
+      "team": "Arsenal",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 10,
+      "bestWeek": {
+        "gw": 16,
+        "points": 8
+      },
+      "ownerId": 99786
+    },
+    {
+      "managerId": 1857,
+      "elementId": 539,
+      "name": "O'Nien",
+      "pos": "DEF",
+      "team": "Sunderland",
+      "droppedGw": 17,
+      "weeks": 1,
+      "points": 10,
+      "bestWeek": {
+        "gw": 17,
+        "points": 10
+      },
+      "ownerId": 1857
+    },
+    {
+      "managerId": 1530,
+      "elementId": 557,
+      "name": "Penders",
+      "pos": "GKP",
+      "team": "Chelsea",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 9,
+      "bestWeek": {
+        "gw": 9,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 200,
+      "name": "Lacroix",
+      "pos": "DEF",
+      "team": "Chelsea",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 9,
+      "bestWeek": {
+        "gw": 18,
+        "points": 6
+      },
+      "ownerId": 1377
+    },
+    {
+      "managerId": 1530,
+      "elementId": 514,
+      "name": "Tel",
+      "pos": "MID",
+      "team": "Spurs",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 9,
+      "bestWeek": {
+        "gw": 18,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 471,
+      "name": "Milenković",
+      "pos": "DEF",
+      "team": "Nott'm Forest",
+      "droppedGw": 12,
+      "weeks": 6,
+      "points": 9,
+      "bestWeek": {
+        "gw": 16,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 29975,
+      "elementId": 173,
+      "name": "Thomas",
+      "pos": "DEF",
+      "team": "Coventry City",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 9,
+      "bestWeek": {
+        "gw": 16,
+        "points": 4
+      },
+      "ownerId": 1857
+    },
+    {
+      "managerId": 1377,
+      "elementId": 260,
+      "name": "Wilson",
+      "pos": "MID",
+      "team": "Leeds",
+      "droppedGw": 15,
+      "weeks": 3,
+      "points": 9,
+      "bestWeek": {
+        "gw": 18,
+        "points": 4
+      },
+      "ownerId": 1425
+    },
+    {
+      "managerId": 10210,
+      "elementId": 47,
+      "name": "Kamara",
+      "pos": "MID",
+      "team": "Aston Villa",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 9,
+      "bestWeek": {
+        "gw": 18,
+        "points": 4
+      },
+      "ownerId": 10375
+    },
+    {
+      "managerId": 1530,
+      "elementId": 357,
+      "name": "Frimpong",
+      "pos": "DEF",
+      "team": "Liverpool",
+      "droppedGw": 4,
+      "weeks": 15,
+      "points": 8,
+      "bestWeek": {
+        "gw": 17,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 29975,
+      "elementId": 123,
+      "name": "Hinshelwood",
+      "pos": "MID",
+      "team": "Brighton",
+      "droppedGw": 10,
+      "weeks": 6,
+      "points": 8,
+      "bestWeek": {
+        "gw": 13,
+        "points": 3
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 1377,
+      "elementId": 152,
+      "name": "Palestra",
+      "pos": "DEF",
+      "team": "Chelsea",
+      "droppedGw": 11,
+      "weeks": 6,
+      "points": 8,
+      "bestWeek": {
+        "gw": 14,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 646,
+      "name": "Flemming",
+      "pos": "FWD",
+      "team": "Ipswich Town",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 8,
+      "bestWeek": {
+        "gw": 16,
+        "points": 2
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 1425,
+      "elementId": 588,
+      "name": "Khalaili",
+      "pos": "DEF",
+      "team": "Crystal Palace",
+      "droppedGw": 13,
+      "weeks": 6,
+      "points": 8,
+      "bestWeek": {
+        "gw": 17,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 591,
+      "name": "Enciso",
+      "pos": "MID",
+      "team": "Ipswich Town",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 8,
+      "bestWeek": {
+        "gw": 15,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 305,
+      "name": "Davis",
+      "pos": "DEF",
+      "team": "Ipswich Town",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 8,
+      "bestWeek": {
+        "gw": 17,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1471,
+      "elementId": 94,
+      "name": "Schade",
+      "pos": "MID",
+      "team": "Brentford",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 8,
+      "bestWeek": {
+        "gw": 18,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 604,
+      "name": "Williams-Barnett",
+      "pos": "MID",
+      "team": "Spurs",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 8,
+      "bestWeek": {
+        "gw": 17,
+        "points": 3
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 430,
+      "name": "Mount",
+      "pos": "MID",
+      "team": "Man Utd",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 8,
+      "bestWeek": {
+        "gw": 17,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 129,
+      "name": "Ayari",
+      "pos": "MID",
+      "team": "Brighton",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 8,
+      "bestWeek": {
+        "gw": 17,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 91,
+      "name": "Pinnock",
+      "pos": "DEF",
+      "team": "Coventry City",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 7,
+      "bestWeek": {
+        "gw": 16,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 29975,
+      "elementId": 258,
+      "name": "Castagne",
+      "pos": "DEF",
+      "team": "Fulham",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 7,
+      "bestWeek": {
+        "gw": 16,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 232,
+      "name": "O'Brien",
+      "pos": "DEF",
+      "team": "Everton",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 7,
+      "bestWeek": {
+        "gw": 18,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 567,
+      "name": "Schlager",
+      "pos": "MID",
+      "team": "Nott'm Forest",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 7,
+      "bestWeek": {
+        "gw": 16,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 640,
+      "name": "Affengruber",
+      "pos": "DEF",
+      "team": "Fulham",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 7,
+      "bestWeek": {
+        "gw": 18,
+        "points": 3
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 261,
+      "name": "Iwobi",
+      "pos": "MID",
+      "team": "Fulham",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 7,
+      "bestWeek": {
+        "gw": 16,
+        "points": 3
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 29975,
+      "elementId": 94,
+      "name": "Schade",
+      "pos": "MID",
+      "team": "Brentford",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 7,
+      "bestWeek": {
+        "gw": 18,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 369,
+      "name": "Ngumoha",
+      "pos": "MID",
+      "team": "Liverpool",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 7,
+      "bestWeek": {
+        "gw": 18,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 300,
+      "name": "Walton",
+      "pos": "GKP",
+      "team": "Ipswich Town",
+      "droppedGw": 17,
+      "weeks": 1,
+      "points": 7,
+      "bestWeek": {
+        "gw": 17,
+        "points": 7
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 10375,
+      "elementId": 536,
+      "name": "Reinildo",
+      "pos": "DEF",
+      "team": "Sunderland",
+      "droppedGw": 17,
+      "weeks": 2,
+      "points": 7,
+      "bestWeek": {
+        "gw": 17,
+        "points": 6
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 29975,
+      "elementId": 390,
+      "name": "Rúben",
+      "pos": "DEF",
+      "team": "Man City",
+      "droppedGw": 18,
+      "weeks": 1,
+      "points": 7,
+      "bestWeek": {
+        "gw": 18,
+        "points": 7
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10210,
+      "elementId": 482,
+      "name": "Hudson-Odoi",
+      "pos": "MID",
+      "team": "Nott'm Forest",
+      "droppedGw": 1,
+      "weeks": 18,
+      "points": 6,
+      "bestWeek": {
+        "gw": 2,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1947,
+      "elementId": 473,
+      "name": "Aina",
+      "pos": "DEF",
+      "team": "Nott'm Forest",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 6,
+      "bestWeek": {
+        "gw": 4,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 269,
+      "name": "Sessegnon",
+      "pos": "DEF",
+      "team": "Fulham",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 6,
+      "bestWeek": {
+        "gw": 11,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 329,
+      "name": "Rodon",
+      "pos": "DEF",
+      "team": "Leeds",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 6,
+      "bestWeek": {
+        "gw": 18,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 389,
+      "name": "Matheus N.",
+      "pos": "DEF",
+      "team": "Man City",
+      "droppedGw": 17,
+      "weeks": 2,
+      "points": 6,
+      "bestWeek": {
+        "gw": 18,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 149,
+      "name": "Colwill",
+      "pos": "DEF",
+      "team": "Chelsea",
+      "droppedGw": 17,
+      "weeks": 2,
+      "points": 6,
+      "bestWeek": {
+        "gw": 18,
+        "points": 6
+      },
+      "ownerId": 29975
+    },
+    {
+      "managerId": 10375,
+      "elementId": 34,
+      "name": "Pau",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 18,
+      "weeks": 1,
+      "points": 6,
+      "bestWeek": {
+        "gw": 18,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 421,
+      "name": "Heaven",
+      "pos": "DEF",
+      "team": "Man Utd",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 5,
+      "bestWeek": {
+        "gw": 6,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 130,
+      "name": "Wieffer",
+      "pos": "DEF",
+      "team": "Brighton",
+      "droppedGw": 3,
+      "weeks": 16,
+      "points": 5,
+      "bestWeek": {
+        "gw": 15,
+        "points": 3
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 490,
+      "name": "Wood",
+      "pos": "FWD",
+      "team": "Nott'm Forest",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 5,
+      "bestWeek": {
+        "gw": 11,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 224,
+      "name": "Nketiah",
+      "pos": "FWD",
+      "team": "Crystal Palace",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 5,
+      "bestWeek": {
+        "gw": 17,
+        "points": 2
+      },
+      "ownerId": 10210
+    },
+    {
+      "managerId": 1377,
+      "elementId": 31,
+      "name": "Konsa",
+      "pos": "DEF",
+      "team": "Arsenal",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 5,
+      "bestWeek": {
+        "gw": 14,
+        "points": 3
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 1501,
+      "elementId": 81,
+      "name": "Rodríguez",
+      "pos": "FWD",
+      "team": "Bournemouth",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 5,
+      "bestWeek": {
+        "gw": 18,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 29975,
+      "elementId": 646,
+      "name": "Flemming",
+      "pos": "FWD",
+      "team": "Ipswich Town",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 5,
+      "bestWeek": {
+        "gw": 16,
+        "points": 2
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 10375,
+      "elementId": 41,
+      "name": "Buendía",
+      "pos": "MID",
+      "team": "Aston Villa",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 5,
+      "bestWeek": {
+        "gw": 17,
+        "points": 3
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 94,
+      "name": "Schade",
+      "pos": "MID",
+      "team": "Brentford",
+      "droppedGw": 18,
+      "weeks": 1,
+      "points": 5,
+      "bestWeek": {
+        "gw": 18,
+        "points": 5
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1947,
+      "elementId": 202,
+      "name": "Richards",
+      "pos": "DEF",
+      "team": "Crystal Palace",
+      "droppedGw": 6,
+      "weeks": 1,
+      "points": 4,
+      "bestWeek": {
+        "gw": 6,
+        "points": 4
+      },
+      "ownerId": 1947
+    },
+    {
+      "managerId": 29975,
+      "elementId": 608,
+      "name": "Yalcouyé",
+      "pos": "MID",
+      "team": "Brighton",
+      "droppedGw": 7,
+      "weeks": 12,
+      "points": 4,
+      "bestWeek": {
+        "gw": 7,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 447,
+      "name": "Botman",
+      "pos": "DEF",
+      "team": "Newcastle",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 4,
+      "bestWeek": {
+        "gw": 11,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1947,
+      "elementId": 54,
+      "name": "Gomes",
+      "pos": "MID",
+      "team": "Aston Villa",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 4,
+      "bestWeek": {
+        "gw": 15,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 469,
+      "name": "N.Williams",
+      "pos": "DEF",
+      "team": "Nott'm Forest",
+      "droppedGw": 17,
+      "weeks": 2,
+      "points": 4,
+      "bestWeek": {
+        "gw": 18,
+        "points": 4
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 99786,
+      "elementId": 371,
+      "name": "Gravenberch",
+      "pos": "MID",
+      "team": "Liverpool",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 3,
+      "bestWeek": {
+        "gw": 8,
+        "points": 3
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 473,
+      "name": "Aina",
+      "pos": "DEF",
+      "team": "Nott'm Forest",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 3,
+      "bestWeek": {
+        "gw": 9,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 336,
+      "name": "Okafor",
+      "pos": "MID",
+      "team": "Leeds",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 3,
+      "bestWeek": {
+        "gw": 18,
+        "points": 3
+      },
+      "ownerId": 1501
+    },
+    {
+      "managerId": 1471,
+      "elementId": 454,
+      "name": "Elanga",
+      "pos": "MID",
+      "team": "Newcastle",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 3,
+      "bestWeek": {
+        "gw": 16,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 440,
+      "name": "Zirkzee",
+      "pos": "FWD",
+      "team": "Man Utd",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 3,
+      "bestWeek": {
+        "gw": 16,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 33,
+      "name": "Mings",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 3,
+      "bestWeek": {
+        "gw": 17,
+        "points": 6
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 377,
+      "name": "Munoz",
+      "pos": "MID",
+      "team": "Liverpool",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 3,
+      "bestWeek": {
+        "gw": 17,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 631,
+      "name": "Mbaye",
+      "pos": "MID",
+      "team": "Aston Villa",
+      "droppedGw": 17,
+      "weeks": 2,
+      "points": 3,
+      "bestWeek": {
+        "gw": 18,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 338,
+      "name": "Ampadu",
+      "pos": "MID",
+      "team": "Leeds",
+      "droppedGw": 18,
+      "weeks": 1,
+      "points": 3,
+      "bestWeek": {
+        "gw": 18,
+        "points": 3
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 532,
+      "name": "Ballard",
+      "pos": "DEF",
+      "team": "Sunderland",
+      "droppedGw": 6,
+      "weeks": 13,
+      "points": 2,
+      "bestWeek": {
+        "gw": 17,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 637,
+      "name": "Maitland-Niles",
+      "pos": "DEF",
+      "team": "Everton",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 2,
+      "bestWeek": {
+        "gw": 13,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 502,
+      "name": "Robertson",
+      "pos": "DEF",
+      "team": "Spurs",
+      "droppedGw": 10,
+      "weeks": 1,
+      "points": 2,
+      "bestWeek": {
+        "gw": 10,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10375,
+      "elementId": 595,
+      "name": "Dedić",
+      "pos": "DEF",
+      "team": "Newcastle",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 2,
+      "bestWeek": {
+        "gw": 13,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 611,
+      "name": "Wan-Bissaka",
+      "pos": "DEF",
+      "team": "Aston Villa",
+      "droppedGw": 12,
+      "weeks": 7,
+      "points": 2,
+      "bestWeek": {
+        "gw": 16,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 398,
+      "name": "Foden",
+      "pos": "MID",
+      "team": "Man City",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 2,
+      "bestWeek": {
+        "gw": 14,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 99786,
+      "elementId": 31,
+      "name": "Konsa",
+      "pos": "DEF",
+      "team": "Arsenal",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 2,
+      "bestWeek": {
+        "gw": 16,
+        "points": 1
+      },
+      "ownerId": 1530
+    },
+    {
+      "managerId": 1857,
+      "elementId": 157,
+      "name": "Estêvão",
+      "pos": "MID",
+      "team": "Chelsea",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 2,
+      "bestWeek": {
+        "gw": 16,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10210,
+      "elementId": 204,
+      "name": "Mitchell",
+      "pos": "DEF",
+      "team": "Crystal Palace",
+      "droppedGw": 16,
+      "weeks": 3,
+      "points": 2,
+      "bestWeek": {
+        "gw": 17,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 119,
+      "name": "Costinha",
+      "pos": "DEF",
+      "team": "Brighton",
+      "droppedGw": 17,
+      "weeks": 2,
+      "points": 2,
+      "bestWeek": {
+        "gw": 17,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10210,
+      "elementId": 591,
+      "name": "Enciso",
+      "pos": "MID",
+      "team": "Ipswich Town",
+      "droppedGw": 18,
+      "weeks": 1,
+      "points": 2,
+      "bestWeek": {
+        "gw": 18,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 503,
+      "name": "Van de Ven",
+      "pos": "DEF",
+      "team": "Spurs",
+      "droppedGw": 18,
+      "weeks": 1,
+      "points": 2,
+      "bestWeek": {
+        "gw": 18,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1377,
+      "elementId": 593,
+      "name": "David",
+      "pos": "FWD",
+      "team": "Brighton",
+      "droppedGw": 2,
+      "weeks": 17,
+      "points": 1,
+      "bestWeek": {
+        "gw": 2,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10210,
+      "elementId": 84,
+      "name": "Collins",
+      "pos": "DEF",
+      "team": "Brentford",
+      "droppedGw": 5,
+      "weeks": 14,
+      "points": 1,
+      "bestWeek": {
+        "gw": 10,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1425,
+      "elementId": 419,
+      "name": "Martinez",
+      "pos": "DEF",
+      "team": "Man Utd",
+      "droppedGw": 7,
+      "weeks": 12,
+      "points": 1,
+      "bestWeek": {
+        "gw": 13,
+        "points": 2
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 642,
+      "name": "Vaz",
+      "pos": "FWD",
+      "team": "Hull City",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 1,
+      "bestWeek": {
+        "gw": 8,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1947,
+      "elementId": 403,
+      "name": "Sávio",
+      "pos": "MID",
+      "team": "Spurs",
+      "droppedGw": 8,
+      "weeks": 11,
+      "points": 1,
+      "bestWeek": {
+        "gw": 11,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1530,
+      "elementId": 131,
+      "name": "Baleba",
+      "pos": "MID",
+      "team": "Man Utd",
+      "droppedGw": 9,
+      "weeks": 10,
+      "points": 1,
+      "bestWeek": {
+        "gw": 9,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 26227,
+      "elementId": 446,
+      "name": "Schär",
+      "pos": "DEF",
+      "team": "Newcastle",
+      "droppedGw": 11,
+      "weeks": 8,
+      "points": 1,
+      "bestWeek": {
+        "gw": 17,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1947,
+      "elementId": 145,
+      "name": "Fofana",
+      "pos": "DEF",
+      "team": "Chelsea",
+      "droppedGw": 13,
+      "weeks": 6,
+      "points": 1,
+      "bestWeek": {
+        "gw": 17,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 498,
+      "name": "Senesi",
+      "pos": "DEF",
+      "team": "Spurs",
+      "droppedGw": 14,
+      "weeks": 5,
+      "points": 1,
+      "bestWeek": {
+        "gw": 18,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1947,
+      "elementId": 595,
+      "name": "Dedić",
+      "pos": "DEF",
+      "team": "Newcastle",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 1,
+      "bestWeek": {
+        "gw": 17,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1501,
+      "elementId": 647,
+      "name": "Bard",
+      "pos": "DEF",
+      "team": "Leeds",
+      "droppedGw": 15,
+      "weeks": 4,
+      "points": 1,
+      "bestWeek": {
+        "gw": 16,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 10210,
+      "elementId": 598,
+      "name": "Cherif",
+      "pos": "FWD",
+      "team": "Coventry City",
+      "droppedGw": 17,
+      "weeks": 2,
+      "points": 1,
+      "bestWeek": {
+        "gw": 17,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1947,
+      "elementId": 501,
+      "name": "Danso",
+      "pos": "DEF",
+      "team": "Sunderland",
+      "droppedGw": 18,
+      "weeks": 1,
+      "points": 1,
+      "bestWeek": {
+        "gw": 18,
+        "points": 1
+      },
+      "ownerId": null
+    },
+    {
+      "managerId": 1857,
+      "elementId": 359,
+      "name": "Gomez",
+      "pos": "DEF",
+      "team": "Liverpool",
+      "droppedGw": 18,
+      "weeks": 1,
+      "points": 1,
+      "bestWeek": {
+        "gw": 18,
+        "points": 1
+      },
+      "ownerId": null
+    }
+  ]
+}
