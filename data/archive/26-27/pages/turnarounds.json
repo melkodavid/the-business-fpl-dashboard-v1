@@ -1,0 +1,61 @@
+{
+  "weeks": [
+    {
+      "gw": 16,
+      "comeback": {
+        "managerId": 1377,
+        "opponentId": 26227,
+        "score": 50,
+        "oppScore": 49,
+        "chance": 3,
+        "margin": 3
+      },
+      "collapse": {
+        "managerId": 26227,
+        "opponentId": 1377,
+        "score": 49,
+        "oppScore": 50,
+        "chance": 96,
+        "margin": 3
+      }
+    },
+    {
+      "gw": 17,
+      "comeback": {
+        "managerId": 1501,
+        "opponentId": 1377,
+        "score": 43,
+        "oppScore": 36,
+        "chance": 36,
+        "margin": 2
+      },
+      "collapse": {
+        "managerId": 1377,
+        "opponentId": 1501,
+        "score": 36,
+        "oppScore": 43,
+        "chance": 61,
+        "margin": 2
+      }
+    },
+    {
+      "gw": 18,
+      "comeback": {
+        "managerId": 10375,
+        "opponentId": 1425,
+        "score": 64,
+        "oppScore": 41,
+        "chance": 2,
+        "margin": 21
+      },
+      "collapse": {
+        "managerId": 1425,
+        "opponentId": 10375,
+        "score": 41,
+        "oppScore": 64,
+        "chance": 97,
+        "margin": 21
+      }
+    }
+  ]
+}
