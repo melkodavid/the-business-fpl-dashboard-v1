@@ -17,6 +17,8 @@ import { render as renderAwards } from "./render/awards.js";
 import { render as renderPositions } from "./render/positionalStrength.js";
 import { render as renderScoring } from "./render/scoringType.js";
 import { render as renderFiftyNine } from "./render/fiftyNineClub.js";
+import { render as renderTeamOfWeek } from "./render/teamOfWeek.js";
+import { render as renderGotAway } from "./render/gotAway.js";
 import { render as renderBench } from "./render/benchStats.js";
 import { render as renderDraft } from "./render/draftGrades.js";
 import { render as renderDraftBoard } from "./render/draftBoard.js";
@@ -45,6 +47,8 @@ const ROUTES = {
   positions: renderPositions,
   scoring: renderScoring,
   "fifty-nine": renderFiftyNine,
+  "team-of-week": renderTeamOfWeek,
+  "got-away": renderGotAway,
   bench: renderBench,
   draft: renderDraft,
   "draft-board": renderDraftBoard,

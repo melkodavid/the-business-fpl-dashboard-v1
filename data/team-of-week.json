@@ -1,0 +1,3958 @@
+{
+  "weeks": [
+    {
+      "gw": 1,
+      "best": {
+        "formation": "4-5-1",
+        "total": 131,
+        "xi": [
+          {
+            "id": 385,
+            "name": "Trafford",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Leeds",
+            "managerId": 1471,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 88,
+            "name": "Kayode",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brentford",
+            "managerId": 99786,
+            "points": 13,
+            "minutes": 75
+          },
+          {
+            "id": 10,
+            "name": "White",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 1530,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 388,
+            "name": "Guéhi",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Man City",
+            "managerId": 1425,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 8,
+            "name": "Calafiori",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 1530,
+            "points": 9,
+            "minutes": 80
+          },
+          {
+            "id": 123,
+            "name": "Hinshelwood",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brighton",
+            "managerId": 1425,
+            "points": 16,
+            "minutes": 63
+          },
+          {
+            "id": 556,
+            "name": "M.Sangaré",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brentford",
+            "managerId": 1857,
+            "points": 14,
+            "minutes": 75
+          },
+          {
+            "id": 154,
+            "name": "Palmer",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 1471,
+            "points": 13,
+            "minutes": 82
+          },
+          {
+            "id": 335,
+            "name": "Stach",
+            "type": 3,
+            "pos": "MID",
+            "team": "Leeds",
+            "managerId": 1501,
+            "points": 13,
+            "minutes": 90
+          },
+          {
+            "id": 367,
+            "name": "Gakpo",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 26227,
+            "points": 12,
+            "minutes": 90
+          },
+          {
+            "id": 165,
+            "name": "João Pedro",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Chelsea",
+            "managerId": 1425,
+            "points": 11,
+            "minutes": 90
+          }
+        ]
+      },
+      "weak": null
+    },
+    {
+      "gw": 2,
+      "best": {
+        "formation": "4-5-1",
+        "total": 139,
+        "xi": [
+          {
+            "id": 529,
+            "name": "Roefs",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Sunderland",
+            "managerId": 1377,
+            "points": 6,
+            "minutes": 90
+          },
+          {
+            "id": 229,
+            "name": "Tarkowski",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Everton",
+            "managerId": 1501,
+            "points": 12,
+            "minutes": 90
+          },
+          {
+            "id": 595,
+            "name": "Dedić",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Newcastle",
+            "managerId": 1471,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 449,
+            "name": "Hall",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Newcastle",
+            "managerId": 1501,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 8,
+            "name": "Calafiori",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 1530,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 426,
+            "name": "B.Fernandes",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man Utd",
+            "managerId": 29975,
+            "points": 23,
+            "minutes": 90
+          },
+          {
+            "id": 399,
+            "name": "Cherki",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man City",
+            "managerId": 26227,
+            "points": 14,
+            "minutes": 81
+          },
+          {
+            "id": 480,
+            "name": "Gibbs-White",
+            "type": 3,
+            "pos": "MID",
+            "team": "Nott'm Forest",
+            "managerId": 1501,
+            "points": 13,
+            "minutes": 90
+          },
+          {
+            "id": 124,
+            "name": "Groß",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brighton",
+            "managerId": 1947,
+            "points": 13,
+            "minutes": 90
+          },
+          {
+            "id": 69,
+            "name": "Scott",
+            "type": 3,
+            "pos": "MID",
+            "team": "Bournemouth",
+            "managerId": 1857,
+            "points": 12,
+            "minutes": 86
+          },
+          {
+            "id": 411,
+            "name": "Haaland",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Man City",
+            "managerId": 1857,
+            "points": 13,
+            "minutes": 90
+          }
+        ]
+      },
+      "weak": null
+    },
+    {
+      "gw": 3,
+      "best": {
+        "formation": "3-5-2",
+        "total": 119,
+        "xi": [
+          {
+            "id": 597,
+            "name": "Suzuki",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Aston Villa",
+            "managerId": 26227,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 330,
+            "name": "Bogle",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Leeds",
+            "managerId": 1425,
+            "points": 14,
+            "minutes": 60
+          },
+          {
+            "id": 504,
+            "name": "Vuskovic",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 1471,
+            "points": 12,
+            "minutes": 90
+          },
+          {
+            "id": 391,
+            "name": "Gvardiol",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Man City",
+            "managerId": 1377,
+            "points": 8,
+            "minutes": 90
+          },
+          {
+            "id": 453,
+            "name": "Barnes",
+            "type": 3,
+            "pos": "MID",
+            "team": "Newcastle",
+            "managerId": 99786,
+            "points": 12,
+            "minutes": 90
+          },
+          {
+            "id": 367,
+            "name": "Gakpo",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 26227,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 68,
+            "name": "Tavernier",
+            "type": 3,
+            "pos": "MID",
+            "team": "Bournemouth",
+            "managerId": 1425,
+            "points": 10,
+            "minutes": 88
+          },
+          {
+            "id": 268,
+            "name": "King",
+            "type": 3,
+            "pos": "MID",
+            "team": "Fulham",
+            "managerId": 1857,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 69,
+            "name": "Scott",
+            "type": 3,
+            "pos": "MID",
+            "team": "Bournemouth",
+            "managerId": 1857,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 379,
+            "name": "Isak",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Liverpool",
+            "managerId": 10375,
+            "points": 13,
+            "minutes": 63
+          },
+          {
+            "id": 411,
+            "name": "Haaland",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Man City",
+            "managerId": 1857,
+            "points": 9,
+            "minutes": 90
+          }
+        ]
+      },
+      "weak": null
+    },
+    {
+      "gw": 4,
+      "best": {
+        "formation": "5-2-3",
+        "total": 136,
+        "xi": [
+          {
+            "id": 1,
+            "name": "Raya",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Arsenal",
+            "managerId": 10210,
+            "points": 14,
+            "minutes": 90
+          },
+          {
+            "id": 330,
+            "name": "Bogle",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Leeds",
+            "managerId": 1425,
+            "points": 15,
+            "minutes": 82
+          },
+          {
+            "id": 116,
+            "name": "Dunk",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 26227,
+            "points": 12,
+            "minutes": 90
+          },
+          {
+            "id": 391,
+            "name": "Gvardiol",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Man City",
+            "managerId": 1377,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 115,
+            "name": "De Cuyper",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 99786,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 4,
+            "name": "Gabriel",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 1377,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 124,
+            "name": "Groß",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brighton",
+            "managerId": 1947,
+            "points": 17,
+            "minutes": 90
+          },
+          {
+            "id": 94,
+            "name": "Schade",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brentford",
+            "managerId": 1471,
+            "points": 15,
+            "minutes": 90
+          },
+          {
+            "id": 165,
+            "name": "João Pedro",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Chelsea",
+            "managerId": 1425,
+            "points": 12,
+            "minutes": 90
+          },
+          {
+            "id": 346,
+            "name": "Calvert-Lewin",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Leeds",
+            "managerId": 10375,
+            "points": 10,
+            "minutes": 77
+          },
+          {
+            "id": 138,
+            "name": "Kostoulas",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Brighton",
+            "managerId": 99786,
+            "points": 10,
+            "minutes": 83
+          }
+        ]
+      },
+      "weak": null
+    },
+    {
+      "gw": 5,
+      "best": {
+        "formation": "3-5-2",
+        "total": 123,
+        "xi": [
+          {
+            "id": 110,
+            "name": "Rushworth",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Coventry City",
+            "managerId": 1530,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 229,
+            "name": "Tarkowski",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Everton",
+            "managerId": 1501,
+            "points": 14,
+            "minutes": 90
+          },
+          {
+            "id": 449,
+            "name": "Hall",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Newcastle",
+            "managerId": 1501,
+            "points": 13,
+            "minutes": 90
+          },
+          {
+            "id": 504,
+            "name": "Vuskovic",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 1471,
+            "points": 8,
+            "minutes": 90
+          },
+          {
+            "id": 397,
+            "name": "Semenyo",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man City",
+            "managerId": 10210,
+            "points": 17,
+            "minutes": 90
+          },
+          {
+            "id": 124,
+            "name": "Groß",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brighton",
+            "managerId": 1947,
+            "points": 14,
+            "minutes": 90
+          },
+          {
+            "id": 428,
+            "name": "Cunha",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man Utd",
+            "managerId": 1425,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 94,
+            "name": "Schade",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brentford",
+            "managerId": 1471,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 453,
+            "name": "Barnes",
+            "type": 3,
+            "pos": "MID",
+            "team": "Newcastle",
+            "managerId": 99786,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 138,
+            "name": "Kostoulas",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Brighton",
+            "managerId": 99786,
+            "points": 10,
+            "minutes": 75
+          },
+          {
+            "id": 379,
+            "name": "Isak",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Liverpool",
+            "managerId": 10375,
+            "points": 8,
+            "minutes": 80
+          }
+        ]
+      },
+      "weak": null
+    },
+    {
+      "gw": 6,
+      "best": {
+        "formation": "3-5-2",
+        "total": 115,
+        "xi": [
+          {
+            "id": 109,
+            "name": "Verbruggen",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Brighton",
+            "managerId": 29975,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 115,
+            "name": "De Cuyper",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 99786,
+            "points": 15,
+            "minutes": 67
+          },
+          {
+            "id": 113,
+            "name": "F.Kadıoğlu",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 10375,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 8,
+            "name": "Calafiori",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 29975,
+            "points": 9,
+            "minutes": 81
+          },
+          {
+            "id": 236,
+            "name": "Dewsbury-Hall",
+            "type": 3,
+            "pos": "MID",
+            "team": "Everton",
+            "managerId": 1947,
+            "points": 13,
+            "minutes": 90
+          },
+          {
+            "id": 428,
+            "name": "Cunha",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man Utd",
+            "managerId": 1425,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 45,
+            "name": "McGinn",
+            "type": 3,
+            "pos": "MID",
+            "team": "Aston Villa",
+            "managerId": 1425,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 399,
+            "name": "Cherki",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man City",
+            "managerId": 26227,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 40,
+            "name": "Rogers",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 1471,
+            "points": 9,
+            "minutes": 83
+          },
+          {
+            "id": 165,
+            "name": "João Pedro",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Chelsea",
+            "managerId": 1425,
+            "points": 12,
+            "minutes": 71
+          },
+          {
+            "id": 166,
+            "name": "N.Jackson",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Aston Villa",
+            "managerId": 26227,
+            "points": 9,
+            "minutes": 90
+          }
+        ]
+      },
+      "weak": {
+        "formation": "5-3-2",
+        "total": 18,
+        "xi": [
+          {
+            "id": 226,
+            "name": "Pickford",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Everton",
+            "managerId": 99786,
+            "points": 1,
+            "minutes": 90,
+            "projected": 7,
+            "gap": -6
+          },
+          {
+            "id": 330,
+            "name": "Bogle",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Leeds",
+            "managerId": 1425,
+            "points": 1,
+            "minutes": 85,
+            "projected": 10,
+            "gap": -9
+          },
+          {
+            "id": 229,
+            "name": "Tarkowski",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Everton",
+            "managerId": 1501,
+            "points": 3,
+            "minutes": 90,
+            "projected": 11,
+            "gap": -8
+          },
+          {
+            "id": 356,
+            "name": "Virgil",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Liverpool",
+            "managerId": 1947,
+            "points": 0,
+            "minutes": 90,
+            "projected": 8,
+            "gap": -8
+          },
+          {
+            "id": 93,
+            "name": "Schuster",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brentford",
+            "managerId": 1530,
+            "points": 1,
+            "minutes": 45,
+            "projected": 8.5,
+            "gap": -7.5
+          },
+          {
+            "id": 305,
+            "name": "Davis",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Ipswich Town",
+            "managerId": 1530,
+            "points": 1,
+            "minutes": 90,
+            "projected": 8,
+            "gap": -7
+          },
+          {
+            "id": 94,
+            "name": "Schade",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brentford",
+            "managerId": 1471,
+            "points": 1,
+            "minutes": 51,
+            "projected": 12,
+            "gap": -11
+          },
+          {
+            "id": 124,
+            "name": "Groß",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brighton",
+            "managerId": 1947,
+            "points": 6,
+            "minutes": 90,
+            "projected": 15.5,
+            "gap": -9.5
+          },
+          {
+            "id": 338,
+            "name": "Ampadu",
+            "type": 3,
+            "pos": "MID",
+            "team": "Leeds",
+            "managerId": 1947,
+            "points": 1,
+            "minutes": 90,
+            "projected": 6,
+            "gap": -5
+          },
+          {
+            "id": 138,
+            "name": "Kostoulas",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Brighton",
+            "managerId": 99786,
+            "points": 1,
+            "minutes": 59,
+            "projected": 10,
+            "gap": -9
+          },
+          {
+            "id": 316,
+            "name": "Emersonn",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Ipswich Town",
+            "managerId": 1425,
+            "points": 2,
+            "minutes": 70,
+            "projected": 7,
+            "gap": -5
+          }
+        ],
+        "projected": 103
+      }
+    },
+    {
+      "gw": 7,
+      "best": {
+        "formation": "3-4-3",
+        "total": 123,
+        "xi": [
+          {
+            "id": 1,
+            "name": "Raya",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Arsenal",
+            "managerId": 10210,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 504,
+            "name": "Vuskovic",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 1471,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 114,
+            "name": "Boscagli",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 26227,
+            "points": 10,
+            "minutes": 80
+          },
+          {
+            "id": 31,
+            "name": "Konsa",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 1377,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 156,
+            "name": "Neto",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 26227,
+            "points": 15,
+            "minutes": 90
+          },
+          {
+            "id": 53,
+            "name": "Manzambi",
+            "type": 3,
+            "pos": "MID",
+            "team": "Aston Villa",
+            "managerId": 1377,
+            "points": 11,
+            "minutes": 71
+          },
+          {
+            "id": 261,
+            "name": "Iwobi",
+            "type": 3,
+            "pos": "MID",
+            "team": "Fulham",
+            "managerId": 1425,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 68,
+            "name": "Tavernier",
+            "type": 3,
+            "pos": "MID",
+            "team": "Bournemouth",
+            "managerId": 1425,
+            "points": 10,
+            "minutes": 78
+          },
+          {
+            "id": 411,
+            "name": "Haaland",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Man City",
+            "managerId": 1857,
+            "points": 13,
+            "minutes": 90
+          },
+          {
+            "id": 79,
+            "name": "Evanilson",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Bournemouth",
+            "managerId": 1501,
+            "points": 12,
+            "minutes": 78
+          },
+          {
+            "id": 138,
+            "name": "Kostoulas",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Brighton",
+            "managerId": 99786,
+            "points": 12,
+            "minutes": 70
+          }
+        ]
+      },
+      "weak": {
+        "formation": "4-5-1",
+        "total": 10,
+        "xi": [
+          {
+            "id": 110,
+            "name": "Rushworth",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Coventry City",
+            "managerId": 1530,
+            "points": 1,
+            "minutes": 90,
+            "projected": 7,
+            "gap": -6
+          },
+          {
+            "id": 229,
+            "name": "Tarkowski",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Everton",
+            "managerId": 1501,
+            "points": 0,
+            "minutes": 90,
+            "projected": 8.5,
+            "gap": -8.5
+          },
+          {
+            "id": 269,
+            "name": "Sessegnon",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Fulham",
+            "managerId": 1530,
+            "points": -2,
+            "minutes": 12,
+            "projected": 3.5,
+            "gap": -5.5
+          },
+          {
+            "id": 204,
+            "name": "Mitchell",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Crystal Palace",
+            "managerId": 10210,
+            "points": 0,
+            "minutes": 90,
+            "projected": 5.5,
+            "gap": -5.5
+          },
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Leeds",
+            "managerId": 1501,
+            "points": 2,
+            "minutes": 90,
+            "projected": 7,
+            "gap": -5
+          },
+          {
+            "id": 397,
+            "name": "Semenyo",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man City",
+            "managerId": 1377,
+            "points": 1,
+            "minutes": 13,
+            "projected": 10,
+            "gap": -9
+          },
+          {
+            "id": 428,
+            "name": "Cunha",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man Utd",
+            "managerId": 1425,
+            "points": 1,
+            "minutes": 6,
+            "projected": 10,
+            "gap": -9
+          },
+          {
+            "id": 45,
+            "name": "McGinn",
+            "type": 3,
+            "pos": "MID",
+            "team": "Aston Villa",
+            "managerId": 1425,
+            "points": 1,
+            "minutes": 45,
+            "projected": 8,
+            "gap": -7
+          },
+          {
+            "id": 236,
+            "name": "Dewsbury-Hall",
+            "type": 3,
+            "pos": "MID",
+            "team": "Everton",
+            "managerId": 1947,
+            "points": 2,
+            "minutes": 90,
+            "projected": 8,
+            "gap": -6
+          },
+          {
+            "id": 105,
+            "name": "Anthony",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brentford",
+            "managerId": 1530,
+            "points": 2,
+            "minutes": 76,
+            "projected": 7.5,
+            "gap": -5.5
+          },
+          {
+            "id": 166,
+            "name": "N.Jackson",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Aston Villa",
+            "managerId": 26227,
+            "points": 2,
+            "minutes": 90,
+            "projected": 7.5,
+            "gap": -5.5
+          }
+        ],
+        "projected": 82.5
+      }
+    },
+    {
+      "gw": 8,
+      "best": {
+        "formation": "5-2-3",
+        "total": 124,
+        "xi": [
+          {
+            "id": 385,
+            "name": "Trafford",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Leeds",
+            "managerId": 1471,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 4,
+            "name": "Gabriel",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 10210,
+            "points": 17,
+            "minutes": 90
+          },
+          {
+            "id": 31,
+            "name": "Konsa",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 1377,
+            "points": 14,
+            "minutes": 90
+          },
+          {
+            "id": 60,
+            "name": "Hill",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Bournemouth",
+            "managerId": 1471,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 10,
+            "name": "White",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 1377,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 61,
+            "name": "Truffert",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Bournemouth",
+            "managerId": 99786,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 264,
+            "name": "Bobb",
+            "type": 3,
+            "pos": "MID",
+            "team": "Fulham",
+            "managerId": 1501,
+            "points": 11,
+            "minutes": 80
+          },
+          {
+            "id": 68,
+            "name": "Tavernier",
+            "type": 3,
+            "pos": "MID",
+            "team": "Bournemouth",
+            "managerId": 1425,
+            "points": 10,
+            "minutes": 86
+          },
+          {
+            "id": 166,
+            "name": "N.Jackson",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Aston Villa",
+            "managerId": 26227,
+            "points": 13,
+            "minutes": 81
+          },
+          {
+            "id": 465,
+            "name": "Osula",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Newcastle",
+            "managerId": 1530,
+            "points": 9,
+            "minutes": 76
+          },
+          {
+            "id": 379,
+            "name": "Isak",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Liverpool",
+            "managerId": 10375,
+            "points": 9,
+            "minutes": 76
+          }
+        ]
+      },
+      "weak": {
+        "formation": "5-4-1",
+        "total": 12,
+        "xi": [
+          {
+            "id": 109,
+            "name": "Verbruggen",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Brighton",
+            "managerId": 29975,
+            "points": 2,
+            "minutes": 90,
+            "projected": 7.5,
+            "gap": -5.5
+          },
+          {
+            "id": 115,
+            "name": "De Cuyper",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 99786,
+            "points": 1,
+            "minutes": 90,
+            "projected": 10.5,
+            "gap": -9.5
+          },
+          {
+            "id": 504,
+            "name": "Vuskovic",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 1471,
+            "points": 1,
+            "minutes": 90,
+            "projected": 9.5,
+            "gap": -8.5
+          },
+          {
+            "id": 114,
+            "name": "Boscagli",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 26227,
+            "points": -1,
+            "minutes": 45,
+            "projected": 7.5,
+            "gap": -8.5
+          },
+          {
+            "id": 113,
+            "name": "F.Kadıoğlu",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 10375,
+            "points": 1,
+            "minutes": 5,
+            "projected": 7.5,
+            "gap": -6.5
+          },
+          {
+            "id": 8,
+            "name": "Calafiori",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 29975,
+            "points": 1,
+            "minutes": 22,
+            "projected": 7.5,
+            "gap": -6.5
+          },
+          {
+            "id": 156,
+            "name": "Neto",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 26227,
+            "points": 3,
+            "minutes": 87,
+            "projected": 10,
+            "gap": -7
+          },
+          {
+            "id": 400,
+            "name": "Doku",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man City",
+            "managerId": 29975,
+            "points": 2,
+            "minutes": 90,
+            "projected": 9,
+            "gap": -7
+          },
+          {
+            "id": 154,
+            "name": "Palmer",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 1471,
+            "points": -1,
+            "minutes": 79,
+            "projected": 5,
+            "gap": -6
+          },
+          {
+            "id": 427,
+            "name": "Mbeumo",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man Utd",
+            "managerId": 99786,
+            "points": 2,
+            "minutes": 90,
+            "projected": 8,
+            "gap": -6
+          },
+          {
+            "id": 526,
+            "name": "Solanke",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Spurs",
+            "managerId": 1857,
+            "points": 1,
+            "minutes": 25,
+            "projected": 5.5,
+            "gap": -4.5
+          }
+        ],
+        "projected": 87.5
+      }
+    },
+    {
+      "gw": 9,
+      "best": {
+        "formation": "5-2-3",
+        "total": 112,
+        "xi": [
+          {
+            "id": 109,
+            "name": "Verbruggen",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Brighton",
+            "managerId": 29975,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 112,
+            "name": "Van Hecke",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Spurs",
+            "managerId": 10375,
+            "points": 15,
+            "minutes": 90
+          },
+          {
+            "id": 31,
+            "name": "Konsa",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 1377,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 85,
+            "name": "Van den Berg",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brentford",
+            "managerId": 26227,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 151,
+            "name": "Acheampong",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Chelsea",
+            "managerId": 1530,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 115,
+            "name": "De Cuyper",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 99786,
+            "points": 9,
+            "minutes": 71
+          },
+          {
+            "id": 40,
+            "name": "Rogers",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 1471,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 183,
+            "name": "Rudoni",
+            "type": 3,
+            "pos": "MID",
+            "team": "Coventry City",
+            "managerId": 1947,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 295,
+            "name": "McBurnie",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Hull City",
+            "managerId": 10375,
+            "points": 12,
+            "minutes": 90
+          },
+          {
+            "id": 79,
+            "name": "Evanilson",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Bournemouth",
+            "managerId": 1501,
+            "points": 9,
+            "minutes": 75
+          },
+          {
+            "id": 249,
+            "name": "Barry",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Everton",
+            "managerId": 1857,
+            "points": 9,
+            "minutes": 79
+          }
+        ]
+      },
+      "weak": {
+        "formation": "3-4-3",
+        "total": 14,
+        "xi": [
+          {
+            "id": 597,
+            "name": "Suzuki",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Aston Villa",
+            "managerId": 26227,
+            "points": 1,
+            "minutes": 90,
+            "projected": 4.7,
+            "gap": -3.7
+          },
+          {
+            "id": 304,
+            "name": "O'Shea",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Ipswich Town",
+            "managerId": 1471,
+            "points": 1,
+            "minutes": 90,
+            "projected": 5.3,
+            "gap": -4.3
+          },
+          {
+            "id": 201,
+            "name": "Muñoz",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Nott'm Forest",
+            "managerId": 1530,
+            "points": 0,
+            "minutes": 45,
+            "projected": 3.3,
+            "gap": -3.3
+          },
+          {
+            "id": 356,
+            "name": "Virgil",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Liverpool",
+            "managerId": 1947,
+            "points": 1,
+            "minutes": 90,
+            "projected": 4.3,
+            "gap": -3.3
+          },
+          {
+            "id": 45,
+            "name": "McGinn",
+            "type": 3,
+            "pos": "MID",
+            "team": "Aston Villa",
+            "managerId": 1530,
+            "points": 0,
+            "minutes": 86,
+            "projected": 5.7,
+            "gap": -5.7
+          },
+          {
+            "id": 427,
+            "name": "Mbeumo",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man Utd",
+            "managerId": 99786,
+            "points": 1,
+            "minutes": 90,
+            "projected": 6,
+            "gap": -5
+          },
+          {
+            "id": 156,
+            "name": "Neto",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 26227,
+            "points": 3,
+            "minutes": 86,
+            "projected": 7.7,
+            "gap": -4.7
+          },
+          {
+            "id": 400,
+            "name": "Doku",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man City",
+            "managerId": 29975,
+            "points": 2,
+            "minutes": 90,
+            "projected": 6.7,
+            "gap": -4.7
+          },
+          {
+            "id": 411,
+            "name": "Haaland",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Man City",
+            "managerId": 1857,
+            "points": 2,
+            "minutes": 90,
+            "projected": 9,
+            "gap": -7
+          },
+          {
+            "id": 598,
+            "name": "Cherif",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Coventry City",
+            "managerId": 10210,
+            "points": 1,
+            "minutes": 18,
+            "projected": 5,
+            "gap": -4
+          },
+          {
+            "id": 379,
+            "name": "Isak",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Liverpool",
+            "managerId": 10375,
+            "points": 2,
+            "minutes": 90,
+            "projected": 6,
+            "gap": -4
+          }
+        ],
+        "projected": 63.7
+      }
+    },
+    {
+      "gw": 10,
+      "best": {
+        "formation": "3-4-3",
+        "total": 125,
+        "xi": [
+          {
+            "id": 385,
+            "name": "Trafford",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Leeds",
+            "managerId": 1471,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 504,
+            "name": "Vuskovic",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 1471,
+            "points": 12,
+            "minutes": 90
+          },
+          {
+            "id": 334,
+            "name": "Muharemović",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Leeds",
+            "managerId": 1857,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Leeds",
+            "managerId": 1501,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 366,
+            "name": "Wirtz",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 1857,
+            "points": 13,
+            "minutes": 90
+          },
+          {
+            "id": 15,
+            "name": "Ødegaard",
+            "type": 3,
+            "pos": "MID",
+            "team": "Arsenal",
+            "managerId": 1377,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 426,
+            "name": "B.Fernandes",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man Utd",
+            "managerId": 1530,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 124,
+            "name": "Groß",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brighton",
+            "managerId": 1947,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 249,
+            "name": "Barry",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Everton",
+            "managerId": 1857,
+            "points": 16,
+            "minutes": 90
+          },
+          {
+            "id": 167,
+            "name": "Delap",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Nott'm Forest",
+            "managerId": 1377,
+            "points": 13,
+            "minutes": 86
+          },
+          {
+            "id": 166,
+            "name": "N.Jackson",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Aston Villa",
+            "managerId": 26227,
+            "points": 11,
+            "minutes": 85
+          }
+        ]
+      },
+      "weak": {
+        "formation": "3-5-2",
+        "total": 13,
+        "xi": [
+          {
+            "id": 597,
+            "name": "Suzuki",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Aston Villa",
+            "managerId": 26227,
+            "points": 0,
+            "minutes": 90,
+            "projected": 3.8,
+            "gap": -3.8
+          },
+          {
+            "id": 149,
+            "name": "Colwill",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Chelsea",
+            "managerId": 26227,
+            "points": 0,
+            "minutes": 45,
+            "projected": 4.2,
+            "gap": -4.2
+          },
+          {
+            "id": 64,
+            "name": "Smith",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Bournemouth",
+            "managerId": 26227,
+            "points": 1,
+            "minutes": 78,
+            "projected": 4.5,
+            "gap": -3.5
+          },
+          {
+            "id": 112,
+            "name": "Van Hecke",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Spurs",
+            "managerId": 10375,
+            "points": 4,
+            "minutes": 90,
+            "projected": 7.2,
+            "gap": -3.2
+          },
+          {
+            "id": 156,
+            "name": "Neto",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 26227,
+            "points": 1,
+            "minutes": 61,
+            "projected": 6.5,
+            "gap": -5.5
+          },
+          {
+            "id": 591,
+            "name": "Enciso",
+            "type": 3,
+            "pos": "MID",
+            "team": "Ipswich Town",
+            "managerId": 10375,
+            "points": 1,
+            "minutes": 90,
+            "projected": 5.5,
+            "gap": -4.5
+          },
+          {
+            "id": 53,
+            "name": "Manzambi",
+            "type": 3,
+            "pos": "MID",
+            "team": "Aston Villa",
+            "managerId": 1377,
+            "points": 2,
+            "minutes": 77,
+            "projected": 6,
+            "gap": -4
+          },
+          {
+            "id": 261,
+            "name": "Iwobi",
+            "type": 3,
+            "pos": "MID",
+            "team": "Fulham",
+            "managerId": 1425,
+            "points": 2,
+            "minutes": 90,
+            "projected": 6,
+            "gap": -4
+          },
+          {
+            "id": 183,
+            "name": "Rudoni",
+            "type": 3,
+            "pos": "MID",
+            "team": "Coventry City",
+            "managerId": 1947,
+            "points": 2,
+            "minutes": 85,
+            "projected": 6,
+            "gap": -4
+          },
+          {
+            "id": 106,
+            "name": "Thiago",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Brentford",
+            "managerId": 1947,
+            "points": -2,
+            "minutes": 22,
+            "projected": 5.5,
+            "gap": -7.5
+          },
+          {
+            "id": 411,
+            "name": "Haaland",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Man City",
+            "managerId": 1857,
+            "points": 2,
+            "minutes": 90,
+            "projected": 7.2,
+            "gap": -5.2
+          }
+        ],
+        "projected": 62.4
+      }
+    },
+    {
+      "gw": 11,
+      "best": {
+        "formation": "3-5-2",
+        "total": 129,
+        "xi": [
+          {
+            "id": 529,
+            "name": "Roefs",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Sunderland",
+            "managerId": 1377,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 60,
+            "name": "Hill",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Bournemouth",
+            "managerId": 1471,
+            "points": 14,
+            "minutes": 90
+          },
+          {
+            "id": 499,
+            "name": "Pedro Porro",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Spurs",
+            "managerId": 29975,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 611,
+            "name": "Wan-Bissaka",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Aston Villa",
+            "managerId": 1501,
+            "points": 8,
+            "minutes": 90
+          },
+          {
+            "id": 86,
+            "name": "Lewis-Potter",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brentford",
+            "managerId": 10210,
+            "points": 16,
+            "minutes": 73
+          },
+          {
+            "id": 366,
+            "name": "Wirtz",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 1857,
+            "points": 14,
+            "minutes": 90
+          },
+          {
+            "id": 211,
+            "name": "Yeremy",
+            "type": 3,
+            "pos": "MID",
+            "team": "Crystal Palace",
+            "managerId": 26227,
+            "points": 12,
+            "minutes": 78
+          },
+          {
+            "id": 481,
+            "name": "Anderson",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man City",
+            "managerId": 1857,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 183,
+            "name": "Rudoni",
+            "type": 3,
+            "pos": "MID",
+            "team": "Coventry City",
+            "managerId": 1947,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 295,
+            "name": "McBurnie",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Hull City",
+            "managerId": 10375,
+            "points": 13,
+            "minutes": 90
+          },
+          {
+            "id": 222,
+            "name": "Strand Larsen",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Crystal Palace",
+            "managerId": 99786,
+            "points": 10,
+            "minutes": 78
+          }
+        ]
+      },
+      "weak": {
+        "formation": "5-2-3",
+        "total": 7,
+        "xi": [
+          {
+            "id": 385,
+            "name": "Trafford",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Leeds",
+            "managerId": 1471,
+            "points": 2,
+            "minutes": 90,
+            "projected": 7.3,
+            "gap": -5.3
+          },
+          {
+            "id": 31,
+            "name": "Konsa",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 1377,
+            "points": 1,
+            "minutes": 90,
+            "projected": 10.7,
+            "gap": -9.7
+          },
+          {
+            "id": 4,
+            "name": "Gabriel",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 10210,
+            "points": 1,
+            "minutes": 90,
+            "projected": 10.3,
+            "gap": -9.3
+          },
+          {
+            "id": 229,
+            "name": "Tarkowski",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Everton",
+            "managerId": 1501,
+            "points": -4,
+            "minutes": 39,
+            "projected": 3.3,
+            "gap": -7.3
+          },
+          {
+            "id": 119,
+            "name": "Costinha",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 26227,
+            "points": -2,
+            "minutes": 88,
+            "projected": 4.7,
+            "gap": -6.7
+          },
+          {
+            "id": 504,
+            "name": "Vuskovic",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 1471,
+            "points": 0,
+            "minutes": 90,
+            "projected": 6.3,
+            "gap": -6.3
+          },
+          {
+            "id": 542,
+            "name": "E.Le Fée",
+            "type": 3,
+            "pos": "MID",
+            "team": "Sunderland",
+            "managerId": 1471,
+            "points": 3,
+            "minutes": 90,
+            "projected": 7.3,
+            "gap": -4.3
+          },
+          {
+            "id": 45,
+            "name": "McGinn",
+            "type": 3,
+            "pos": "MID",
+            "team": "Aston Villa",
+            "managerId": 29975,
+            "points": 1,
+            "minutes": 30,
+            "projected": 5.3,
+            "gap": -4.3
+          },
+          {
+            "id": 166,
+            "name": "N.Jackson",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Aston Villa",
+            "managerId": 26227,
+            "points": 2,
+            "minutes": 72,
+            "projected": 11,
+            "gap": -9
+          },
+          {
+            "id": 249,
+            "name": "Barry",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Everton",
+            "managerId": 1857,
+            "points": 2,
+            "minutes": 68,
+            "projected": 9,
+            "gap": -7
+          },
+          {
+            "id": 167,
+            "name": "Delap",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Nott'm Forest",
+            "managerId": 1377,
+            "points": 1,
+            "minutes": 90,
+            "projected": 5.7,
+            "gap": -4.7
+          }
+        ],
+        "projected": 80.9
+      }
+    },
+    {
+      "gw": 12,
+      "best": {
+        "formation": "3-4-3",
+        "total": 121,
+        "xi": [
+          {
+            "id": 385,
+            "name": "Trafford",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Leeds",
+            "managerId": 1471,
+            "points": 7,
+            "minutes": 90
+          },
+          {
+            "id": 87,
+            "name": "Ajer",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brentford",
+            "managerId": 10210,
+            "points": 14,
+            "minutes": 90
+          },
+          {
+            "id": 331,
+            "name": "Gudmundsson",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Leeds",
+            "managerId": 99786,
+            "points": 11,
+            "minutes": 82
+          },
+          {
+            "id": 449,
+            "name": "Hall",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Newcastle",
+            "managerId": 1501,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 480,
+            "name": "Gibbs-White",
+            "type": 3,
+            "pos": "MID",
+            "team": "Nott'm Forest",
+            "managerId": 1501,
+            "points": 13,
+            "minutes": 90
+          },
+          {
+            "id": 68,
+            "name": "Tavernier",
+            "type": 3,
+            "pos": "MID",
+            "team": "Bournemouth",
+            "managerId": 1425,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 368,
+            "name": "Szoboszlai",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 1501,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 210,
+            "name": "Wharton",
+            "type": 3,
+            "pos": "MID",
+            "team": "Crystal Palace",
+            "managerId": 10375,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 170,
+            "name": "Emegha",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Chelsea",
+            "managerId": 1471,
+            "points": 12,
+            "minutes": 45
+          },
+          {
+            "id": 108,
+            "name": "Wilson",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Brentford",
+            "managerId": 1530,
+            "points": 12,
+            "minutes": 52
+          },
+          {
+            "id": 295,
+            "name": "McBurnie",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Hull City",
+            "managerId": 10375,
+            "points": 12,
+            "minutes": 83
+          }
+        ]
+      },
+      "weak": {
+        "formation": "5-3-2",
+        "total": 12,
+        "xi": [
+          {
+            "id": 529,
+            "name": "Roefs",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Sunderland",
+            "managerId": 1501,
+            "points": 1,
+            "minutes": 90,
+            "projected": 7,
+            "gap": -6
+          },
+          {
+            "id": 145,
+            "name": "Fofana",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Chelsea",
+            "managerId": 1947,
+            "points": -1,
+            "minutes": 55,
+            "projected": 4.7,
+            "gap": -5.7
+          },
+          {
+            "id": 31,
+            "name": "Konsa",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 1377,
+            "points": 1,
+            "minutes": 90,
+            "projected": 6.3,
+            "gap": -5.3
+          },
+          {
+            "id": 504,
+            "name": "Vuskovic",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 1471,
+            "points": 1,
+            "minutes": 43,
+            "projected": 6,
+            "gap": -5
+          },
+          {
+            "id": 533,
+            "name": "Mukiele",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Sunderland",
+            "managerId": 26227,
+            "points": 1,
+            "minutes": 90,
+            "projected": 5.7,
+            "gap": -4.7
+          },
+          {
+            "id": 580,
+            "name": "Araujo",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Liverpool",
+            "managerId": 29975,
+            "points": 1,
+            "minutes": 16,
+            "projected": 5.7,
+            "gap": -4.7
+          },
+          {
+            "id": 542,
+            "name": "E.Le Fée",
+            "type": 3,
+            "pos": "MID",
+            "team": "Sunderland",
+            "managerId": 1471,
+            "points": 1,
+            "minutes": 68,
+            "projected": 7.3,
+            "gap": -6.3
+          },
+          {
+            "id": 15,
+            "name": "Ødegaard",
+            "type": 3,
+            "pos": "MID",
+            "team": "Arsenal",
+            "managerId": 1377,
+            "points": 1,
+            "minutes": 57,
+            "projected": 6.3,
+            "gap": -5.3
+          },
+          {
+            "id": 183,
+            "name": "Rudoni",
+            "type": 3,
+            "pos": "MID",
+            "team": "Coventry City",
+            "managerId": 1947,
+            "points": 2,
+            "minutes": 62,
+            "projected": 7,
+            "gap": -5
+          },
+          {
+            "id": 249,
+            "name": "Barry",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Everton",
+            "managerId": 1857,
+            "points": 2,
+            "minutes": 90,
+            "projected": 9,
+            "gap": -7
+          },
+          {
+            "id": 166,
+            "name": "N.Jackson",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Aston Villa",
+            "managerId": 26227,
+            "points": 2,
+            "minutes": 82,
+            "projected": 7.3,
+            "gap": -5.3
+          }
+        ],
+        "projected": 72.3
+      }
+    },
+    {
+      "gw": 13,
+      "best": {
+        "formation": "4-4-2",
+        "total": 114,
+        "xi": [
+          {
+            "id": 109,
+            "name": "Verbruggen",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Brighton",
+            "managerId": 29975,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 113,
+            "name": "F.Kadıoğlu",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 10375,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 389,
+            "name": "Matheus N.",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Man City",
+            "managerId": 1377,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 388,
+            "name": "Guéhi",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Man City",
+            "managerId": 1425,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 555,
+            "name": "Silva",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Bournemouth",
+            "managerId": 1947,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 453,
+            "name": "Barnes",
+            "type": 3,
+            "pos": "MID",
+            "team": "Newcastle",
+            "managerId": 99786,
+            "points": 15,
+            "minutes": 90
+          },
+          {
+            "id": 155,
+            "name": "Enzo",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man City",
+            "managerId": 1377,
+            "points": 11,
+            "minutes": 81
+          },
+          {
+            "id": 366,
+            "name": "Wirtz",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 1857,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 183,
+            "name": "Rudoni",
+            "type": 3,
+            "pos": "MID",
+            "team": "Coventry City",
+            "managerId": 1947,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 194,
+            "name": "Thomas-Asante",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Coventry City",
+            "managerId": 1947,
+            "points": 13,
+            "minutes": 90
+          },
+          {
+            "id": 411,
+            "name": "Haaland",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Man City",
+            "managerId": 1857,
+            "points": 8,
+            "minutes": 90
+          }
+        ]
+      },
+      "weak": {
+        "formation": "3-4-3",
+        "total": 12,
+        "xi": [
+          {
+            "id": 385,
+            "name": "Trafford",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Leeds",
+            "managerId": 1471,
+            "points": 1,
+            "minutes": 90,
+            "projected": 6.3,
+            "gap": -5.3
+          },
+          {
+            "id": 599,
+            "name": "Elvedi",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Leeds",
+            "managerId": 1471,
+            "points": 1,
+            "minutes": 77,
+            "projected": 6.7,
+            "gap": -5.7
+          },
+          {
+            "id": 112,
+            "name": "Van Hecke",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Spurs",
+            "managerId": 10375,
+            "points": 0,
+            "minutes": 45,
+            "projected": 5.7,
+            "gap": -5.7
+          },
+          {
+            "id": 87,
+            "name": "Ajer",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brentford",
+            "managerId": 10210,
+            "points": 2,
+            "minutes": 90,
+            "projected": 7.3,
+            "gap": -5.3
+          },
+          {
+            "id": 52,
+            "name": "Alysson",
+            "type": 3,
+            "pos": "MID",
+            "team": "Aston Villa",
+            "managerId": 1530,
+            "points": 1,
+            "minutes": 45,
+            "projected": 8.7,
+            "gap": -7.7
+          },
+          {
+            "id": 68,
+            "name": "Tavernier",
+            "type": 3,
+            "pos": "MID",
+            "team": "Bournemouth",
+            "managerId": 1425,
+            "points": 1,
+            "minutes": 28,
+            "projected": 7,
+            "gap": -6
+          },
+          {
+            "id": 336,
+            "name": "Okafor",
+            "type": 3,
+            "pos": "MID",
+            "team": "Leeds",
+            "managerId": 1377,
+            "points": 2,
+            "minutes": 69,
+            "projected": 7.7,
+            "gap": -5.7
+          },
+          {
+            "id": 368,
+            "name": "Szoboszlai",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 1501,
+            "points": 2,
+            "minutes": 90,
+            "projected": 6.8,
+            "gap": -4.8
+          },
+          {
+            "id": 167,
+            "name": "Delap",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Nott'm Forest",
+            "managerId": 1377,
+            "points": 0,
+            "minutes": 59,
+            "projected": 6,
+            "gap": -6
+          },
+          {
+            "id": 222,
+            "name": "Strand Larsen",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Crystal Palace",
+            "managerId": 99786,
+            "points": 0,
+            "minutes": 21,
+            "projected": 6,
+            "gap": -6
+          },
+          {
+            "id": 79,
+            "name": "Evanilson",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Bournemouth",
+            "managerId": 1501,
+            "points": 2,
+            "minutes": 78,
+            "projected": 7.3,
+            "gap": -5.3
+          }
+        ],
+        "projected": 75.5
+      }
+    },
+    {
+      "gw": 14,
+      "best": {
+        "formation": "3-5-2",
+        "total": 131,
+        "xi": [
+          {
+            "id": 529,
+            "name": "Roefs",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Sunderland",
+            "managerId": 1501,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 472,
+            "name": "Murillo",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Nott'm Forest",
+            "managerId": 1947,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 4,
+            "name": "Gabriel",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Arsenal",
+            "managerId": 10210,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 504,
+            "name": "Vuskovic",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 1501,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 426,
+            "name": "B.Fernandes",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man Utd",
+            "managerId": 1530,
+            "points": 16,
+            "minutes": 90
+          },
+          {
+            "id": 159,
+            "name": "Caicedo",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 10375,
+            "points": 16,
+            "minutes": 90
+          },
+          {
+            "id": 428,
+            "name": "Cunha",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man Utd",
+            "managerId": 1425,
+            "points": 14,
+            "minutes": 68
+          },
+          {
+            "id": 236,
+            "name": "Dewsbury-Hall",
+            "type": 3,
+            "pos": "MID",
+            "team": "Everton",
+            "managerId": 1947,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 512,
+            "name": "Kudus",
+            "type": 3,
+            "pos": "MID",
+            "team": "Spurs",
+            "managerId": 10375,
+            "points": 10,
+            "minutes": 88
+          },
+          {
+            "id": 346,
+            "name": "Calvert-Lewin",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Leeds",
+            "managerId": 10375,
+            "points": 13,
+            "minutes": 90
+          },
+          {
+            "id": 223,
+            "name": "Mateta",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Crystal Palace",
+            "managerId": 29975,
+            "points": 13,
+            "minutes": 77
+          }
+        ]
+      },
+      "weak": {
+        "formation": "4-5-1",
+        "total": 13,
+        "xi": [
+          {
+            "id": 57,
+            "name": "Petrović",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Bournemouth",
+            "managerId": 1377,
+            "points": 1,
+            "minutes": 90,
+            "projected": 4.2,
+            "gap": -3.2
+          },
+          {
+            "id": 60,
+            "name": "Hill",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Bournemouth",
+            "managerId": 1471,
+            "points": 1,
+            "minutes": 90,
+            "projected": 7.5,
+            "gap": -6.5
+          },
+          {
+            "id": 555,
+            "name": "Silva",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Bournemouth",
+            "managerId": 1947,
+            "points": 1,
+            "minutes": 90,
+            "projected": 6,
+            "gap": -5
+          },
+          {
+            "id": 87,
+            "name": "Ajer",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brentford",
+            "managerId": 10210,
+            "points": 2,
+            "minutes": 90,
+            "projected": 6,
+            "gap": -4
+          },
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Leeds",
+            "managerId": 1377,
+            "points": 1,
+            "minutes": 75,
+            "projected": 4.8,
+            "gap": -3.8
+          },
+          {
+            "id": 366,
+            "name": "Wirtz",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 1857,
+            "points": 2,
+            "minutes": 82,
+            "projected": 11,
+            "gap": -9
+          },
+          {
+            "id": 628,
+            "name": "Barcola",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 10210,
+            "points": -2,
+            "minutes": 59,
+            "projected": 4.8,
+            "gap": -6.8
+          },
+          {
+            "id": 453,
+            "name": "Barnes",
+            "type": 3,
+            "pos": "MID",
+            "team": "Newcastle",
+            "managerId": 99786,
+            "points": 2,
+            "minutes": 90,
+            "projected": 8.2,
+            "gap": -6.2
+          },
+          {
+            "id": 336,
+            "name": "Okafor",
+            "type": 3,
+            "pos": "MID",
+            "team": "Leeds",
+            "managerId": 1377,
+            "points": 1,
+            "minutes": 45,
+            "projected": 6.2,
+            "gap": -5.2
+          },
+          {
+            "id": 368,
+            "name": "Szoboszlai",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 1501,
+            "points": 2,
+            "minutes": 90,
+            "projected": 7,
+            "gap": -5
+          },
+          {
+            "id": 79,
+            "name": "Evanilson",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Bournemouth",
+            "managerId": 1501,
+            "points": 2,
+            "minutes": 90,
+            "projected": 6,
+            "gap": -4
+          }
+        ],
+        "projected": 71.7
+      }
+    },
+    {
+      "gw": 15,
+      "best": {
+        "formation": "3-4-3",
+        "total": 130,
+        "xi": [
+          {
+            "id": 385,
+            "name": "Trafford",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Leeds",
+            "managerId": 1471,
+            "points": 11,
+            "minutes": 90
+          },
+          {
+            "id": 449,
+            "name": "Hall",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Newcastle",
+            "managerId": 1501,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 279,
+            "name": "Ajayi",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Hull City",
+            "managerId": 10375,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 362,
+            "name": "Jacquet",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Liverpool",
+            "managerId": 1425,
+            "points": 8,
+            "minutes": 90
+          },
+          {
+            "id": 15,
+            "name": "Ødegaard",
+            "type": 3,
+            "pos": "MID",
+            "team": "Arsenal",
+            "managerId": 1377,
+            "points": 15,
+            "minutes": 90
+          },
+          {
+            "id": 52,
+            "name": "Alysson",
+            "type": 3,
+            "pos": "MID",
+            "team": "Aston Villa",
+            "managerId": 1530,
+            "points": 13,
+            "minutes": 15
+          },
+          {
+            "id": 53,
+            "name": "Manzambi",
+            "type": 3,
+            "pos": "MID",
+            "team": "Aston Villa",
+            "managerId": 1377,
+            "points": 11,
+            "minutes": 55
+          },
+          {
+            "id": 40,
+            "name": "Rogers",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 1471,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 166,
+            "name": "N.Jackson",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Aston Villa",
+            "managerId": 26227,
+            "points": 20,
+            "minutes": 90
+          },
+          {
+            "id": 223,
+            "name": "Mateta",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Crystal Palace",
+            "managerId": 29975,
+            "points": 13,
+            "minutes": 90
+          },
+          {
+            "id": 167,
+            "name": "Delap",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Nott'm Forest",
+            "managerId": 1377,
+            "points": 11,
+            "minutes": 83
+          }
+        ]
+      },
+      "weak": {
+        "formation": "3-5-2",
+        "total": 16,
+        "xi": [
+          {
+            "id": 496,
+            "name": "Kinsky",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Spurs",
+            "managerId": 1425,
+            "points": 0,
+            "minutes": 90,
+            "projected": 4.8,
+            "gap": -4.8
+          },
+          {
+            "id": 472,
+            "name": "Murillo",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Nott'm Forest",
+            "managerId": 1947,
+            "points": 0,
+            "minutes": 90,
+            "projected": 4.5,
+            "gap": -4.5
+          },
+          {
+            "id": 502,
+            "name": "Robertson",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Spurs",
+            "managerId": 1425,
+            "points": 1,
+            "minutes": 70,
+            "projected": 4.5,
+            "gap": -3.5
+          },
+          {
+            "id": 555,
+            "name": "Silva",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Bournemouth",
+            "managerId": 1947,
+            "points": 2,
+            "minutes": 90,
+            "projected": 5.5,
+            "gap": -3.5
+          },
+          {
+            "id": 183,
+            "name": "Rudoni",
+            "type": 3,
+            "pos": "MID",
+            "team": "Coventry City",
+            "managerId": 1947,
+            "points": 2,
+            "minutes": 90,
+            "projected": 7.5,
+            "gap": -5.5
+          },
+          {
+            "id": 366,
+            "name": "Wirtz",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 1857,
+            "points": 3,
+            "minutes": 90,
+            "projected": 8.2,
+            "gap": -5.2
+          },
+          {
+            "id": 453,
+            "name": "Barnes",
+            "type": 3,
+            "pos": "MID",
+            "team": "Newcastle",
+            "managerId": 99786,
+            "points": 3,
+            "minutes": 75,
+            "projected": 8.2,
+            "gap": -5.2
+          },
+          {
+            "id": 159,
+            "name": "Caicedo",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 10375,
+            "points": 1,
+            "minutes": 75,
+            "projected": 6,
+            "gap": -5
+          },
+          {
+            "id": 14,
+            "name": "Eze",
+            "type": 3,
+            "pos": "MID",
+            "team": "Arsenal",
+            "managerId": 99786,
+            "points": 1,
+            "minutes": 8,
+            "projected": 6,
+            "gap": -5
+          },
+          {
+            "id": 346,
+            "name": "Calvert-Lewin",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Leeds",
+            "managerId": 10375,
+            "points": 2,
+            "minutes": 90,
+            "projected": 7.8,
+            "gap": -5.8
+          },
+          {
+            "id": 170,
+            "name": "Emegha",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Chelsea",
+            "managerId": 1471,
+            "points": 1,
+            "minutes": 25,
+            "projected": 6.5,
+            "gap": -5.5
+          }
+        ],
+        "projected": 69.5
+      }
+    },
+    {
+      "gw": 16,
+      "best": {
+        "formation": "3-5-2",
+        "total": 144,
+        "xi": [
+          {
+            "id": 109,
+            "name": "Verbruggen",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Brighton",
+            "managerId": 29975,
+            "points": 8,
+            "minutes": 90
+          },
+          {
+            "id": 115,
+            "name": "De Cuyper",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 99786,
+            "points": 14,
+            "minutes": 86
+          },
+          {
+            "id": 555,
+            "name": "Silva",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Bournemouth",
+            "managerId": 1947,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 114,
+            "name": "Boscagli",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 1425,
+            "points": 9,
+            "minutes": 90
+          },
+          {
+            "id": 453,
+            "name": "Barnes",
+            "type": 3,
+            "pos": "MID",
+            "team": "Newcastle",
+            "managerId": 99786,
+            "points": 18,
+            "minutes": 90
+          },
+          {
+            "id": 127,
+            "name": "Gomez",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brighton",
+            "managerId": 1530,
+            "points": 16,
+            "minutes": 79
+          },
+          {
+            "id": 426,
+            "name": "B.Fernandes",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man Utd",
+            "managerId": 1530,
+            "points": 15,
+            "minutes": 90
+          },
+          {
+            "id": 52,
+            "name": "Alysson",
+            "type": 3,
+            "pos": "MID",
+            "team": "Aston Villa",
+            "managerId": 1530,
+            "points": 15,
+            "minutes": 72
+          },
+          {
+            "id": 367,
+            "name": "Gakpo",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 26227,
+            "points": 15,
+            "minutes": 87
+          },
+          {
+            "id": 411,
+            "name": "Haaland",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Man City",
+            "managerId": 1857,
+            "points": 13,
+            "minutes": 90
+          },
+          {
+            "id": 346,
+            "name": "Calvert-Lewin",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Leeds",
+            "managerId": 10375,
+            "points": 11,
+            "minutes": 90
+          }
+        ]
+      },
+      "weak": {
+        "formation": "5-3-2",
+        "total": 10,
+        "xi": [
+          {
+            "id": 82,
+            "name": "Kelleher",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Brentford",
+            "managerId": 1501,
+            "points": -4,
+            "minutes": 30,
+            "projected": 6.4,
+            "gap": -10.4
+          },
+          {
+            "id": 279,
+            "name": "Ajayi",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Hull City",
+            "managerId": 10375,
+            "points": 1,
+            "minutes": 90,
+            "projected": 6,
+            "gap": -5
+          },
+          {
+            "id": 85,
+            "name": "Van den Berg",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brentford",
+            "managerId": 26227,
+            "points": 0,
+            "minutes": 90,
+            "projected": 5,
+            "gap": -5
+          },
+          {
+            "id": 88,
+            "name": "Kayode",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brentford",
+            "managerId": 99786,
+            "points": 0,
+            "minutes": 90,
+            "projected": 5,
+            "gap": -5
+          },
+          {
+            "id": 539,
+            "name": "O'Nien",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Sunderland",
+            "managerId": 1857,
+            "points": 1,
+            "minutes": 90,
+            "projected": 5.6,
+            "gap": -4.6
+          },
+          {
+            "id": 445,
+            "name": "Thiaw",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Newcastle",
+            "managerId": 10210,
+            "points": 2,
+            "minutes": 90,
+            "projected": 6,
+            "gap": -4
+          },
+          {
+            "id": 183,
+            "name": "Rudoni",
+            "type": 3,
+            "pos": "MID",
+            "team": "Coventry City",
+            "managerId": 1947,
+            "points": 2,
+            "minutes": 63,
+            "projected": 6.4,
+            "gap": -4.4
+          },
+          {
+            "id": 86,
+            "name": "Lewis-Potter",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brentford",
+            "managerId": 10210,
+            "points": 2,
+            "minutes": 62,
+            "projected": 6.4,
+            "gap": -4.4
+          },
+          {
+            "id": 156,
+            "name": "Neto",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 26227,
+            "points": 2,
+            "minutes": 90,
+            "projected": 6,
+            "gap": -4
+          },
+          {
+            "id": 223,
+            "name": "Mateta",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Crystal Palace",
+            "managerId": 29975,
+            "points": 2,
+            "minutes": 90,
+            "projected": 6.6,
+            "gap": -4.6
+          },
+          {
+            "id": 271,
+            "name": "Muniz",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Fulham",
+            "managerId": 1471,
+            "points": 2,
+            "minutes": 67,
+            "projected": 5.8,
+            "gap": -3.8
+          }
+        ],
+        "projected": 65.2
+      }
+    },
+    {
+      "gw": 17,
+      "best": {
+        "formation": "3-4-3",
+        "total": 124,
+        "xi": [
+          {
+            "id": 597,
+            "name": "Suzuki",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Aston Villa",
+            "managerId": 26227,
+            "points": 8,
+            "minutes": 90
+          },
+          {
+            "id": 85,
+            "name": "Van den Berg",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brentford",
+            "managerId": 26227,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 115,
+            "name": "De Cuyper",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 99786,
+            "points": 10,
+            "minutes": 80
+          },
+          {
+            "id": 114,
+            "name": "Boscagli",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 1425,
+            "points": 9,
+            "minutes": 62
+          },
+          {
+            "id": 123,
+            "name": "Hinshelwood",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brighton",
+            "managerId": 29975,
+            "points": 16,
+            "minutes": 90
+          },
+          {
+            "id": 429,
+            "name": "Rashford",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man Utd",
+            "managerId": 1857,
+            "points": 11,
+            "minutes": 87
+          },
+          {
+            "id": 368,
+            "name": "Szoboszlai",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 1501,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 515,
+            "name": "Maddison",
+            "type": 3,
+            "pos": "MID",
+            "team": "Spurs",
+            "managerId": 29975,
+            "points": 10,
+            "minutes": 73
+          },
+          {
+            "id": 165,
+            "name": "João Pedro",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Chelsea",
+            "managerId": 1425,
+            "points": 17,
+            "minutes": 65
+          },
+          {
+            "id": 411,
+            "name": "Haaland",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Man City",
+            "managerId": 1857,
+            "points": 12,
+            "minutes": 90
+          },
+          {
+            "id": 138,
+            "name": "Kostoulas",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Brighton",
+            "managerId": 99786,
+            "points": 11,
+            "minutes": 70
+          }
+        ]
+      },
+      "weak": {
+        "formation": "3-5-2",
+        "total": 15,
+        "xi": [
+          {
+            "id": 385,
+            "name": "Trafford",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Leeds",
+            "managerId": 1471,
+            "points": 2,
+            "minutes": 90,
+            "projected": 5.4,
+            "gap": -3.4
+          },
+          {
+            "id": 449,
+            "name": "Hall",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Newcastle",
+            "managerId": 1501,
+            "points": 1,
+            "minutes": 90,
+            "projected": 6.2,
+            "gap": -5.2
+          },
+          {
+            "id": 334,
+            "name": "Muharemović",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Leeds",
+            "managerId": 1857,
+            "points": 1,
+            "minutes": 90,
+            "projected": 5.4,
+            "gap": -4.4
+          },
+          {
+            "id": 445,
+            "name": "Thiaw",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Newcastle",
+            "managerId": 10210,
+            "points": 1,
+            "minutes": 71,
+            "projected": 5,
+            "gap": -4
+          },
+          {
+            "id": 453,
+            "name": "Barnes",
+            "type": 3,
+            "pos": "MID",
+            "team": "Newcastle",
+            "managerId": 99786,
+            "points": 2,
+            "minutes": 84,
+            "projected": 9.4,
+            "gap": -7.4
+          },
+          {
+            "id": 95,
+            "name": "O.Dango",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brentford",
+            "managerId": 1530,
+            "points": 1,
+            "minutes": 58,
+            "projected": 7.8,
+            "gap": -6.8
+          },
+          {
+            "id": 636,
+            "name": "Osorio",
+            "type": 3,
+            "pos": "MID",
+            "team": "Crystal Palace",
+            "managerId": 1471,
+            "points": 1,
+            "minutes": 86,
+            "projected": 6.6,
+            "gap": -5.6
+          },
+          {
+            "id": 127,
+            "name": "Gomez",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brighton",
+            "managerId": 1530,
+            "points": 2,
+            "minutes": 70,
+            "projected": 7,
+            "gap": -5
+          },
+          {
+            "id": 366,
+            "name": "Wirtz",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 1857,
+            "points": 1,
+            "minutes": 19,
+            "projected": 5.6,
+            "gap": -4.6
+          },
+          {
+            "id": 346,
+            "name": "Calvert-Lewin",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Leeds",
+            "managerId": 10375,
+            "points": 2,
+            "minutes": 90,
+            "projected": 7,
+            "gap": -5
+          },
+          {
+            "id": 167,
+            "name": "Delap",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Nott'm Forest",
+            "managerId": 1377,
+            "points": 1,
+            "minutes": 90,
+            "projected": 4.8,
+            "gap": -3.8
+          }
+        ],
+        "projected": 70.2
+      }
+    },
+    {
+      "gw": 18,
+      "best": {
+        "formation": "4-5-1",
+        "total": 143,
+        "xi": [
+          {
+            "id": 57,
+            "name": "Petrović",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Bournemouth",
+            "managerId": 1377,
+            "points": 6,
+            "minutes": 90
+          },
+          {
+            "id": 599,
+            "name": "Elvedi",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Leeds",
+            "managerId": 1471,
+            "points": 14,
+            "minutes": 78
+          },
+          {
+            "id": 332,
+            "name": "Justin",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Leeds",
+            "managerId": 1377,
+            "points": 12,
+            "minutes": 66
+          },
+          {
+            "id": 388,
+            "name": "Guéhi",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Man City",
+            "managerId": 1425,
+            "points": 10,
+            "minutes": 90
+          },
+          {
+            "id": 144,
+            "name": "Gusto",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Chelsea",
+            "managerId": 1947,
+            "points": 10,
+            "minutes": 70
+          },
+          {
+            "id": 40,
+            "name": "Rogers",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 1471,
+            "points": 16,
+            "minutes": 90
+          },
+          {
+            "id": 366,
+            "name": "Wirtz",
+            "type": 3,
+            "pos": "MID",
+            "team": "Liverpool",
+            "managerId": 1857,
+            "points": 16,
+            "minutes": 90
+          },
+          {
+            "id": 159,
+            "name": "Caicedo",
+            "type": 3,
+            "pos": "MID",
+            "team": "Chelsea",
+            "managerId": 10375,
+            "points": 15,
+            "minutes": 83
+          },
+          {
+            "id": 453,
+            "name": "Barnes",
+            "type": 3,
+            "pos": "MID",
+            "team": "Newcastle",
+            "managerId": 99786,
+            "points": 15,
+            "minutes": 90
+          },
+          {
+            "id": 70,
+            "name": "Kluivert",
+            "type": 3,
+            "pos": "MID",
+            "team": "Bournemouth",
+            "managerId": 1530,
+            "points": 14,
+            "minutes": 90
+          },
+          {
+            "id": 106,
+            "name": "Thiago",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Brentford",
+            "managerId": 1947,
+            "points": 15,
+            "minutes": 90
+          }
+        ]
+      },
+      "weak": {
+        "formation": "5-3-2",
+        "total": 7,
+        "xi": [
+          {
+            "id": 571,
+            "name": "Tzolakis",
+            "type": 1,
+            "pos": "GKP",
+            "team": "Hull City",
+            "managerId": 99786,
+            "points": 0,
+            "minutes": 90,
+            "projected": 4.8,
+            "gap": -4.8
+          },
+          {
+            "id": 279,
+            "name": "Ajayi",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Hull City",
+            "managerId": 10375,
+            "points": -1,
+            "minutes": 90,
+            "projected": 4.8,
+            "gap": -5.8
+          },
+          {
+            "id": 539,
+            "name": "O'Nien",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Sunderland",
+            "managerId": 1857,
+            "points": 0,
+            "minutes": 90,
+            "projected": 5.5,
+            "gap": -5.5
+          },
+          {
+            "id": 60,
+            "name": "Hill",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Bournemouth",
+            "managerId": 1471,
+            "points": 0,
+            "minutes": 44,
+            "projected": 5,
+            "gap": -5
+          },
+          {
+            "id": 534,
+            "name": "Hume",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Sunderland",
+            "managerId": 29975,
+            "points": 1,
+            "minutes": 90,
+            "projected": 5.8,
+            "gap": -4.8
+          },
+          {
+            "id": 115,
+            "name": "De Cuyper",
+            "type": 2,
+            "pos": "DEF",
+            "team": "Brighton",
+            "managerId": 99786,
+            "points": 2,
+            "minutes": 67,
+            "projected": 6.5,
+            "gap": -4.5
+          },
+          {
+            "id": 515,
+            "name": "Maddison",
+            "type": 3,
+            "pos": "MID",
+            "team": "Spurs",
+            "managerId": 29975,
+            "points": 0,
+            "minutes": 17,
+            "projected": 6.5,
+            "gap": -6.5
+          },
+          {
+            "id": 155,
+            "name": "Enzo",
+            "type": 3,
+            "pos": "MID",
+            "team": "Man City",
+            "managerId": 1377,
+            "points": 0,
+            "minutes": 26,
+            "projected": 5.3,
+            "gap": -5.3
+          },
+          {
+            "id": 95,
+            "name": "O.Dango",
+            "type": 3,
+            "pos": "MID",
+            "team": "Brentford",
+            "managerId": 1530,
+            "points": 1,
+            "minutes": 17,
+            "projected": 5.2,
+            "gap": -4.2
+          },
+          {
+            "id": 411,
+            "name": "Haaland",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Man City",
+            "managerId": 1857,
+            "points": 2,
+            "minutes": 90,
+            "projected": 9,
+            "gap": -7
+          },
+          {
+            "id": 166,
+            "name": "N.Jackson",
+            "type": 4,
+            "pos": "FWD",
+            "team": "Aston Villa",
+            "managerId": 26227,
+            "points": 2,
+            "minutes": 80,
+            "projected": 6.8,
+            "gap": -4.8
+          }
+        ],
+        "projected": 65.2
+      }
+    }
+  ]
+}

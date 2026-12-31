@@ -27,6 +27,9 @@ const FILES = {
   predictions: "predictions.json",
   predictionsConfig: "predictions-config.json",
   plPredictions: "pl-predictions.json",
+  badges: "badges.json",
+  teamOfWeek: "team-of-week.json",
+  gotAway: "got-away.json",
 };
 
 // Tries three times: a phone losing signal for a second, or the host mid-deploy,

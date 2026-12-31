@@ -35,12 +35,16 @@ import { computeSchedule } from "./stats/schedule.js";
 import { computeMatchupOdds, attachOdds, predictLineups } from "./stats/matchupOdds.js";
 import { gatherOddsInputs } from "./fetch/oddsInputs.js";
 import { fetchLiveLog, fetchRevealedPicks } from "./fetch/predictions.js";
-import { saveArchive } from "./archive/archive.js";
+import { saveArchive, seasonFolder } from "./archive/archive.js";
 import { saveSeasonRecord } from "./archive/seasonRecord.js";
 import { computePredictions, computePlPredictions, plFixtureKey, plFixturesFor } from "./stats/predictions.js";
 import { computeScheduleSwap } from "./stats/scheduleSwap.js";
 import { computeSeasonStory } from "./stats/seasonStory.js";
 import { computeUpcomingFixtures } from "./stats/upcomingFixtures.js";
+import { computeBadges } from "./stats/badges.js";
+import { computeTeamOfWeek } from "./stats/teamOfWeek.js";
+import { computeGotAway } from "./stats/gotAway.js";
+import { loadProjections } from "./archive/projections.js";
 import { buildNarrativeLayer } from "./narrative/index.js";
 import { writeRecapArchive } from "./narrative/archive.js";
 
@@ -209,6 +213,10 @@ async function main() {
   writeData("schedule-swap.json", computeScheduleSwap(context));
   writeData("season-story.json", computeSeasonStory(context));
   writeData("upcoming-fixtures.json", computeUpcomingFixtures(context));
+  writeData("badges.json", computeBadges(context));
+  const projections = MOCK ? new Map() : loadProjections(join(DATA_DIR, "archive", seasonFolder(currentSeasonLabel)));
+  writeData("team-of-week.json", computeTeamOfWeek(context, projections));
+  writeData("got-away.json", computeGotAway(context));
   writeData("form-guide.json", computeFormGuide(context));
   const schedule = computeSchedule(context);
   // When this gameweek's lineups lock (the FPL deadline) -- for countdowns.

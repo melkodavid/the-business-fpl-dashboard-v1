@@ -2,6 +2,7 @@ import { buildSeasonCards, buildCareerCards, cardsByManager } from "../lib/cardT
 import { seasonCardHtml, miniCardHtml, careerCardFrontHtml } from "../lib/cardRender.js";
 import { RARITIES, prestigeRanks, TITLE_PRESTIGE } from "../lib/cardRarity.js";
 import { getIdentity } from "../identity.js";
+import { escapeHtml } from "../format.js";
 import { openIdentityPanel } from "../identitySwitcher.js";
 
 // The "how rarity works" strip: one gem per tier with the prestige it takes.
@@ -153,11 +154,33 @@ function openTierPreview(root, tier, baseCard, managers, total) {
   startUnlock(slot, tier);
 }
 
-function careerCardHtml(card, managers, seasonsByManager, cardOpts) {
+// This season's Giant Killer / Robbed badges, tucked under a manager's card;
+// tap one to see which weeks earned it.
+const BADGES = {
+  giantKiller: { icon: "⚔️", label: "Giant Killer", why: "beat 1st place while in the bottom 3" },
+  robbed: { icon: "🥷", label: "Robbed", why: "lost with a top-3 score" },
+};
+function badgesHtml(personKey, data, managers) {
+  const id = managers.idForPersonKey(personKey);
+  const earned = data.badges?.managers?.[id];
+  if (!earned) return "";
+  const chips = Object.entries(BADGES)
+    .filter(([key]) => earned[key].length)
+    .map(([key, b]) => `
+      <details class="mbadge mbadge-${key}">
+        <summary>${b.icon} ${b.label}${earned[key].length > 1 ? ` <b>×${earned[key].length}</b>` : ""}</summary>
+        <ul><li class="mbadge-why">This season: ${b.why}</li>${earned[key].map((g) => `<li>GW${g.gw}: ${g.score}-${g.oppScore} v ${escapeHtml(managers.shortName(g.opponentId))}</li>`).join("")}</ul>
+      </details>`)
+    .join("");
+  return chips ? `<div class="mbadges">${chips}</div>` : "";
+}
+
+function careerCardHtml(card, managers, seasonsByManager, cardOpts, data) {
   const binderCards = seasonsByManager.get(card.managerKey) ?? [];
   return `
     <div class="career-card-slot">
       ${careerCardFrontHtml(card, managers, cardOpts)}
+      ${badgesHtml(card.managerKey, data, managers)}
       <button type="button" class="binder-toggle" data-binder-toggle="${card.managerKey}">
         ▾ Open Full Collection (${binderCards.length} season${binderCards.length === 1 ? "" : "s"})
       </button>
@@ -203,7 +226,7 @@ export function render(container, data, managers) {
       </div>
 
       <div id="cards-grid" class="grid career-grid">
-        ${careerCards.map((c) => careerCardHtml(c, managers, seasonsByManager, cardOpts(c))).join("")}
+        ${careerCards.map((c) => careerCardHtml(c, managers, seasonsByManager, cardOpts(c), data)).join("")}
       </div>
 
       <div id="cards-season-grid" class="grid" hidden></div>

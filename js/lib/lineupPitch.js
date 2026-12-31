@@ -43,6 +43,9 @@ const markings = (portrait) => (portrait
 /**
  * @param host     element to render into (its previous contents and animation are replaced)
  * @param lineup   { xi, bench, formation, expected, captainId, locked }
+ *                 Set `actual` for points already scored (whole numbers, "pts"),
+ *                 `starTitle` to say what the ★ marks, and per player `color`
+ *                 (shirt) and `owner` (whose team they were in).
  * @param color    the club's colour (jersey)
  * @returns a stop() function
  */
@@ -56,17 +59,19 @@ export function renderLineupPitch(host, lineup, color = "#6a2fa8") {
     cancelAnimationFrame(raf);
     const slots = layout(lineup.xi, mq.matches);
     const star = lineup.captainId;
+    const value = (p) => (lineup.actual ? String(p.ep) : fmt(p.ep));
+    const unit = lineup.tipUnit ?? (lineup.actual ? "points" : "expected points");
     host.innerHTML = `
       <div class="lp-pitch">
         ${markings(mq.matches)}
         <canvas></canvas>
         ${slots.map(({ player: p, xy }, i) => `
-          <button type="button" class="lp-pl${p.id === star ? " is-star" : ""}${xy[0] < 24 ? " lp-l" : xy[0] > 76 ? " lp-r" : ""}" style="--x:${xy[0]}%;--y:${xy[1]}%;--i:${i}" data-i="${i}" aria-label="${escapeHtml(p.name)}, ${fmt(p.ep)} expected points">
-            <svg class="lp-shirt" viewBox="0 0 40 38" aria-hidden="true"><path d="${JERSEY}" fill="${color}" stroke="#0a0f0c" stroke-width="1.6" stroke-linejoin="round"/><path d="M13 2 Q20 8 27 2" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.4"/></svg>
-            <span class="lp-ep">${fmt(p.ep)}</span>
+          <button type="button" class="lp-pl${p.id === star ? " is-star" : ""}${xy[0] < 24 ? " lp-l" : xy[0] > 76 ? " lp-r" : ""}" style="--x:${xy[0]}%;--y:${xy[1]}%;--i:${i}" data-i="${i}" aria-label="${escapeHtml(p.name)}, ${value(p)} ${unit}${p.owner ? `, ${escapeHtml(p.owner)}` : ""}">
+            <svg class="lp-shirt" viewBox="0 0 40 38" aria-hidden="true"><path d="${JERSEY}" fill="${p.color ?? color}" stroke="#0a0f0c" stroke-width="1.6" stroke-linejoin="round"/><path d="M13 2 Q20 8 27 2" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.4"/></svg>
+            <span class="lp-ep">${value(p)}</span>
             <span class="lp-nm">${escapeHtml(p.name)}</span>
-            ${p.id === star ? `<span class="lp-star" title="Highest expected points">★</span>` : ""}
-            <span class="lp-tip"><b>${escapeHtml(p.name)}</b><small>${POS_LABEL[p.pos] ?? p.pos} · ${escapeHtml(p.team ?? "")}</small><span class="lp-tip-ep">${fmt(p.ep)} <em>expected pts</em></span></span>
+            ${p.id === star ? `<span class="lp-star" title="${lineup.starTitle ?? "Highest expected points"}">★</span>` : ""}
+            <span class="lp-tip"><b>${escapeHtml(p.name)}</b><small>${POS_LABEL[p.pos] ?? p.pos} · ${escapeHtml(p.team ?? "")}${p.owner ? ` · ${escapeHtml(p.owner)}` : ""}</small><span class="lp-tip-ep">${value(p)} <em>${lineup.tipUnit ?? (lineup.actual ? "pts" : "expected pts")}</em></span></span>
           </button>`).join("")}
       </div>`;
     start(slots);
