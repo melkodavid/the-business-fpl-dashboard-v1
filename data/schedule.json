@@ -18,9 +18,9 @@
         "homeWinPct": 0,
         "drawPct": 0,
         "awayWinPct": 100,
-        "homeExpected": 35,
+        "homeExpected": 33,
         "awayExpected": 52,
-        "homeSoFar": 35,
+        "homeSoFar": 33,
         "awaySoFar": 52
       }
     },
@@ -84,9 +84,9 @@
         "homeWinPct": 0,
         "drawPct": 0,
         "awayWinPct": 100,
-        "homeExpected": 31,
+        "homeExpected": 30,
         "awayExpected": 52,
-        "homeSoFar": 31,
+        "homeSoFar": 30,
         "awaySoFar": 52
       }
     },
@@ -129,9 +129,9 @@
         "drawPct": 0,
         "awayWinPct": 100,
         "homeExpected": 32,
-        "awayExpected": 50,
+        "awayExpected": 54,
         "homeSoFar": 32,
-        "awaySoFar": 50
+        "awaySoFar": 54
       }
     }
   ],
@@ -747,7 +747,7 @@
     },
     "1530": {
       "formation": "4-5-1",
-      "expected": 39.1,
+      "expected": 38.8,
       "captainId": 426,
       "locked": true,
       "xi": [
@@ -803,7 +803,7 @@
           "type": 3,
           "team": "Man Utd",
           "teamId": 16,
-          "ep": 8.5
+          "ep": 8.2
         },
         {
           "id": 127,
@@ -1327,7 +1327,7 @@
     },
     "10375": {
       "formation": "5-3-2",
-      "expected": 43.9,
+      "expected": 44.6,
       "captainId": 159,
       "locked": true,
       "xi": [
@@ -1365,7 +1365,7 @@
           "type": 2,
           "team": "Man Utd",
           "teamId": 16,
-          "ep": 3.5
+          "ep": 3.8
         },
         {
           "id": 418,
@@ -1374,7 +1374,7 @@
           "type": 2,
           "team": "Man Utd",
           "teamId": 16,
-          "ep": 3.3
+          "ep": 3.7
         },
         {
           "id": 112,
@@ -1617,7 +1617,7 @@
     },
     "29975": {
       "formation": "4-5-1",
-      "expected": 42.8,
+      "expected": 42.7,
       "captainId": 109,
       "locked": true,
       "xi": [
@@ -1694,21 +1694,21 @@
           "ep": 3.8
         },
         {
-          "id": 16,
-          "name": "Madueke",
-          "pos": "MID",
-          "type": 3,
-          "team": "Arsenal",
-          "teamId": 1,
-          "ep": 2.8
-        },
-        {
           "id": 98,
           "name": "Janelt",
           "pos": "MID",
           "type": 3,
           "team": "Brentford",
           "teamId": 4,
+          "ep": 2.7
+        },
+        {
+          "id": 16,
+          "name": "Madueke",
+          "pos": "MID",
+          "type": 3,
+          "team": "Arsenal",
+          "teamId": 1,
           "ep": 2.7
         },
         {
