@@ -828,37 +828,37 @@
           "key": "29975-1377",
           "home": 29975,
           "away": 1377,
-          "result": null
+          "result": "A"
         },
         {
           "key": "99786-26227",
           "home": 99786,
           "away": 26227,
-          "result": null
+          "result": "H"
         },
         {
           "key": "1425-10375",
           "home": 1425,
           "away": 10375,
-          "result": null
+          "result": "A"
         },
         {
           "key": "1471-10210",
           "home": 1471,
           "away": 10210,
-          "result": null
+          "result": "H"
         },
         {
           "key": "1501-1947",
           "home": 1501,
           "away": 1947,
-          "result": null
+          "result": "A"
         },
         {
           "key": "1530-1857",
           "home": 1530,
           "away": 1857,
-          "result": null
+          "result": "A"
         }
       ],
       "picks": {
@@ -887,7 +887,7 @@
           "1425-10375": "A"
         }
       },
-      "complete": false
+      "complete": true
     }
   ],
   "table": [
@@ -970,14 +970,63 @@
       "rank": 2
     },
     {
+      "personKey": "lu",
+      "managerId": 1377,
+      "played": 48,
+      "correct": 28,
+      "weeks": 8,
+      "bestWeek": 6,
+      "perfectWeeks": 1,
+      "streak": 6,
+      "bestStreak": 6,
+      "boldCalls": 7,
+      "boldHits": 3,
+      "byWeek": {
+        "7": {
+          "correct": 3,
+          "total": 6
+        },
+        "9": {
+          "correct": 3,
+          "total": 6
+        },
+        "10": {
+          "correct": 2,
+          "total": 6
+        },
+        "12": {
+          "correct": 5,
+          "total": 6
+        },
+        "13": {
+          "correct": 4,
+          "total": 6
+        },
+        "16": {
+          "correct": 4,
+          "total": 6
+        },
+        "17": {
+          "correct": 1,
+          "total": 6
+        },
+        "18": {
+          "correct": 6,
+          "total": 6
+        }
+      },
+      "pct": 58.3,
+      "rank": 3
+    },
+    {
       "personKey": "david",
       "managerId": 1857,
-      "played": 66,
-      "correct": 36,
-      "weeks": 11,
+      "played": 72,
+      "correct": 39,
+      "weeks": 12,
       "bestWeek": 5,
       "perfectWeeks": 0,
-      "streak": 0,
+      "streak": 1,
       "bestStreak": 5,
       "boldCalls": 8,
       "boldHits": 4,
@@ -1025,54 +1074,13 @@
         "17": {
           "correct": 2,
           "total": 6
-        }
-      },
-      "pct": 54.5,
-      "rank": 3
-    },
-    {
-      "personKey": "lu",
-      "managerId": 1377,
-      "played": 42,
-      "correct": 22,
-      "weeks": 7,
-      "bestWeek": 5,
-      "perfectWeeks": 0,
-      "streak": 0,
-      "bestStreak": 4,
-      "boldCalls": 7,
-      "boldHits": 3,
-      "byWeek": {
-        "7": {
+        },
+        "18": {
           "correct": 3,
-          "total": 6
-        },
-        "9": {
-          "correct": 3,
-          "total": 6
-        },
-        "10": {
-          "correct": 2,
-          "total": 6
-        },
-        "12": {
-          "correct": 5,
-          "total": 6
-        },
-        "13": {
-          "correct": 4,
-          "total": 6
-        },
-        "16": {
-          "correct": 4,
-          "total": 6
-        },
-        "17": {
-          "correct": 1,
           "total": 6
         }
       },
-      "pct": 52.4,
+      "pct": 54.2,
       "rank": 4
     },
     {
@@ -1120,12 +1128,12 @@
     {
       "personKey": "marshall",
       "managerId": 1471,
-      "played": 60,
-      "correct": 28,
-      "weeks": 10,
+      "played": 66,
+      "correct": 31,
+      "weeks": 11,
       "bestWeek": 5,
       "perfectWeeks": 0,
-      "streak": 3,
+      "streak": 1,
       "bestStreak": 5,
       "boldCalls": 9,
       "boldHits": 4,
@@ -1169,9 +1177,13 @@
         "17": {
           "correct": 3,
           "total": 6
+        },
+        "18": {
+          "correct": 3,
+          "total": 6
         }
       },
-      "pct": 46.7,
+      "pct": 47,
       "rank": 7
     },
     {

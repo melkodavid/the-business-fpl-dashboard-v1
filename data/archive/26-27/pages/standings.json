@@ -1,51 +1,34 @@
 {
   "rows": [
     {
-      "managerId": 1857,
-      "managerName": "i can fix him*",
-      "shortName": "DM",
-      "rank": 1,
-      "played": 17,
-      "won": 11,
-      "drawn": 0,
-      "lost": 6,
-      "pointsFor": 743,
-      "pointsAgainst": 690,
-      "total": 33,
-      "streak": {
-        "type": "L",
-        "count": 3
-      }
-    },
-    {
       "managerId": 1471,
       "managerName": "🥶CPR🥶",
       "shortName": "MC",
       "rank": 1,
-      "played": 17,
-      "won": 11,
+      "played": 18,
+      "won": 12,
       "drawn": 0,
       "lost": 6,
-      "pointsFor": 743,
-      "pointsAgainst": 694,
-      "total": 33,
+      "pointsFor": 799,
+      "pointsAgainst": 715,
+      "total": 36,
       "streak": {
         "type": "W",
-        "count": 2
+        "count": 3
       }
     },
     {
-      "managerId": 1501,
-      "managerName": "Set Piece Fc",
-      "shortName": "CF",
-      "rank": 3,
-      "played": 17,
-      "won": 10,
-      "drawn": 1,
+      "managerId": 1857,
+      "managerName": "i can fix him*",
+      "shortName": "DM",
+      "rank": 2,
+      "played": 18,
+      "won": 12,
+      "drawn": 0,
       "lost": 6,
-      "pointsFor": 761,
-      "pointsAgainst": 711,
-      "total": 31,
+      "pointsFor": 795,
+      "pointsAgainst": 725,
+      "total": 36,
       "streak": {
         "type": "W",
         "count": 1
@@ -55,31 +38,48 @@
       "managerId": 10375,
       "managerName": "NEEN FC",
       "shortName": "AP",
-      "rank": 4,
-      "played": 17,
-      "won": 10,
+      "rank": 3,
+      "played": 18,
+      "won": 11,
       "drawn": 0,
       "lost": 7,
-      "pointsFor": 708,
-      "pointsAgainst": 612,
-      "total": 30,
+      "pointsFor": 772,
+      "pointsAgainst": 653,
+      "total": 33,
       "streak": {
-        "type": "L",
-        "count": 2
+        "type": "W",
+        "count": 1
       }
     },
     {
       "managerId": 1947,
       "managerName": "FC General",
       "shortName": "MG",
-      "rank": 5,
-      "played": 17,
-      "won": 10,
+      "rank": 4,
+      "played": 18,
+      "won": 11,
       "drawn": 0,
       "lost": 7,
-      "pointsFor": 686,
-      "pointsAgainst": 657,
-      "total": 30,
+      "pointsFor": 752,
+      "pointsAgainst": 691,
+      "total": 33,
+      "streak": {
+        "type": "W",
+        "count": 1
+      }
+    },
+    {
+      "managerId": 1501,
+      "managerName": "Set Piece Fc",
+      "shortName": "CF",
+      "rank": 5,
+      "played": 18,
+      "won": 10,
+      "drawn": 1,
+      "lost": 7,
+      "pointsFor": 795,
+      "pointsAgainst": 777,
+      "total": 31,
       "streak": {
         "type": "L",
         "count": 1
@@ -90,16 +90,16 @@
       "managerName": "Patso Ball Fc",
       "shortName": "OT",
       "rank": 6,
-      "played": 17,
-      "won": 9,
+      "played": 18,
+      "won": 10,
       "drawn": 0,
       "lost": 8,
-      "pointsFor": 725,
-      "pointsAgainst": 682,
-      "total": 27,
+      "pointsFor": 771,
+      "pointsAgainst": 711,
+      "total": 30,
       "streak": {
         "type": "W",
-        "count": 3
+        "count": 4
       }
     },
     {
@@ -107,32 +107,15 @@
       "managerName": "Zacharias United",
       "shortName": "ZC",
       "rank": 7,
-      "played": 17,
+      "played": 18,
       "won": 8,
       "drawn": 1,
-      "lost": 8,
-      "pointsFor": 667,
-      "pointsAgainst": 670,
+      "lost": 9,
+      "pointsFor": 698,
+      "pointsAgainst": 724,
       "total": 25,
       "streak": {
-        "type": "W",
-        "count": 3
-      }
-    },
-    {
-      "managerId": 26227,
-      "managerName": "Mourinho’s Ego FT",
-      "shortName": "PT",
-      "rank": 8,
-      "played": 17,
-      "won": 8,
-      "drawn": 0,
-      "lost": 9,
-      "pointsFor": 707,
-      "pointsAgainst": 659,
-      "total": 24,
-      "streak": {
-        "type": "W",
+        "type": "L",
         "count": 1
       }
     },
@@ -140,16 +123,33 @@
       "managerId": 1425,
       "managerName": "Pearl Street Pirates",
       "shortName": "NP",
-      "rank": 9,
-      "played": 17,
+      "rank": 8,
+      "played": 18,
       "won": 8,
       "drawn": 0,
-      "lost": 9,
-      "pointsFor": 705,
-      "pointsAgainst": 730,
+      "lost": 10,
+      "pointsFor": 746,
+      "pointsAgainst": 794,
       "total": 24,
       "streak": {
-        "type": "W",
+        "type": "L",
+        "count": 1
+      }
+    },
+    {
+      "managerId": 26227,
+      "managerName": "Mourinho’s Ego FT",
+      "shortName": "PT",
+      "rank": 9,
+      "played": 18,
+      "won": 8,
+      "drawn": 0,
+      "lost": 10,
+      "pointsFor": 736,
+      "pointsAgainst": 705,
+      "total": 24,
+      "streak": {
+        "type": "L",
         "count": 1
       }
     },
@@ -157,16 +157,16 @@
       "managerId": 1377,
       "managerName": "Lu’s Rules FC ****",
       "shortName": "LP",
-      "rank": 10,
-      "played": 17,
-      "won": 7,
+      "rank": 9,
+      "played": 18,
+      "won": 8,
       "drawn": 0,
       "lost": 10,
-      "pointsFor": 682,
-      "pointsAgainst": 755,
-      "total": 21,
+      "pointsFor": 736,
+      "pointsAgainst": 786,
+      "total": 24,
       "streak": {
-        "type": "L",
+        "type": "W",
         "count": 1
       }
     },
@@ -175,16 +175,16 @@
       "managerName": "Muks Militia",
       "shortName": "MP",
       "rank": 11,
-      "played": 17,
+      "played": 18,
       "won": 5,
       "drawn": 0,
-      "lost": 12,
-      "pointsFor": 598,
-      "pointsAgainst": 718,
+      "lost": 13,
+      "pointsFor": 633,
+      "pointsAgainst": 770,
       "total": 15,
       "streak": {
         "type": "L",
-        "count": 1
+        "count": 2
       }
     },
     {
@@ -192,16 +192,16 @@
       "managerName": "Syria FC**",
       "shortName": "IA",
       "rank": 12,
-      "played": 17,
+      "played": 18,
       "won": 4,
       "drawn": 0,
-      "lost": 13,
-      "pointsFor": 602,
-      "pointsAgainst": 749,
+      "lost": 14,
+      "pointsFor": 623,
+      "pointsAgainst": 805,
       "total": 12,
       "streak": {
         "type": "L",
-        "count": 8
+        "count": 9
       }
     }
   ]

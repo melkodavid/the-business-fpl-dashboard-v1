@@ -1,43 +1,13 @@
 {
   "gws": [
-    18,
     19,
     20,
     21,
-    22
+    22,
+    23
   ],
   "matches": [
     {
-      "gw": 18,
-      "homeManagerId": 29975,
-      "awayManagerId": 1377
-    },
-    {
-      "gw": 18,
-      "homeManagerId": 99786,
-      "awayManagerId": 26227
-    },
-    {
-      "gw": 18,
-      "homeManagerId": 1425,
-      "awayManagerId": 10375
-    },
-    {
-      "gw": 18,
-      "homeManagerId": 1471,
-      "awayManagerId": 10210
-    },
-    {
-      "gw": 18,
-      "homeManagerId": 1501,
-      "awayManagerId": 1947
-    },
-    {
-      "gw": 18,
-      "homeManagerId": 1530,
-      "awayManagerId": 1857
-    },
-    {
       "gw": 19,
       "homeManagerId": 1377,
       "awayManagerId": 1530
@@ -156,6 +126,36 @@
       "gw": 22,
       "homeManagerId": 99786,
       "awayManagerId": 1425
+    },
+    {
+      "gw": 23,
+      "homeManagerId": 10210,
+      "awayManagerId": 1377
+    },
+    {
+      "gw": 23,
+      "homeManagerId": 10375,
+      "awayManagerId": 1947
+    },
+    {
+      "gw": 23,
+      "homeManagerId": 26227,
+      "awayManagerId": 1857
+    },
+    {
+      "gw": 23,
+      "homeManagerId": 29975,
+      "awayManagerId": 1530
+    },
+    {
+      "gw": 23,
+      "homeManagerId": 99786,
+      "awayManagerId": 1501
+    },
+    {
+      "gw": 23,
+      "homeManagerId": 1425,
+      "awayManagerId": 1471
     }
   ]
 }

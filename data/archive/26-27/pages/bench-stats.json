@@ -237,69 +237,83 @@
       "26227": 0,
       "29975": 1,
       "99786": 5
+    },
+    "18": {
+      "1377": 4,
+      "1425": 4,
+      "1471": 2,
+      "1501": 15,
+      "1530": 4,
+      "1857": 10,
+      "1947": 3,
+      "10210": 11,
+      "10375": 4,
+      "26227": 0,
+      "29975": 1,
+      "99786": 6
     }
   },
   "perManager": [
     {
       "managerId": 1377,
       "managerName": "Lu’s Rules FC ****",
-      "benchPointsWasted": 101,
+      "benchPointsWasted": 105,
       "couldHaveWonCount": 1,
       "eligibleLossesOrDraws": 10
     },
     {
       "managerId": 1425,
       "managerName": "Pearl Street Pirates",
-      "benchPointsWasted": 105,
+      "benchPointsWasted": 109,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 9
+      "eligibleLossesOrDraws": 10
     },
     {
       "managerId": 1471,
       "managerName": "🥶CPR🥶",
-      "benchPointsWasted": 74,
+      "benchPointsWasted": 76,
       "couldHaveWonCount": 0,
       "eligibleLossesOrDraws": 6
     },
     {
       "managerId": 1501,
       "managerName": "Set Piece Fc",
-      "benchPointsWasted": 112,
+      "benchPointsWasted": 127,
       "couldHaveWonCount": 2,
-      "eligibleLossesOrDraws": 7
+      "eligibleLossesOrDraws": 8
     },
     {
       "managerId": 1530,
       "managerName": "Muks Militia",
-      "benchPointsWasted": 42,
+      "benchPointsWasted": 46,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 12
+      "eligibleLossesOrDraws": 13
     },
     {
       "managerId": 1857,
       "managerName": "i can fix him*",
-      "benchPointsWasted": 157,
+      "benchPointsWasted": 167,
       "couldHaveWonCount": 0,
       "eligibleLossesOrDraws": 6
     },
     {
       "managerId": 1947,
       "managerName": "FC General",
-      "benchPointsWasted": 111,
+      "benchPointsWasted": 114,
       "couldHaveWonCount": 2,
       "eligibleLossesOrDraws": 7
     },
     {
       "managerId": 10210,
       "managerName": "Syria FC**",
-      "benchPointsWasted": 19,
+      "benchPointsWasted": 30,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 13
+      "eligibleLossesOrDraws": 14
     },
     {
       "managerId": 10375,
       "managerName": "NEEN FC",
-      "benchPointsWasted": 145,
+      "benchPointsWasted": 149,
       "couldHaveWonCount": 0,
       "eligibleLossesOrDraws": 7
     },
@@ -308,19 +322,19 @@
       "managerName": "Mourinho’s Ego FT",
       "benchPointsWasted": 35,
       "couldHaveWonCount": 0,
-      "eligibleLossesOrDraws": 9
+      "eligibleLossesOrDraws": 10
     },
     {
       "managerId": 29975,
       "managerName": "Zacharias United",
-      "benchPointsWasted": 52,
+      "benchPointsWasted": 53,
       "couldHaveWonCount": 1,
-      "eligibleLossesOrDraws": 9
+      "eligibleLossesOrDraws": 10
     },
     {
       "managerId": 99786,
       "managerName": "Patso Ball Fc",
-      "benchPointsWasted": 159,
+      "benchPointsWasted": 165,
       "couldHaveWonCount": 3,
       "eligibleLossesOrDraws": 8
     }
@@ -909,6 +923,57 @@
       "couldHaveWon": false
     },
     {
+      "gw": 18,
+      "managerId": 1501,
+      "benchPoints": 15,
+      "players": [
+        {
+          "elementId": 229,
+          "playerName": "Tarkowski",
+          "position": "DEF",
+          "points": 8,
+          "scoring": [
+            {
+              "text": "clean sheet",
+              "points": 4
+            },
+            {
+              "text": "defensive contribution",
+              "points": 2
+            }
+          ]
+        },
+        {
+          "elementId": 529,
+          "playerName": "Roefs",
+          "position": "GKP",
+          "points": 6,
+          "scoring": [
+            {
+              "text": "penalty save",
+              "points": 5
+            },
+            {
+              "text": "2 goals conceded",
+              "points": -1
+            }
+          ]
+        },
+        {
+          "elementId": 641,
+          "playerName": "Ansah",
+          "position": "FWD",
+          "points": 1,
+          "scoring": []
+        }
+      ],
+      "opponentId": 1947,
+      "ownScore": 34,
+      "opponentScore": 66,
+      "result": "L",
+      "couldHaveWon": false
+    },
+    {
       "gw": 4,
       "managerId": 10375,
       "benchPoints": 15,
@@ -956,46 +1021,6 @@
       "opponentId": 10210,
       "ownScore": 34,
       "opponentScore": 24,
-      "result": "W",
-      "couldHaveWon": false
-    },
-    {
-      "gw": 15,
-      "managerId": 1501,
-      "benchPoints": 14,
-      "players": [
-        {
-          "elementId": 649,
-          "playerName": "Fernandez-Pardo",
-          "position": "FWD",
-          "points": 13,
-          "scoring": [
-            {
-              "text": "2 goals",
-              "points": 8
-            },
-            {
-              "text": "3 bonus",
-              "points": 3
-            }
-          ]
-        },
-        {
-          "elementId": 529,
-          "playerName": "Roefs",
-          "position": "GKP",
-          "points": 1,
-          "scoring": [
-            {
-              "text": "2 goals conceded",
-              "points": -1
-            }
-          ]
-        }
-      ],
-      "opponentId": 1425,
-      "ownScore": 48,
-      "opponentScore": 30,
       "result": "W",
       "couldHaveWon": false
     }

@@ -1,5 +1,21 @@
 {
-  "gauntletWatch": null,
+  "gauntletWatch": {
+    "type": "gauntlet-watch",
+    "personKeys": [
+      "mitch"
+    ],
+    "facts": {
+      "managerId": 1947,
+      "startGw": 21,
+      "length": 3,
+      "opponentIds": [
+        1530,
+        1377,
+        10375
+      ]
+    },
+    "gw": 18
+  },
   "lifeAfterMark": {
     "type": "lu-post-mark-tracker",
     "personKeys": [
@@ -7,10 +23,10 @@
     ],
     "facts": {
       "managerId": 1377,
-      "rank": 10,
-      "total": 21
+      "rank": 9,
+      "total": 24
     },
-    "gw": 17
+    "gw": 18
   },
   "generationWar": {
     "matrix": {
@@ -55,14 +71,14 @@
         "losses": 2
       },
       "2000s|97s": {
-        "wins": 5,
+        "wins": 7,
         "draws": 0,
         "losses": 3
       },
       "97s|2000s": {
         "wins": 3,
         "draws": 0,
-        "losses": 5
+        "losses": 7
       },
       "ancient|97s": {
         "wins": 4,

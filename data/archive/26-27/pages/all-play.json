@@ -1257,78 +1257,159 @@
         "allPlayWinPct": 0.7727272727272727,
         "opponentId": 1947
       }
+    ],
+    "18": [
+      {
+        "managerId": 1377,
+        "score": 54,
+        "allPlayWinPct": 0.7272727272727273,
+        "opponentId": 29975
+      },
+      {
+        "managerId": 1425,
+        "score": 41,
+        "allPlayWinPct": 0.45454545454545453,
+        "opponentId": 10375
+      },
+      {
+        "managerId": 1471,
+        "score": 56,
+        "allPlayWinPct": 0.8181818181818182,
+        "opponentId": 10210
+      },
+      {
+        "managerId": 1501,
+        "score": 34,
+        "allPlayWinPct": 0.2727272727272727,
+        "opponentId": 1947
+      },
+      {
+        "managerId": 1530,
+        "score": 35,
+        "allPlayWinPct": 0.36363636363636365,
+        "opponentId": 1857
+      },
+      {
+        "managerId": 1857,
+        "score": 52,
+        "allPlayWinPct": 0.6363636363636364,
+        "opponentId": 1530
+      },
+      {
+        "managerId": 1947,
+        "score": 66,
+        "allPlayWinPct": 1,
+        "opponentId": 1501
+      },
+      {
+        "managerId": 10210,
+        "score": 21,
+        "allPlayWinPct": 0,
+        "opponentId": 1471
+      },
+      {
+        "managerId": 10375,
+        "score": 64,
+        "allPlayWinPct": 0.9090909090909091,
+        "opponentId": 1425
+      },
+      {
+        "managerId": 26227,
+        "score": 29,
+        "allPlayWinPct": 0.09090909090909091,
+        "opponentId": 99786
+      },
+      {
+        "managerId": 29975,
+        "score": 31,
+        "allPlayWinPct": 0.18181818181818182,
+        "opponentId": 1377
+      },
+      {
+        "managerId": 99786,
+        "score": 46,
+        "allPlayWinPct": 0.5454545454545454,
+        "opponentId": 26227
+      }
     ]
   },
   "standings": [
     {
       "managerId": 1471,
       "managerName": "🥶CPR🥶",
-      "expectedWins": 10.681818181818182,
-      "actualWins": 11,
-      "luckScore": 0.31818181818181834
+      "expectedWins": 11.5,
+      "actualWins": 12,
+      "luckScore": 0.5
     },
     {
       "managerId": 1857,
       "managerName": "i can fix him*",
-      "expectedWins": 10.363636363636363,
-      "actualWins": 11,
-      "luckScore": 0.6363636363636367
+      "expectedWins": 11,
+      "actualWins": 12,
+      "luckScore": 1
     },
     {
       "managerId": 99786,
       "managerName": "Patso Ball Fc",
-      "expectedWins": 9.954545454545453,
-      "actualWins": 9,
-      "luckScore": -0.9545454545454533
+      "expectedWins": 10.499999999999998,
+      "actualWins": 10,
+      "luckScore": -0.4999999999999982
     },
     {
       "managerId": 1501,
       "managerName": "Set Piece Fc",
-      "expectedWins": 9.863636363636363,
+      "expectedWins": 10.136363636363637,
       "actualWins": 10,
-      "luckScore": 0.1363636363636367
-    },
-    {
-      "managerId": 26227,
-      "managerName": "Mourinho’s Ego FT",
-      "expectedWins": 9.136363636363638,
-      "actualWins": 8,
-      "luckScore": -1.1363636363636385
+      "luckScore": -0.1363636363636367
     },
     {
       "managerId": 1947,
       "managerName": "FC General",
-      "expectedWins": 8.5,
-      "actualWins": 10,
+      "expectedWins": 9.5,
+      "actualWins": 11,
       "luckScore": 1.5
     },
     {
-      "managerId": 29975,
-      "managerName": "Zacharias United",
-      "expectedWins": 8.454545454545453,
+      "managerId": 26227,
+      "managerName": "Mourinho’s Ego FT",
+      "expectedWins": 9.22727272727273,
       "actualWins": 8,
-      "luckScore": -0.45454545454545325
-    },
-    {
-      "managerId": 1425,
-      "managerName": "Pearl Street Pirates",
-      "expectedWins": 8.363636363636362,
-      "actualWins": 8,
-      "luckScore": -0.36363636363636154
+      "luckScore": -1.2272727272727302
     },
     {
       "managerId": 10375,
       "managerName": "NEEN FC",
-      "expectedWins": 8.227272727272728,
-      "actualWins": 10,
-      "luckScore": 1.7727272727272716
+      "expectedWins": 9.136363636363637,
+      "actualWins": 11,
+      "luckScore": 1.8636363636363633
+    },
+    {
+      "managerId": 1425,
+      "managerName": "Pearl Street Pirates",
+      "expectedWins": 8.818181818181817,
+      "actualWins": 8,
+      "luckScore": -0.8181818181818166
     },
     {
       "managerId": 1377,
       "managerName": "Lu’s Rules FC ****",
-      "expectedWins": 7.909090909090908,
-      "actualWins": 7,
-      "luckScore": -0.9090909090909083
+      "expectedWins": 8.636363636363635,
+      "actualWins": 8,
+      "luckScore": -0.6363636363636349
+    },
+    {
+      "managerId": 29975,
+      "managerName": "Zacharias United",
+      "expectedWins": 8.636363636363635,
+      "actualWins": 8,
+      "luckScore": -0.6363636363636349
+    },
+    {
+      "managerId": 1530,
+      "managerName": "Muks Militia",
+      "expectedWins": 5.454545454545454,
+      "actualWins": 5,
+      "luckScore": -0.45454545454545414
     },
     {
       "managerId": 10210,
@@ -1336,13 +1417,6 @@
       "expectedWins": 5.454545454545454,
       "actualWins": 4,
       "luckScore": -1.4545454545454541
-    },
-    {
-      "managerId": 1530,
-      "managerName": "Muks Militia",
-      "expectedWins": 5.090909090909091,
-      "actualWins": 5,
-      "luckScore": -0.09090909090909083
     }
   ]
 }

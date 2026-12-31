@@ -16,7 +16,8 @@
     14,
     15,
     16,
-    17
+    17,
+    18
   ],
   "managerIds": [
     1377,
@@ -34,110 +35,110 @@
   ],
   "actual": {
     "1377": {
-      "w": 7,
+      "w": 8,
       "d": 0,
       "l": 10,
-      "pts": 21,
-      "pointsFor": 682,
-      "rank": 10
+      "pts": 24,
+      "pointsFor": 736,
+      "rank": 9
     },
     "1425": {
       "w": 8,
       "d": 0,
-      "l": 9,
+      "l": 10,
       "pts": 24,
-      "pointsFor": 705,
-      "rank": 9
+      "pointsFor": 746,
+      "rank": 8
     },
     "1471": {
-      "w": 11,
+      "w": 12,
       "d": 0,
       "l": 6,
-      "pts": 33,
-      "pointsFor": 743,
+      "pts": 36,
+      "pointsFor": 799,
       "rank": 1
     },
     "1501": {
       "w": 10,
       "d": 1,
-      "l": 6,
+      "l": 7,
       "pts": 31,
-      "pointsFor": 761,
-      "rank": 3
+      "pointsFor": 795,
+      "rank": 5
     },
     "1530": {
       "w": 5,
       "d": 0,
-      "l": 12,
+      "l": 13,
       "pts": 15,
-      "pointsFor": 598,
+      "pointsFor": 633,
       "rank": 11
     },
     "1857": {
-      "w": 11,
+      "w": 12,
       "d": 0,
       "l": 6,
-      "pts": 33,
-      "pointsFor": 743,
-      "rank": 1
+      "pts": 36,
+      "pointsFor": 795,
+      "rank": 2
     },
     "1947": {
-      "w": 10,
+      "w": 11,
       "d": 0,
       "l": 7,
-      "pts": 30,
-      "pointsFor": 686,
-      "rank": 5
+      "pts": 33,
+      "pointsFor": 752,
+      "rank": 4
     },
     "10210": {
       "w": 4,
       "d": 0,
-      "l": 13,
+      "l": 14,
       "pts": 12,
-      "pointsFor": 602,
+      "pointsFor": 623,
       "rank": 12
     },
     "10375": {
-      "w": 10,
+      "w": 11,
       "d": 0,
       "l": 7,
-      "pts": 30,
-      "pointsFor": 708,
-      "rank": 4
+      "pts": 33,
+      "pointsFor": 772,
+      "rank": 3
     },
     "26227": {
       "w": 8,
       "d": 0,
-      "l": 9,
+      "l": 10,
       "pts": 24,
-      "pointsFor": 707,
-      "rank": 8
+      "pointsFor": 736,
+      "rank": 9
     },
     "29975": {
       "w": 8,
       "d": 1,
-      "l": 8,
+      "l": 9,
       "pts": 25,
-      "pointsFor": 667,
+      "pointsFor": 698,
       "rank": 7
     },
     "99786": {
-      "w": 9,
+      "w": 10,
       "d": 0,
       "l": 8,
-      "pts": 27,
-      "pointsFor": 725,
+      "pts": 30,
+      "pointsFor": 771,
       "rank": 6
     }
   },
   "matrix": {
     "1377": {
       "1377": {
-        "w": 7,
+        "w": 8,
         "d": 0,
         "l": 10,
-        "pts": 21,
-        "rank": 10,
+        "pts": 24,
+        "rank": 9,
         "weeks": [
           {
             "gw": 1,
@@ -308,13 +309,23 @@
             "opp": 1501,
             "oppScore": 43,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 54,
+            "realOpp": 29975,
+            "realOppScore": 31,
+            "realResult": "W",
+            "opp": 29975,
+            "oppScore": 31,
+            "result": "W"
           }
         ]
       },
       "1425": {
         "w": 6,
         "d": 0,
-        "l": 11,
+        "l": 12,
         "pts": 18,
         "rank": 10,
         "weeks": [
@@ -487,15 +498,25 @@
             "opp": 1857,
             "oppScore": 42,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 54,
+            "realOpp": 29975,
+            "realOppScore": 31,
+            "realResult": "W",
+            "opp": 10375,
+            "oppScore": 64,
+            "result": "L"
           }
         ]
       },
       "1471": {
-        "w": 10,
+        "w": 11,
         "d": 0,
         "l": 7,
-        "pts": 30,
-        "rank": 6,
+        "pts": 33,
+        "rank": 5,
         "weeks": [
           {
             "gw": 1,
@@ -666,13 +687,23 @@
             "opp": 1530,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 54,
+            "realOpp": 29975,
+            "realOppScore": 31,
+            "realResult": "W",
+            "opp": 10210,
+            "oppScore": 21,
+            "result": "W"
           }
         ]
       },
       "1501": {
         "w": 6,
         "d": 1,
-        "l": 10,
+        "l": 11,
         "pts": 19,
         "rank": 10,
         "weeks": [
@@ -845,15 +876,25 @@
             "opp": 1501,
             "oppScore": 43,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 54,
+            "realOpp": 29975,
+            "realOppScore": 31,
+            "realResult": "W",
+            "opp": 1947,
+            "oppScore": 66,
+            "result": "L"
           }
         ]
       },
       "1530": {
-        "w": 10,
+        "w": 11,
         "d": 0,
         "l": 7,
-        "pts": 30,
-        "rank": 6,
+        "pts": 33,
+        "rank": 5,
         "weeks": [
           {
             "gw": 1,
@@ -1024,15 +1065,25 @@
             "opp": 1471,
             "oppScore": 34,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 54,
+            "realOpp": 29975,
+            "realOppScore": 31,
+            "realResult": "W",
+            "opp": 1857,
+            "oppScore": 52,
+            "result": "W"
           }
         ]
       },
       "1857": {
-        "w": 7,
+        "w": 8,
         "d": 0,
         "l": 10,
-        "pts": 21,
-        "rank": 10,
+        "pts": 24,
+        "rank": 9,
         "weeks": [
           {
             "gw": 1,
@@ -1203,15 +1254,25 @@
             "opp": 1425,
             "oppScore": 49,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 54,
+            "realOpp": 29975,
+            "realOppScore": 31,
+            "realResult": "W",
+            "opp": 1530,
+            "oppScore": 35,
+            "result": "W"
           }
         ]
       },
       "1947": {
-        "w": 8,
+        "w": 9,
         "d": 0,
         "l": 9,
-        "pts": 24,
-        "rank": 10,
+        "pts": 27,
+        "rank": 7,
         "weeks": [
           {
             "gw": 1,
@@ -1382,13 +1443,23 @@
             "opp": 99786,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 54,
+            "realOpp": 29975,
+            "realOppScore": 31,
+            "realResult": "W",
+            "opp": 1501,
+            "oppScore": 34,
+            "result": "W"
           }
         ]
       },
       "10210": {
         "w": 7,
         "d": 0,
-        "l": 10,
+        "l": 11,
         "pts": 21,
         "rank": 10,
         "weeks": [
@@ -1561,14 +1632,24 @@
             "opp": 29975,
             "oppScore": 66,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 54,
+            "realOpp": 29975,
+            "realOppScore": 31,
+            "realResult": "W",
+            "opp": 1471,
+            "oppScore": 56,
+            "result": "L"
           }
         ]
       },
       "10375": {
-        "w": 7,
+        "w": 8,
         "d": 4,
         "l": 6,
-        "pts": 25,
+        "pts": 28,
         "rank": 7,
         "weeks": [
           {
@@ -1740,14 +1821,24 @@
             "opp": 26227,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 54,
+            "realOpp": 29975,
+            "realOppScore": 31,
+            "realResult": "W",
+            "opp": 1425,
+            "oppScore": 41,
+            "result": "W"
           }
         ]
       },
       "26227": {
-        "w": 6,
+        "w": 7,
         "d": 1,
         "l": 10,
-        "pts": 19,
+        "pts": 22,
         "rank": 10,
         "weeks": [
           {
@@ -1919,15 +2010,25 @@
             "opp": 10375,
             "oppScore": 37,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 54,
+            "realOpp": 29975,
+            "realOppScore": 31,
+            "realResult": "W",
+            "opp": 99786,
+            "oppScore": 46,
+            "result": "W"
           }
         ]
       },
       "29975": {
-        "w": 10,
+        "w": 11,
         "d": 0,
         "l": 7,
-        "pts": 30,
-        "rank": 6,
+        "pts": 33,
+        "rank": 5,
         "weeks": [
           {
             "gw": 1,
@@ -2098,15 +2199,25 @@
             "opp": 10210,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 54,
+            "realOpp": 29975,
+            "realOppScore": 31,
+            "realResult": "W",
+            "opp": 29975,
+            "oppScore": 31,
+            "result": "W"
           }
         ]
       },
       "99786": {
-        "w": 7,
+        "w": 8,
         "d": 0,
         "l": 10,
-        "pts": 21,
-        "rank": 10,
+        "pts": 24,
+        "rank": 9,
         "weeks": [
           {
             "gw": 1,
@@ -2277,16 +2388,26 @@
             "opp": 1947,
             "oppScore": 29,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 54,
+            "realOpp": 29975,
+            "realOppScore": 31,
+            "realResult": "W",
+            "opp": 26227,
+            "oppScore": 29,
+            "result": "W"
           }
         ]
       }
     },
     "1425": {
       "1377": {
-        "w": 6,
+        "w": 7,
         "d": 1,
         "l": 10,
-        "pts": 19,
+        "pts": 22,
         "rank": 10,
         "weeks": [
           {
@@ -2458,15 +2579,25 @@
             "opp": 1501,
             "oppScore": 43,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 41,
+            "realOpp": 10375,
+            "realOppScore": 64,
+            "realResult": "L",
+            "opp": 29975,
+            "oppScore": 31,
+            "result": "W"
           }
         ]
       },
       "1425": {
         "w": 8,
         "d": 0,
-        "l": 9,
+        "l": 10,
         "pts": 24,
-        "rank": 9,
+        "rank": 8,
         "weeks": [
           {
             "gw": 1,
@@ -2637,15 +2768,25 @@
             "opp": 1857,
             "oppScore": 42,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 41,
+            "realOpp": 10375,
+            "realOppScore": 64,
+            "realResult": "L",
+            "opp": 10375,
+            "oppScore": 64,
+            "result": "L"
           }
         ]
       },
       "1471": {
-        "w": 7,
+        "w": 8,
         "d": 1,
         "l": 9,
-        "pts": 22,
-        "rank": 9,
+        "pts": 25,
+        "rank": 7,
         "weeks": [
           {
             "gw": 1,
@@ -2816,15 +2957,25 @@
             "opp": 1530,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 41,
+            "realOpp": 10375,
+            "realOppScore": 64,
+            "realResult": "L",
+            "opp": 10210,
+            "oppScore": 21,
+            "result": "W"
           }
         ]
       },
       "1501": {
         "w": 8,
         "d": 0,
-        "l": 9,
+        "l": 10,
         "pts": 24,
-        "rank": 9,
+        "rank": 8,
         "weeks": [
           {
             "gw": 1,
@@ -2995,15 +3146,25 @@
             "opp": 1377,
             "oppScore": 36,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 41,
+            "realOpp": 10375,
+            "realOppScore": 64,
+            "realResult": "L",
+            "opp": 1947,
+            "oppScore": 66,
+            "result": "L"
           }
         ]
       },
       "1530": {
         "w": 7,
         "d": 0,
-        "l": 10,
+        "l": 11,
         "pts": 21,
-        "rank": 9,
+        "rank": 10,
         "weeks": [
           {
             "gw": 1,
@@ -3174,14 +3335,24 @@
             "opp": 1471,
             "oppScore": 34,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 41,
+            "realOpp": 10375,
+            "realOppScore": 64,
+            "realResult": "L",
+            "opp": 1857,
+            "oppScore": 52,
+            "result": "L"
           }
         ]
       },
       "1857": {
-        "w": 11,
+        "w": 12,
         "d": 0,
         "l": 6,
-        "pts": 33,
+        "pts": 36,
         "rank": 3,
         "weeks": [
           {
@@ -3353,14 +3524,24 @@
             "opp": 1857,
             "oppScore": 42,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 41,
+            "realOpp": 10375,
+            "realOppScore": 64,
+            "realResult": "L",
+            "opp": 1530,
+            "oppScore": 35,
+            "result": "W"
           }
         ]
       },
       "1947": {
-        "w": 9,
+        "w": 10,
         "d": 0,
         "l": 8,
-        "pts": 27,
+        "pts": 30,
         "rank": 7,
         "weeks": [
           {
@@ -3532,13 +3713,23 @@
             "opp": 99786,
             "oppScore": 44,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 41,
+            "realOpp": 10375,
+            "realOppScore": 64,
+            "realResult": "L",
+            "opp": 1501,
+            "oppScore": 34,
+            "result": "W"
           }
         ]
       },
       "10210": {
         "w": 4,
         "d": 0,
-        "l": 13,
+        "l": 14,
         "pts": 12,
         "rank": 11,
         "weeks": [
@@ -3711,15 +3902,25 @@
             "opp": 29975,
             "oppScore": 66,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 41,
+            "realOpp": 10375,
+            "realOppScore": 64,
+            "realResult": "L",
+            "opp": 1471,
+            "oppScore": 56,
+            "result": "L"
           }
         ]
       },
       "10375": {
         "w": 10,
         "d": 0,
-        "l": 7,
+        "l": 8,
         "pts": 30,
-        "rank": 5,
+        "rank": 7,
         "weeks": [
           {
             "gw": 1,
@@ -3890,15 +4091,25 @@
             "opp": 26227,
             "oppScore": 44,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 41,
+            "realOpp": 10375,
+            "realOppScore": 64,
+            "realResult": "L",
+            "opp": 10375,
+            "oppScore": 64,
+            "result": "L"
           }
         ]
       },
       "26227": {
         "w": 12,
         "d": 0,
-        "l": 5,
+        "l": 6,
         "pts": 36,
-        "rank": 1,
+        "rank": 3,
         "weeks": [
           {
             "gw": 1,
@@ -4069,13 +4280,23 @@
             "opp": 10375,
             "oppScore": 37,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 41,
+            "realOpp": 10375,
+            "realOppScore": 64,
+            "realResult": "L",
+            "opp": 99786,
+            "oppScore": 46,
+            "result": "L"
           }
         ]
       },
       "29975": {
         "w": 9,
         "d": 0,
-        "l": 8,
+        "l": 9,
         "pts": 27,
         "rank": 7,
         "weeks": [
@@ -4248,15 +4469,25 @@
             "opp": 10210,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 41,
+            "realOpp": 10375,
+            "realOppScore": 64,
+            "realResult": "L",
+            "opp": 1377,
+            "oppScore": 54,
+            "result": "L"
           }
         ]
       },
       "99786": {
-        "w": 8,
+        "w": 9,
         "d": 0,
         "l": 9,
-        "pts": 24,
-        "rank": 9,
+        "pts": 27,
+        "rank": 7,
         "weeks": [
           {
             "gw": 1,
@@ -4427,17 +4658,27 @@
             "opp": 1947,
             "oppScore": 29,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 41,
+            "realOpp": 10375,
+            "realOppScore": 64,
+            "realResult": "L",
+            "opp": 26227,
+            "oppScore": 29,
+            "result": "W"
           }
         ]
       }
     },
     "1471": {
       "1377": {
-        "w": 8,
+        "w": 9,
         "d": 0,
         "l": 9,
-        "pts": 24,
-        "rank": 7,
+        "pts": 27,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -4608,13 +4849,23 @@
             "opp": 1501,
             "oppScore": 43,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 56,
+            "realOpp": 10210,
+            "realOppScore": 21,
+            "realResult": "W",
+            "opp": 29975,
+            "oppScore": 31,
+            "result": "W"
           }
         ]
       },
       "1425": {
         "w": 8,
         "d": 1,
-        "l": 8,
+        "l": 9,
         "pts": 25,
         "rank": 6,
         "weeks": [
@@ -4787,14 +5038,24 @@
             "opp": 1857,
             "oppScore": 42,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 56,
+            "realOpp": 10210,
+            "realOppScore": 21,
+            "realResult": "W",
+            "opp": 10375,
+            "oppScore": 64,
+            "result": "L"
           }
         ]
       },
       "1471": {
-        "w": 11,
+        "w": 12,
         "d": 0,
         "l": 6,
-        "pts": 33,
+        "pts": 36,
         "rank": 1,
         "weeks": [
           {
@@ -4966,15 +5227,25 @@
             "opp": 1530,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 56,
+            "realOpp": 10210,
+            "realOppScore": 21,
+            "realResult": "W",
+            "opp": 10210,
+            "oppScore": 21,
+            "result": "W"
           }
         ]
       },
       "1501": {
         "w": 10,
         "d": 1,
-        "l": 6,
+        "l": 7,
         "pts": 31,
-        "rank": 3,
+        "rank": 4,
         "weeks": [
           {
             "gw": 1,
@@ -5145,14 +5416,24 @@
             "opp": 1377,
             "oppScore": 36,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 56,
+            "realOpp": 10210,
+            "realOppScore": 21,
+            "realResult": "W",
+            "opp": 1947,
+            "oppScore": 66,
+            "result": "L"
           }
         ]
       },
       "1530": {
-        "w": 9,
+        "w": 10,
         "d": 0,
         "l": 8,
-        "pts": 27,
+        "pts": 30,
         "rank": 5,
         "weeks": [
           {
@@ -5324,14 +5605,24 @@
             "opp": 1530,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 56,
+            "realOpp": 10210,
+            "realOppScore": 21,
+            "realResult": "W",
+            "opp": 1857,
+            "oppScore": 52,
+            "result": "W"
           }
         ]
       },
       "1857": {
-        "w": 12,
+        "w": 13,
         "d": 0,
         "l": 5,
-        "pts": 36,
+        "pts": 39,
         "rank": 1,
         "weeks": [
           {
@@ -5503,14 +5794,24 @@
             "opp": 1425,
             "oppScore": 49,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 56,
+            "realOpp": 10210,
+            "realOppScore": 21,
+            "realResult": "W",
+            "opp": 1530,
+            "oppScore": 35,
+            "result": "W"
           }
         ]
       },
       "1947": {
-        "w": 13,
+        "w": 14,
         "d": 0,
         "l": 4,
-        "pts": 39,
+        "pts": 42,
         "rank": 1,
         "weeks": [
           {
@@ -5682,14 +5983,24 @@
             "opp": 99786,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 56,
+            "realOpp": 10210,
+            "realOppScore": 21,
+            "realResult": "W",
+            "opp": 1501,
+            "oppScore": 34,
+            "result": "W"
           }
         ]
       },
       "10210": {
-        "w": 11,
+        "w": 12,
         "d": 0,
         "l": 6,
-        "pts": 33,
+        "pts": 36,
         "rank": 1,
         "weeks": [
           {
@@ -5861,14 +6172,24 @@
             "opp": 29975,
             "oppScore": 66,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 56,
+            "realOpp": 10210,
+            "realOppScore": 21,
+            "realResult": "W",
+            "opp": 10210,
+            "oppScore": 21,
+            "result": "W"
           }
         ]
       },
       "10375": {
-        "w": 13,
+        "w": 14,
         "d": 0,
         "l": 4,
-        "pts": 39,
+        "pts": 42,
         "rank": 1,
         "weeks": [
           {
@@ -6040,14 +6361,24 @@
             "opp": 26227,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 56,
+            "realOpp": 10210,
+            "realOppScore": 21,
+            "realResult": "W",
+            "opp": 1425,
+            "oppScore": 41,
+            "result": "W"
           }
         ]
       },
       "26227": {
-        "w": 12,
+        "w": 13,
         "d": 0,
         "l": 5,
-        "pts": 36,
+        "pts": 39,
         "rank": 1,
         "weeks": [
           {
@@ -6219,15 +6550,25 @@
             "opp": 10375,
             "oppScore": 37,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 56,
+            "realOpp": 10210,
+            "realOppScore": 21,
+            "realResult": "W",
+            "opp": 99786,
+            "oppScore": 46,
+            "result": "W"
           }
         ]
       },
       "29975": {
-        "w": 10,
+        "w": 11,
         "d": 1,
         "l": 6,
-        "pts": 31,
-        "rank": 3,
+        "pts": 34,
+        "rank": 2,
         "weeks": [
           {
             "gw": 1,
@@ -6398,15 +6739,25 @@
             "opp": 10210,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 56,
+            "realOpp": 10210,
+            "realOppScore": 21,
+            "realResult": "W",
+            "opp": 1377,
+            "oppScore": 54,
+            "result": "W"
           }
         ]
       },
       "99786": {
-        "w": 9,
+        "w": 10,
         "d": 2,
         "l": 6,
-        "pts": 29,
-        "rank": 5,
+        "pts": 32,
+        "rank": 4,
         "weeks": [
           {
             "gw": 1,
@@ -6577,16 +6928,26 @@
             "opp": 1947,
             "oppScore": 29,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 56,
+            "realOpp": 10210,
+            "realOppScore": 21,
+            "realResult": "W",
+            "opp": 26227,
+            "oppScore": 29,
+            "result": "W"
           }
         ]
       }
     },
     "1501": {
       "1377": {
-        "w": 9,
+        "w": 10,
         "d": 0,
         "l": 8,
-        "pts": 27,
+        "pts": 30,
         "rank": 5,
         "weeks": [
           {
@@ -6758,15 +7119,25 @@
             "opp": 1377,
             "oppScore": 36,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 34,
+            "realOpp": 1947,
+            "realOppScore": 66,
+            "realResult": "L",
+            "opp": 29975,
+            "oppScore": 31,
+            "result": "W"
           }
         ]
       },
       "1425": {
         "w": 7,
         "d": 2,
-        "l": 8,
+        "l": 9,
         "pts": 23,
-        "rank": 9,
+        "rank": 10,
         "weeks": [
           {
             "gw": 1,
@@ -6937,14 +7308,24 @@
             "opp": 1857,
             "oppScore": 42,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 34,
+            "realOpp": 1947,
+            "realOppScore": 66,
+            "realResult": "L",
+            "opp": 10375,
+            "oppScore": 64,
+            "result": "L"
           }
         ]
       },
       "1471": {
-        "w": 9,
+        "w": 10,
         "d": 0,
         "l": 8,
-        "pts": 27,
+        "pts": 30,
         "rank": 5,
         "weeks": [
           {
@@ -7116,15 +7497,25 @@
             "opp": 1530,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 34,
+            "realOpp": 1947,
+            "realOppScore": 66,
+            "realResult": "L",
+            "opp": 10210,
+            "oppScore": 21,
+            "result": "W"
           }
         ]
       },
       "1501": {
         "w": 10,
         "d": 1,
-        "l": 6,
+        "l": 7,
         "pts": 31,
-        "rank": 3,
+        "rank": 5,
         "weeks": [
           {
             "gw": 1,
@@ -7295,15 +7686,25 @@
             "opp": 1377,
             "oppScore": 36,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 34,
+            "realOpp": 1947,
+            "realOppScore": 66,
+            "realResult": "L",
+            "opp": 1947,
+            "oppScore": 66,
+            "result": "L"
           }
         ]
       },
       "1530": {
         "w": 9,
         "d": 0,
-        "l": 8,
+        "l": 9,
         "pts": 27,
-        "rank": 5,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -7474,15 +7875,25 @@
             "opp": 1471,
             "oppScore": 34,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 34,
+            "realOpp": 1947,
+            "realOppScore": 66,
+            "realResult": "L",
+            "opp": 1857,
+            "oppScore": 52,
+            "result": "L"
           }
         ]
       },
       "1857": {
         "w": 9,
         "d": 0,
-        "l": 8,
+        "l": 9,
         "pts": 27,
-        "rank": 5,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -7653,15 +8064,25 @@
             "opp": 1425,
             "oppScore": 49,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 34,
+            "realOpp": 1947,
+            "realOppScore": 66,
+            "realResult": "L",
+            "opp": 1530,
+            "oppScore": 35,
+            "result": "L"
           }
         ]
       },
       "1947": {
         "w": 10,
         "d": 0,
-        "l": 7,
+        "l": 8,
         "pts": 30,
-        "rank": 3,
+        "rank": 5,
         "weeks": [
           {
             "gw": 1,
@@ -7832,15 +8253,25 @@
             "opp": 99786,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 34,
+            "realOpp": 1947,
+            "realOppScore": 66,
+            "realResult": "L",
+            "opp": 1947,
+            "oppScore": 66,
+            "result": "L"
           }
         ]
       },
       "10210": {
         "w": 9,
         "d": 0,
-        "l": 8,
+        "l": 9,
         "pts": 27,
-        "rank": 5,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -8011,15 +8442,25 @@
             "opp": 29975,
             "oppScore": 66,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 34,
+            "realOpp": 1947,
+            "realOppScore": 66,
+            "realResult": "L",
+            "opp": 1471,
+            "oppScore": 56,
+            "result": "L"
           }
         ]
       },
       "10375": {
         "w": 9,
         "d": 0,
-        "l": 8,
+        "l": 9,
         "pts": 27,
-        "rank": 5,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -8190,15 +8631,25 @@
             "opp": 26227,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 34,
+            "realOpp": 1947,
+            "realOppScore": 66,
+            "realResult": "L",
+            "opp": 1425,
+            "oppScore": 41,
+            "result": "L"
           }
         ]
       },
       "26227": {
         "w": 12,
         "d": 0,
-        "l": 5,
+        "l": 6,
         "pts": 36,
-        "rank": 1,
+        "rank": 2,
         "weeks": [
           {
             "gw": 1,
@@ -8369,13 +8820,23 @@
             "opp": 10375,
             "oppScore": 37,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 34,
+            "realOpp": 1947,
+            "realOppScore": 66,
+            "realResult": "L",
+            "opp": 99786,
+            "oppScore": 46,
+            "result": "L"
           }
         ]
       },
       "29975": {
         "w": 12,
         "d": 1,
-        "l": 4,
+        "l": 5,
         "pts": 37,
         "rank": 1,
         "weeks": [
@@ -8548,14 +9009,24 @@
             "opp": 10210,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 34,
+            "realOpp": 1947,
+            "realOppScore": 66,
+            "realResult": "L",
+            "opp": 1377,
+            "oppScore": 54,
+            "result": "L"
           }
         ]
       },
       "99786": {
-        "w": 11,
+        "w": 12,
         "d": 2,
         "l": 4,
-        "pts": 35,
+        "pts": 38,
         "rank": 1,
         "weeks": [
           {
@@ -8727,17 +9198,27 @@
             "opp": 1947,
             "oppScore": 29,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 34,
+            "realOpp": 1947,
+            "realOppScore": 66,
+            "realResult": "L",
+            "opp": 26227,
+            "oppScore": 29,
+            "result": "W"
           }
         ]
       }
     },
     "1530": {
       "1377": {
-        "w": 3,
+        "w": 4,
         "d": 0,
         "l": 14,
-        "pts": 9,
-        "rank": 12,
+        "pts": 12,
+        "rank": 11,
         "weeks": [
           {
             "gw": 1,
@@ -8908,15 +9389,25 @@
             "opp": 1501,
             "oppScore": 43,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 35,
+            "realOpp": 1857,
+            "realOppScore": 52,
+            "realResult": "L",
+            "opp": 29975,
+            "oppScore": 31,
+            "result": "W"
           }
         ]
       },
       "1425": {
         "w": 4,
         "d": 0,
-        "l": 13,
+        "l": 14,
         "pts": 12,
-        "rank": 12,
+        "rank": 11,
         "weeks": [
           {
             "gw": 1,
@@ -9087,14 +9578,24 @@
             "opp": 1857,
             "oppScore": 42,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 35,
+            "realOpp": 1857,
+            "realOppScore": 52,
+            "realResult": "L",
+            "opp": 10375,
+            "oppScore": 64,
+            "result": "L"
           }
         ]
       },
       "1471": {
-        "w": 6,
+        "w": 7,
         "d": 1,
         "l": 10,
-        "pts": 19,
+        "pts": 22,
         "rank": 11,
         "weeks": [
           {
@@ -9266,13 +9767,23 @@
             "opp": 1471,
             "oppScore": 34,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 35,
+            "realOpp": 1857,
+            "realOppScore": 52,
+            "realResult": "L",
+            "opp": 10210,
+            "oppScore": 21,
+            "result": "W"
           }
         ]
       },
       "1501": {
         "w": 5,
         "d": 0,
-        "l": 12,
+        "l": 13,
         "pts": 15,
         "rank": 11,
         "weeks": [
@@ -9445,13 +9956,23 @@
             "opp": 1377,
             "oppScore": 36,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 35,
+            "realOpp": 1857,
+            "realOppScore": 52,
+            "realResult": "L",
+            "opp": 1947,
+            "oppScore": 66,
+            "result": "L"
           }
         ]
       },
       "1530": {
         "w": 5,
         "d": 0,
-        "l": 12,
+        "l": 13,
         "pts": 15,
         "rank": 11,
         "weeks": [
@@ -9624,15 +10145,25 @@
             "opp": 1471,
             "oppScore": 34,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 35,
+            "realOpp": 1857,
+            "realOppScore": 52,
+            "realResult": "L",
+            "opp": 1857,
+            "oppScore": 52,
+            "result": "L"
           }
         ]
       },
       "1857": {
         "w": 4,
         "d": 0,
-        "l": 13,
+        "l": 14,
         "pts": 12,
-        "rank": 12,
+        "rank": 11,
         "weeks": [
           {
             "gw": 1,
@@ -9803,15 +10334,25 @@
             "opp": 1425,
             "oppScore": 49,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 35,
+            "realOpp": 1857,
+            "realOppScore": 52,
+            "realResult": "L",
+            "opp": 1857,
+            "oppScore": 52,
+            "result": "L"
           }
         ]
       },
       "1947": {
-        "w": 7,
+        "w": 8,
         "d": 1,
         "l": 9,
-        "pts": 22,
-        "rank": 10,
+        "pts": 25,
+        "rank": 8,
         "weeks": [
           {
             "gw": 1,
@@ -9982,15 +10523,25 @@
             "opp": 99786,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 35,
+            "realOpp": 1857,
+            "realOppScore": 52,
+            "realResult": "L",
+            "opp": 1501,
+            "oppScore": 34,
+            "result": "W"
           }
         ]
       },
       "10210": {
         "w": 4,
         "d": 0,
-        "l": 13,
+        "l": 14,
         "pts": 12,
-        "rank": 12,
+        "rank": 11,
         "weeks": [
           {
             "gw": 1,
@@ -10161,13 +10712,23 @@
             "opp": 29975,
             "oppScore": 66,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 35,
+            "realOpp": 1857,
+            "realOppScore": 52,
+            "realResult": "L",
+            "opp": 1471,
+            "oppScore": 56,
+            "result": "L"
           }
         ]
       },
       "10375": {
         "w": 5,
         "d": 1,
-        "l": 11,
+        "l": 12,
         "pts": 16,
         "rank": 11,
         "weeks": [
@@ -10340,13 +10901,23 @@
             "opp": 26227,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 35,
+            "realOpp": 1857,
+            "realOppScore": 52,
+            "realResult": "L",
+            "opp": 1425,
+            "oppScore": 41,
+            "result": "L"
           }
         ]
       },
       "26227": {
         "w": 6,
         "d": 0,
-        "l": 11,
+        "l": 12,
         "pts": 18,
         "rank": 11,
         "weeks": [
@@ -10519,13 +11090,23 @@
             "opp": 10375,
             "oppScore": 37,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 35,
+            "realOpp": 1857,
+            "realOppScore": 52,
+            "realResult": "L",
+            "opp": 99786,
+            "oppScore": 46,
+            "result": "L"
           }
         ]
       },
       "29975": {
         "w": 6,
         "d": 3,
-        "l": 8,
+        "l": 9,
         "pts": 21,
         "rank": 11,
         "weeks": [
@@ -10698,15 +11279,25 @@
             "opp": 10210,
             "oppScore": 28,
             "result": "D"
+          },
+          {
+            "gw": 18,
+            "score": 35,
+            "realOpp": 1857,
+            "realOppScore": 52,
+            "realResult": "L",
+            "opp": 1377,
+            "oppScore": 54,
+            "result": "L"
           }
         ]
       },
       "99786": {
-        "w": 3,
+        "w": 4,
         "d": 0,
         "l": 14,
-        "pts": 9,
-        "rank": 12,
+        "pts": 12,
+        "rank": 11,
         "weeks": [
           {
             "gw": 1,
@@ -10877,16 +11468,26 @@
             "opp": 1947,
             "oppScore": 29,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 35,
+            "realOpp": 1857,
+            "realOppScore": 52,
+            "realResult": "L",
+            "opp": 26227,
+            "oppScore": 29,
+            "result": "W"
           }
         ]
       }
     },
     "1857": {
       "1377": {
-        "w": 9,
+        "w": 10,
         "d": 0,
         "l": 8,
-        "pts": 27,
+        "pts": 30,
         "rank": 5,
         "weeks": [
           {
@@ -11058,13 +11659,23 @@
             "opp": 1501,
             "oppScore": 43,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 52,
+            "realOpp": 1530,
+            "realOppScore": 35,
+            "realResult": "W",
+            "opp": 29975,
+            "oppScore": 31,
+            "result": "W"
           }
         ]
       },
       "1425": {
         "w": 5,
         "d": 1,
-        "l": 11,
+        "l": 12,
         "pts": 16,
         "rank": 10,
         "weeks": [
@@ -11237,15 +11848,25 @@
             "opp": 1425,
             "oppScore": 49,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 52,
+            "realOpp": 1530,
+            "realOppScore": 35,
+            "realResult": "W",
+            "opp": 10375,
+            "oppScore": 64,
+            "result": "L"
           }
         ]
       },
       "1471": {
-        "w": 10,
+        "w": 11,
         "d": 0,
         "l": 7,
-        "pts": 30,
-        "rank": 3,
+        "pts": 33,
+        "rank": 2,
         "weeks": [
           {
             "gw": 1,
@@ -11416,15 +12037,25 @@
             "opp": 1530,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 52,
+            "realOpp": 1530,
+            "realOppScore": 35,
+            "realResult": "W",
+            "opp": 10210,
+            "oppScore": 21,
+            "result": "W"
           }
         ]
       },
       "1501": {
         "w": 11,
         "d": 1,
-        "l": 5,
+        "l": 6,
         "pts": 34,
-        "rank": 1,
+        "rank": 2,
         "weeks": [
           {
             "gw": 1,
@@ -11595,15 +12226,25 @@
             "opp": 1377,
             "oppScore": 36,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 52,
+            "realOpp": 1530,
+            "realOppScore": 35,
+            "realResult": "W",
+            "opp": 1947,
+            "oppScore": 66,
+            "result": "L"
           }
         ]
       },
       "1530": {
-        "w": 10,
+        "w": 11,
         "d": 0,
         "l": 7,
-        "pts": 30,
-        "rank": 3,
+        "pts": 33,
+        "rank": 2,
         "weeks": [
           {
             "gw": 1,
@@ -11774,15 +12415,25 @@
             "opp": 1471,
             "oppScore": 34,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 52,
+            "realOpp": 1530,
+            "realOppScore": 35,
+            "realResult": "W",
+            "opp": 1530,
+            "oppScore": 35,
+            "result": "W"
           }
         ]
       },
       "1857": {
-        "w": 11,
+        "w": 12,
         "d": 0,
         "l": 6,
-        "pts": 33,
-        "rank": 1,
+        "pts": 36,
+        "rank": 2,
         "weeks": [
           {
             "gw": 1,
@@ -11953,15 +12604,25 @@
             "opp": 1425,
             "oppScore": 49,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 52,
+            "realOpp": 1530,
+            "realOppScore": 35,
+            "realResult": "W",
+            "opp": 1530,
+            "oppScore": 35,
+            "result": "W"
           }
         ]
       },
       "1947": {
-        "w": 11,
+        "w": 12,
         "d": 0,
         "l": 6,
-        "pts": 33,
-        "rank": 1,
+        "pts": 36,
+        "rank": 2,
         "weeks": [
           {
             "gw": 1,
@@ -12132,15 +12793,25 @@
             "opp": 99786,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 52,
+            "realOpp": 1530,
+            "realOppScore": 35,
+            "realResult": "W",
+            "opp": 1501,
+            "oppScore": 34,
+            "result": "W"
           }
         ]
       },
       "10210": {
         "w": 9,
         "d": 1,
-        "l": 7,
+        "l": 8,
         "pts": 28,
-        "rank": 5,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -12311,14 +12982,24 @@
             "opp": 29975,
             "oppScore": 66,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 52,
+            "realOpp": 1530,
+            "realOppScore": 35,
+            "realResult": "W",
+            "opp": 1471,
+            "oppScore": 56,
+            "result": "L"
           }
         ]
       },
       "10375": {
-        "w": 11,
+        "w": 12,
         "d": 2,
         "l": 4,
-        "pts": 35,
+        "pts": 38,
         "rank": 1,
         "weeks": [
           {
@@ -12490,14 +13171,24 @@
             "opp": 26227,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 52,
+            "realOpp": 1530,
+            "realOppScore": 35,
+            "realResult": "W",
+            "opp": 1425,
+            "oppScore": 41,
+            "result": "W"
           }
         ]
       },
       "26227": {
-        "w": 12,
+        "w": 13,
         "d": 0,
         "l": 5,
-        "pts": 36,
+        "pts": 39,
         "rank": 1,
         "weeks": [
           {
@@ -12669,15 +13360,25 @@
             "opp": 10375,
             "oppScore": 37,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 52,
+            "realOpp": 1530,
+            "realOppScore": 35,
+            "realResult": "W",
+            "opp": 99786,
+            "oppScore": 46,
+            "result": "W"
           }
         ]
       },
       "29975": {
         "w": 11,
         "d": 1,
-        "l": 5,
+        "l": 6,
         "pts": 34,
-        "rank": 1,
+        "rank": 2,
         "weeks": [
           {
             "gw": 1,
@@ -12848,14 +13549,24 @@
             "opp": 10210,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 52,
+            "realOpp": 1530,
+            "realOppScore": 35,
+            "realResult": "W",
+            "opp": 1377,
+            "oppScore": 54,
+            "result": "L"
           }
         ]
       },
       "99786": {
-        "w": 12,
+        "w": 13,
         "d": 0,
         "l": 5,
-        "pts": 36,
+        "pts": 39,
         "rank": 1,
         "weeks": [
           {
@@ -13027,16 +13738,26 @@
             "opp": 1947,
             "oppScore": 29,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 52,
+            "realOpp": 1530,
+            "realOppScore": 35,
+            "realResult": "W",
+            "opp": 26227,
+            "oppScore": 29,
+            "result": "W"
           }
         ]
       }
     },
     "1947": {
       "1377": {
-        "w": 6,
+        "w": 7,
         "d": 1,
         "l": 10,
-        "pts": 19,
+        "pts": 22,
         "rank": 10,
         "weeks": [
           {
@@ -13208,14 +13929,24 @@
             "opp": 1501,
             "oppScore": 43,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 66,
+            "realOpp": 1501,
+            "realOppScore": 34,
+            "realResult": "W",
+            "opp": 29975,
+            "oppScore": 31,
+            "result": "W"
           }
         ]
       },
       "1425": {
-        "w": 8,
+        "w": 9,
         "d": 1,
         "l": 8,
-        "pts": 25,
+        "pts": 28,
         "rank": 6,
         "weeks": [
           {
@@ -13387,14 +14118,24 @@
             "opp": 1857,
             "oppScore": 42,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 66,
+            "realOpp": 1501,
+            "realOppScore": 34,
+            "realResult": "W",
+            "opp": 10375,
+            "oppScore": 64,
+            "result": "W"
           }
         ]
       },
       "1471": {
-        "w": 11,
+        "w": 12,
         "d": 0,
         "l": 6,
-        "pts": 33,
+        "pts": 36,
         "rank": 3,
         "weeks": [
           {
@@ -13566,15 +14307,25 @@
             "opp": 1530,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 66,
+            "realOpp": 1501,
+            "realOppScore": 34,
+            "realResult": "W",
+            "opp": 10210,
+            "oppScore": 21,
+            "result": "W"
           }
         ]
       },
       "1501": {
-        "w": 8,
+        "w": 9,
         "d": 0,
         "l": 9,
-        "pts": 24,
-        "rank": 9,
+        "pts": 27,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -13745,14 +14496,24 @@
             "opp": 1377,
             "oppScore": 36,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 66,
+            "realOpp": 1501,
+            "realOppScore": 34,
+            "realResult": "W",
+            "opp": 1501,
+            "oppScore": 34,
+            "result": "W"
           }
         ]
       },
       "1530": {
-        "w": 6,
+        "w": 7,
         "d": 0,
         "l": 11,
-        "pts": 18,
+        "pts": 21,
         "rank": 10,
         "weeks": [
           {
@@ -13924,15 +14685,25 @@
             "opp": 1471,
             "oppScore": 34,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 66,
+            "realOpp": 1501,
+            "realOppScore": 34,
+            "realResult": "W",
+            "opp": 1857,
+            "oppScore": 52,
+            "result": "W"
           }
         ]
       },
       "1857": {
-        "w": 10,
+        "w": 11,
         "d": 0,
         "l": 7,
-        "pts": 30,
-        "rank": 5,
+        "pts": 33,
+        "rank": 4,
         "weeks": [
           {
             "gw": 1,
@@ -14103,15 +14874,25 @@
             "opp": 1425,
             "oppScore": 49,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 66,
+            "realOpp": 1501,
+            "realOppScore": 34,
+            "realResult": "W",
+            "opp": 1530,
+            "oppScore": 35,
+            "result": "W"
           }
         ]
       },
       "1947": {
-        "w": 10,
+        "w": 11,
         "d": 0,
         "l": 7,
-        "pts": 30,
-        "rank": 5,
+        "pts": 33,
+        "rank": 4,
         "weeks": [
           {
             "gw": 1,
@@ -14282,14 +15063,24 @@
             "opp": 99786,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 66,
+            "realOpp": 1501,
+            "realOppScore": 34,
+            "realResult": "W",
+            "opp": 1501,
+            "oppScore": 34,
+            "result": "W"
           }
         ]
       },
       "10210": {
-        "w": 6,
+        "w": 7,
         "d": 0,
         "l": 11,
-        "pts": 18,
+        "pts": 21,
         "rank": 10,
         "weeks": [
           {
@@ -14461,15 +15252,25 @@
             "opp": 29975,
             "oppScore": 66,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 66,
+            "realOpp": 1501,
+            "realOppScore": 34,
+            "realResult": "W",
+            "opp": 1471,
+            "oppScore": 56,
+            "result": "W"
           }
         ]
       },
       "10375": {
-        "w": 8,
+        "w": 9,
         "d": 0,
         "l": 9,
-        "pts": 24,
-        "rank": 9,
+        "pts": 27,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -14640,14 +15441,24 @@
             "opp": 26227,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 66,
+            "realOpp": 1501,
+            "realOppScore": 34,
+            "realResult": "W",
+            "opp": 1425,
+            "oppScore": 41,
+            "result": "W"
           }
         ]
       },
       "26227": {
-        "w": 8,
+        "w": 9,
         "d": 1,
         "l": 8,
-        "pts": 25,
+        "pts": 28,
         "rank": 6,
         "weeks": [
           {
@@ -14819,14 +15630,24 @@
             "opp": 10375,
             "oppScore": 37,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 66,
+            "realOpp": 1501,
+            "realOppScore": 34,
+            "realResult": "W",
+            "opp": 99786,
+            "oppScore": 46,
+            "result": "W"
           }
         ]
       },
       "29975": {
-        "w": 13,
+        "w": 14,
         "d": 0,
         "l": 4,
-        "pts": 39,
+        "pts": 42,
         "rank": 1,
         "weeks": [
           {
@@ -14998,15 +15819,25 @@
             "opp": 10210,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 66,
+            "realOpp": 1501,
+            "realOppScore": 34,
+            "realResult": "W",
+            "opp": 1377,
+            "oppScore": 54,
+            "result": "W"
           }
         ]
       },
       "99786": {
-        "w": 8,
+        "w": 9,
         "d": 0,
         "l": 9,
-        "pts": 24,
-        "rank": 9,
+        "pts": 27,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -15177,6 +16008,16 @@
             "opp": 99786,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 66,
+            "realOpp": 1501,
+            "realOppScore": 34,
+            "realResult": "W",
+            "opp": 26227,
+            "oppScore": 29,
+            "result": "W"
           }
         ]
       }
@@ -15185,7 +16026,7 @@
       "1377": {
         "w": 3,
         "d": 0,
-        "l": 14,
+        "l": 15,
         "pts": 9,
         "rank": 12,
         "weeks": [
@@ -15358,15 +16199,25 @@
             "opp": 1501,
             "oppScore": 43,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 21,
+            "realOpp": 1471,
+            "realOppScore": 56,
+            "realResult": "L",
+            "opp": 29975,
+            "oppScore": 31,
+            "result": "L"
           }
         ]
       },
       "1425": {
         "w": 5,
         "d": 0,
-        "l": 12,
+        "l": 13,
         "pts": 15,
-        "rank": 11,
+        "rank": 12,
         "weeks": [
           {
             "gw": 1,
@@ -15537,13 +16388,23 @@
             "opp": 1857,
             "oppScore": 42,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 21,
+            "realOpp": 1471,
+            "realOppScore": 56,
+            "realResult": "L",
+            "opp": 10375,
+            "oppScore": 64,
+            "result": "L"
           }
         ]
       },
       "1471": {
         "w": 6,
         "d": 1,
-        "l": 10,
+        "l": 11,
         "pts": 19,
         "rank": 11,
         "weeks": [
@@ -15716,13 +16577,23 @@
             "opp": 1530,
             "oppScore": 28,
             "result": "D"
+          },
+          {
+            "gw": 18,
+            "score": 21,
+            "realOpp": 1471,
+            "realOppScore": 56,
+            "realResult": "L",
+            "opp": 1471,
+            "oppScore": 56,
+            "result": "L"
           }
         ]
       },
       "1501": {
         "w": 6,
         "d": 0,
-        "l": 11,
+        "l": 12,
         "pts": 18,
         "rank": 11,
         "weeks": [
@@ -15895,13 +16766,23 @@
             "opp": 1377,
             "oppScore": 36,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 21,
+            "realOpp": 1471,
+            "realOppScore": 56,
+            "realResult": "L",
+            "opp": 1947,
+            "oppScore": 66,
+            "result": "L"
           }
         ]
       },
       "1530": {
         "w": 4,
         "d": 0,
-        "l": 13,
+        "l": 14,
         "pts": 12,
         "rank": 12,
         "weeks": [
@@ -16074,15 +16955,25 @@
             "opp": 1471,
             "oppScore": 34,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 21,
+            "realOpp": 1471,
+            "realOppScore": 56,
+            "realResult": "L",
+            "opp": 1857,
+            "oppScore": 52,
+            "result": "L"
           }
         ]
       },
       "1857": {
         "w": 5,
         "d": 0,
-        "l": 12,
+        "l": 13,
         "pts": 15,
-        "rank": 11,
+        "rank": 12,
         "weeks": [
           {
             "gw": 1,
@@ -16253,15 +17144,25 @@
             "opp": 1425,
             "oppScore": 49,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 21,
+            "realOpp": 1471,
+            "realOppScore": 56,
+            "realResult": "L",
+            "opp": 1530,
+            "oppScore": 35,
+            "result": "L"
           }
         ]
       },
       "1947": {
         "w": 8,
         "d": 0,
-        "l": 9,
+        "l": 10,
         "pts": 24,
-        "rank": 10,
+        "rank": 11,
         "weeks": [
           {
             "gw": 1,
@@ -16432,13 +17333,23 @@
             "opp": 99786,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 21,
+            "realOpp": 1471,
+            "realOppScore": 56,
+            "realResult": "L",
+            "opp": 1501,
+            "oppScore": 34,
+            "result": "L"
           }
         ]
       },
       "10210": {
         "w": 4,
         "d": 0,
-        "l": 13,
+        "l": 14,
         "pts": 12,
         "rank": 12,
         "weeks": [
@@ -16611,15 +17522,25 @@
             "opp": 29975,
             "oppScore": 66,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 21,
+            "realOpp": 1471,
+            "realOppScore": 56,
+            "realResult": "L",
+            "opp": 1471,
+            "oppScore": 56,
+            "result": "L"
           }
         ]
       },
       "10375": {
         "w": 8,
         "d": 0,
-        "l": 9,
+        "l": 10,
         "pts": 24,
-        "rank": 10,
+        "rank": 11,
         "weeks": [
           {
             "gw": 1,
@@ -16790,13 +17711,23 @@
             "opp": 26227,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 21,
+            "realOpp": 1471,
+            "realOppScore": 56,
+            "realResult": "L",
+            "opp": 1425,
+            "oppScore": 41,
+            "result": "L"
           }
         ]
       },
       "26227": {
         "w": 6,
         "d": 0,
-        "l": 11,
+        "l": 12,
         "pts": 18,
         "rank": 11,
         "weeks": [
@@ -16969,13 +17900,23 @@
             "opp": 10375,
             "oppScore": 37,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 21,
+            "realOpp": 1471,
+            "realOppScore": 56,
+            "realResult": "L",
+            "opp": 99786,
+            "oppScore": 46,
+            "result": "L"
           }
         ]
       },
       "29975": {
         "w": 6,
         "d": 0,
-        "l": 11,
+        "l": 12,
         "pts": 18,
         "rank": 11,
         "weeks": [
@@ -17148,13 +18089,23 @@
             "opp": 29975,
             "oppScore": 66,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 21,
+            "realOpp": 1471,
+            "realOppScore": 56,
+            "realResult": "L",
+            "opp": 1377,
+            "oppScore": 54,
+            "result": "L"
           }
         ]
       },
       "99786": {
         "w": 2,
         "d": 1,
-        "l": 14,
+        "l": 15,
         "pts": 7,
         "rank": 12,
         "weeks": [
@@ -17327,17 +18278,27 @@
             "opp": 1947,
             "oppScore": 29,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 21,
+            "realOpp": 1471,
+            "realOppScore": 56,
+            "realResult": "L",
+            "opp": 26227,
+            "oppScore": 29,
+            "result": "L"
           }
         ]
       }
     },
     "10375": {
       "1377": {
-        "w": 8,
+        "w": 9,
         "d": 0,
         "l": 9,
-        "pts": 24,
-        "rank": 7,
+        "pts": 27,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -17508,15 +18469,25 @@
             "opp": 1501,
             "oppScore": 43,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 64,
+            "realOpp": 1425,
+            "realOppScore": 41,
+            "realResult": "W",
+            "opp": 29975,
+            "oppScore": 31,
+            "result": "W"
           }
         ]
       },
       "1425": {
-        "w": 7,
+        "w": 8,
         "d": 1,
         "l": 9,
-        "pts": 22,
-        "rank": 9,
+        "pts": 25,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -17687,15 +18658,25 @@
             "opp": 1857,
             "oppScore": 42,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 64,
+            "realOpp": 1425,
+            "realOppScore": 41,
+            "realResult": "W",
+            "opp": 1425,
+            "oppScore": 41,
+            "result": "W"
           }
         ]
       },
       "1471": {
-        "w": 7,
+        "w": 8,
         "d": 1,
         "l": 9,
-        "pts": 22,
-        "rank": 9,
+        "pts": 25,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -17866,15 +18847,25 @@
             "opp": 1530,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 64,
+            "realOpp": 1425,
+            "realOppScore": 41,
+            "realResult": "W",
+            "opp": 10210,
+            "oppScore": 21,
+            "result": "W"
           }
         ]
       },
       "1501": {
         "w": 9,
         "d": 1,
-        "l": 7,
+        "l": 8,
         "pts": 28,
-        "rank": 5,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -18045,14 +19036,24 @@
             "opp": 1377,
             "oppScore": 36,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 64,
+            "realOpp": 1425,
+            "realOppScore": 41,
+            "realResult": "W",
+            "opp": 1947,
+            "oppScore": 66,
+            "result": "L"
           }
         ]
       },
       "1530": {
-        "w": 8,
+        "w": 9,
         "d": 1,
         "l": 8,
-        "pts": 25,
+        "pts": 28,
         "rank": 6,
         "weeks": [
           {
@@ -18224,14 +19225,24 @@
             "opp": 1471,
             "oppScore": 34,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 64,
+            "realOpp": 1425,
+            "realOppScore": 41,
+            "realResult": "W",
+            "opp": 1857,
+            "oppScore": 52,
+            "result": "W"
           }
         ]
       },
       "1857": {
-        "w": 6,
+        "w": 7,
         "d": 0,
         "l": 11,
-        "pts": 18,
+        "pts": 21,
         "rank": 10,
         "weeks": [
           {
@@ -18403,15 +19414,25 @@
             "opp": 1425,
             "oppScore": 49,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 64,
+            "realOpp": 1425,
+            "realOppScore": 41,
+            "realResult": "W",
+            "opp": 1530,
+            "oppScore": 35,
+            "result": "W"
           }
         ]
       },
       "1947": {
-        "w": 8,
+        "w": 9,
         "d": 0,
         "l": 9,
-        "pts": 24,
-        "rank": 7,
+        "pts": 27,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -18582,15 +19603,25 @@
             "opp": 99786,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 64,
+            "realOpp": 1425,
+            "realOppScore": 41,
+            "realResult": "W",
+            "opp": 1501,
+            "oppScore": 34,
+            "result": "W"
           }
         ]
       },
       "10210": {
-        "w": 7,
+        "w": 8,
         "d": 1,
         "l": 9,
-        "pts": 22,
-        "rank": 9,
+        "pts": 25,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -18761,15 +19792,25 @@
             "opp": 29975,
             "oppScore": 66,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 64,
+            "realOpp": 1425,
+            "realOppScore": 41,
+            "realResult": "W",
+            "opp": 1471,
+            "oppScore": 56,
+            "result": "W"
           }
         ]
       },
       "10375": {
-        "w": 10,
+        "w": 11,
         "d": 0,
         "l": 7,
-        "pts": 30,
-        "rank": 4,
+        "pts": 33,
+        "rank": 3,
         "weeks": [
           {
             "gw": 1,
@@ -18940,15 +19981,25 @@
             "opp": 26227,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 64,
+            "realOpp": 1425,
+            "realOppScore": 41,
+            "realResult": "W",
+            "opp": 1425,
+            "oppScore": 41,
+            "result": "W"
           }
         ]
       },
       "26227": {
-        "w": 10,
+        "w": 11,
         "d": 0,
         "l": 7,
-        "pts": 30,
-        "rank": 4,
+        "pts": 33,
+        "rank": 3,
         "weeks": [
           {
             "gw": 1,
@@ -19119,15 +20170,25 @@
             "opp": 26227,
             "oppScore": 44,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 64,
+            "realOpp": 1425,
+            "realOppScore": 41,
+            "realResult": "W",
+            "opp": 99786,
+            "oppScore": 46,
+            "result": "W"
           }
         ]
       },
       "29975": {
-        "w": 10,
+        "w": 11,
         "d": 0,
         "l": 7,
-        "pts": 30,
-        "rank": 4,
+        "pts": 33,
+        "rank": 3,
         "weeks": [
           {
             "gw": 1,
@@ -19298,15 +20359,25 @@
             "opp": 10210,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 64,
+            "realOpp": 1425,
+            "realOppScore": 41,
+            "realResult": "W",
+            "opp": 1377,
+            "oppScore": 54,
+            "result": "W"
           }
         ]
       },
       "99786": {
-        "w": 8,
+        "w": 9,
         "d": 0,
         "l": 9,
-        "pts": 24,
-        "rank": 7,
+        "pts": 27,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -19475,6 +20546,16 @@
             "realOppScore": 44,
             "realResult": "L",
             "opp": 1947,
+            "oppScore": 29,
+            "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 64,
+            "realOpp": 1425,
+            "realOppScore": 41,
+            "realResult": "W",
+            "opp": 26227,
             "oppScore": 29,
             "result": "W"
           }
@@ -19485,9 +20566,9 @@
       "1377": {
         "w": 7,
         "d": 1,
-        "l": 9,
+        "l": 10,
         "pts": 22,
-        "rank": 9,
+        "rank": 10,
         "weeks": [
           {
             "gw": 1,
@@ -19658,15 +20739,25 @@
             "opp": 1501,
             "oppScore": 43,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 29,
+            "realOpp": 99786,
+            "realOppScore": 46,
+            "realResult": "L",
+            "opp": 29975,
+            "oppScore": 31,
+            "result": "L"
           }
         ]
       },
       "1425": {
         "w": 7,
         "d": 0,
-        "l": 10,
+        "l": 11,
         "pts": 21,
-        "rank": 9,
+        "rank": 10,
         "weeks": [
           {
             "gw": 1,
@@ -19837,14 +20928,24 @@
             "opp": 1857,
             "oppScore": 42,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 29,
+            "realOpp": 99786,
+            "realOppScore": 46,
+            "realResult": "L",
+            "opp": 10375,
+            "oppScore": 64,
+            "result": "L"
           }
         ]
       },
       "1471": {
-        "w": 8,
+        "w": 9,
         "d": 1,
         "l": 8,
-        "pts": 25,
+        "pts": 28,
         "rank": 7,
         "weeks": [
           {
@@ -20016,13 +21117,23 @@
             "opp": 1530,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 29,
+            "realOpp": 99786,
+            "realOppScore": 46,
+            "realResult": "L",
+            "opp": 10210,
+            "oppScore": 21,
+            "result": "W"
           }
         ]
       },
       "1501": {
         "w": 9,
         "d": 0,
-        "l": 8,
+        "l": 9,
         "pts": 27,
         "rank": 7,
         "weeks": [
@@ -20195,15 +21306,25 @@
             "opp": 1377,
             "oppScore": 36,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 29,
+            "realOpp": 99786,
+            "realOppScore": 46,
+            "realResult": "L",
+            "opp": 1947,
+            "oppScore": 66,
+            "result": "L"
           }
         ]
       },
       "1530": {
         "w": 11,
         "d": 0,
-        "l": 6,
+        "l": 7,
         "pts": 33,
-        "rank": 3,
+        "rank": 5,
         "weeks": [
           {
             "gw": 1,
@@ -20374,15 +21495,25 @@
             "opp": 1471,
             "oppScore": 34,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 29,
+            "realOpp": 99786,
+            "realOppScore": 46,
+            "realResult": "L",
+            "opp": 1857,
+            "oppScore": 52,
+            "result": "L"
           }
         ]
       },
       "1857": {
         "w": 8,
         "d": 0,
-        "l": 9,
+        "l": 10,
         "pts": 24,
-        "rank": 8,
+        "rank": 9,
         "weeks": [
           {
             "gw": 1,
@@ -20553,15 +21684,25 @@
             "opp": 1425,
             "oppScore": 49,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 29,
+            "realOpp": 99786,
+            "realOppScore": 46,
+            "realResult": "L",
+            "opp": 1530,
+            "oppScore": 35,
+            "result": "L"
           }
         ]
       },
       "1947": {
         "w": 9,
         "d": 1,
-        "l": 7,
+        "l": 8,
         "pts": 28,
-        "rank": 6,
+        "rank": 7,
         "weeks": [
           {
             "gw": 1,
@@ -20732,15 +21873,25 @@
             "opp": 99786,
             "oppScore": 44,
             "result": "D"
+          },
+          {
+            "gw": 18,
+            "score": 29,
+            "realOpp": 99786,
+            "realOppScore": 46,
+            "realResult": "L",
+            "opp": 1501,
+            "oppScore": 34,
+            "result": "L"
           }
         ]
       },
       "10210": {
         "w": 10,
         "d": 0,
-        "l": 7,
+        "l": 8,
         "pts": 30,
-        "rank": 5,
+        "rank": 7,
         "weeks": [
           {
             "gw": 1,
@@ -20911,13 +22062,23 @@
             "opp": 29975,
             "oppScore": 66,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 29,
+            "realOpp": 99786,
+            "realOppScore": 46,
+            "realResult": "L",
+            "opp": 1471,
+            "oppScore": 56,
+            "result": "L"
           }
         ]
       },
       "10375": {
         "w": 9,
         "d": 0,
-        "l": 8,
+        "l": 9,
         "pts": 27,
         "rank": 7,
         "weeks": [
@@ -21090,15 +22251,25 @@
             "opp": 10375,
             "oppScore": 37,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 29,
+            "realOpp": 99786,
+            "realOppScore": 46,
+            "realResult": "L",
+            "opp": 1425,
+            "oppScore": 41,
+            "result": "L"
           }
         ]
       },
       "26227": {
         "w": 8,
         "d": 0,
-        "l": 9,
+        "l": 10,
         "pts": 24,
-        "rank": 8,
+        "rank": 9,
         "weeks": [
           {
             "gw": 1,
@@ -21269,15 +22440,25 @@
             "opp": 10375,
             "oppScore": 37,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 29,
+            "realOpp": 99786,
+            "realOppScore": 46,
+            "realResult": "L",
+            "opp": 99786,
+            "oppScore": 46,
+            "result": "L"
           }
         ]
       },
       "29975": {
         "w": 11,
         "d": 0,
-        "l": 6,
+        "l": 7,
         "pts": 33,
-        "rank": 3,
+        "rank": 5,
         "weeks": [
           {
             "gw": 1,
@@ -21448,15 +22629,25 @@
             "opp": 10210,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 29,
+            "realOpp": 99786,
+            "realOppScore": 46,
+            "realResult": "L",
+            "opp": 1377,
+            "oppScore": 54,
+            "result": "L"
           }
         ]
       },
       "99786": {
         "w": 10,
         "d": 0,
-        "l": 7,
+        "l": 8,
         "pts": 30,
-        "rank": 5,
+        "rank": 7,
         "weeks": [
           {
             "gw": 1,
@@ -21627,6 +22818,16 @@
             "opp": 1947,
             "oppScore": 29,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 29,
+            "realOpp": 99786,
+            "realOppScore": 46,
+            "realResult": "L",
+            "opp": 99786,
+            "oppScore": 46,
+            "result": "L"
           }
         ]
       }
@@ -21635,7 +22836,7 @@
       "1377": {
         "w": 7,
         "d": 0,
-        "l": 10,
+        "l": 11,
         "pts": 21,
         "rank": 10,
         "weeks": [
@@ -21808,15 +23009,25 @@
             "opp": 1501,
             "oppScore": 43,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 31,
+            "realOpp": 1377,
+            "realOppScore": 54,
+            "realResult": "L",
+            "opp": 1377,
+            "oppScore": 54,
+            "result": "L"
           }
         ]
       },
       "1425": {
         "w": 9,
         "d": 1,
-        "l": 7,
+        "l": 8,
         "pts": 28,
-        "rank": 6,
+        "rank": 7,
         "weeks": [
           {
             "gw": 1,
@@ -21987,14 +23198,24 @@
             "opp": 1857,
             "oppScore": 42,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 31,
+            "realOpp": 1377,
+            "realOppScore": 54,
+            "realResult": "L",
+            "opp": 10375,
+            "oppScore": 64,
+            "result": "L"
           }
         ]
       },
       "1471": {
-        "w": 9,
+        "w": 10,
         "d": 0,
         "l": 8,
-        "pts": 27,
+        "pts": 30,
         "rank": 7,
         "weeks": [
           {
@@ -22166,15 +23387,25 @@
             "opp": 1530,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 31,
+            "realOpp": 1377,
+            "realOppScore": 54,
+            "realResult": "L",
+            "opp": 10210,
+            "oppScore": 21,
+            "result": "W"
           }
         ]
       },
       "1501": {
         "w": 7,
         "d": 1,
-        "l": 9,
+        "l": 10,
         "pts": 22,
-        "rank": 9,
+        "rank": 10,
         "weeks": [
           {
             "gw": 1,
@@ -22345,15 +23576,25 @@
             "opp": 1377,
             "oppScore": 36,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 31,
+            "realOpp": 1377,
+            "realOppScore": 54,
+            "realResult": "L",
+            "opp": 1947,
+            "oppScore": 66,
+            "result": "L"
           }
         ]
       },
       "1530": {
         "w": 8,
         "d": 0,
-        "l": 9,
+        "l": 10,
         "pts": 24,
-        "rank": 9,
+        "rank": 10,
         "weeks": [
           {
             "gw": 1,
@@ -22524,13 +23765,23 @@
             "opp": 1471,
             "oppScore": 34,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 31,
+            "realOpp": 1377,
+            "realOppScore": 54,
+            "realResult": "L",
+            "opp": 1857,
+            "oppScore": 52,
+            "result": "L"
           }
         ]
       },
       "1857": {
         "w": 7,
         "d": 0,
-        "l": 10,
+        "l": 11,
         "pts": 21,
         "rank": 10,
         "weeks": [
@@ -22703,15 +23954,25 @@
             "opp": 1425,
             "oppScore": 49,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 31,
+            "realOpp": 1377,
+            "realOppScore": 54,
+            "realResult": "L",
+            "opp": 1530,
+            "oppScore": 35,
+            "result": "L"
           }
         ]
       },
       "1947": {
         "w": 8,
         "d": 0,
-        "l": 9,
+        "l": 10,
         "pts": 24,
-        "rank": 9,
+        "rank": 10,
         "weeks": [
           {
             "gw": 1,
@@ -22882,13 +24143,23 @@
             "opp": 99786,
             "oppScore": 44,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 31,
+            "realOpp": 1377,
+            "realOppScore": 54,
+            "realResult": "L",
+            "opp": 1501,
+            "oppScore": 34,
+            "result": "L"
           }
         ]
       },
       "10210": {
         "w": 9,
         "d": 0,
-        "l": 8,
+        "l": 9,
         "pts": 27,
         "rank": 7,
         "weeks": [
@@ -23061,15 +24332,25 @@
             "opp": 10210,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 31,
+            "realOpp": 1377,
+            "realOppScore": 54,
+            "realResult": "L",
+            "opp": 1471,
+            "oppScore": 56,
+            "result": "L"
           }
         ]
       },
       "10375": {
         "w": 9,
         "d": 2,
-        "l": 6,
+        "l": 7,
         "pts": 29,
-        "rank": 6,
+        "rank": 7,
         "weeks": [
           {
             "gw": 1,
@@ -23240,13 +24521,23 @@
             "opp": 26227,
             "oppScore": 44,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 31,
+            "realOpp": 1377,
+            "realOppScore": 54,
+            "realResult": "L",
+            "opp": 1425,
+            "oppScore": 41,
+            "result": "L"
           }
         ]
       },
       "26227": {
         "w": 8,
         "d": 1,
-        "l": 8,
+        "l": 9,
         "pts": 25,
         "rank": 7,
         "weeks": [
@@ -23419,13 +24710,23 @@
             "opp": 10375,
             "oppScore": 37,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 31,
+            "realOpp": 1377,
+            "realOppScore": 54,
+            "realResult": "L",
+            "opp": 99786,
+            "oppScore": 46,
+            "result": "L"
           }
         ]
       },
       "29975": {
         "w": 8,
         "d": 1,
-        "l": 8,
+        "l": 9,
         "pts": 25,
         "rank": 7,
         "weeks": [
@@ -23598,14 +24899,24 @@
             "opp": 10210,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 31,
+            "realOpp": 1377,
+            "realOppScore": 54,
+            "realResult": "L",
+            "opp": 1377,
+            "oppScore": 54,
+            "result": "L"
           }
         ]
       },
       "99786": {
-        "w": 9,
+        "w": 10,
         "d": 1,
         "l": 7,
-        "pts": 28,
+        "pts": 31,
         "rank": 6,
         "weeks": [
           {
@@ -23777,16 +25088,26 @@
             "opp": 1947,
             "oppScore": 29,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 31,
+            "realOpp": 1377,
+            "realOppScore": 54,
+            "realResult": "L",
+            "opp": 26227,
+            "oppScore": 29,
+            "result": "W"
           }
         ]
       }
     },
     "99786": {
       "1377": {
-        "w": 9,
+        "w": 10,
         "d": 1,
         "l": 7,
-        "pts": 28,
+        "pts": 31,
         "rank": 6,
         "weeks": [
           {
@@ -23958,13 +25279,23 @@
             "opp": 1501,
             "oppScore": 43,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 46,
+            "realOpp": 26227,
+            "realOppScore": 29,
+            "realResult": "W",
+            "opp": 29975,
+            "oppScore": 31,
+            "result": "W"
           }
         ]
       },
       "1425": {
         "w": 8,
         "d": 0,
-        "l": 9,
+        "l": 10,
         "pts": 24,
         "rank": 7,
         "weeks": [
@@ -24137,14 +25468,24 @@
             "opp": 1857,
             "oppScore": 42,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 46,
+            "realOpp": 26227,
+            "realOppScore": 29,
+            "realResult": "W",
+            "opp": 10375,
+            "oppScore": 64,
+            "result": "L"
           }
         ]
       },
       "1471": {
-        "w": 11,
+        "w": 12,
         "d": 0,
         "l": 6,
-        "pts": 33,
+        "pts": 36,
         "rank": 3,
         "weeks": [
           {
@@ -24316,13 +25657,23 @@
             "opp": 1530,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 46,
+            "realOpp": 26227,
+            "realOppScore": 29,
+            "realResult": "W",
+            "opp": 10210,
+            "oppScore": 21,
+            "result": "W"
           }
         ]
       },
       "1501": {
         "w": 8,
         "d": 1,
-        "l": 8,
+        "l": 9,
         "pts": 25,
         "rank": 6,
         "weeks": [
@@ -24495,13 +25846,23 @@
             "opp": 1377,
             "oppScore": 36,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 46,
+            "realOpp": 26227,
+            "realOppScore": 29,
+            "realResult": "W",
+            "opp": 1947,
+            "oppScore": 66,
+            "result": "L"
           }
         ]
       },
       "1530": {
         "w": 9,
         "d": 0,
-        "l": 8,
+        "l": 9,
         "pts": 27,
         "rank": 6,
         "weeks": [
@@ -24674,15 +26035,25 @@
             "opp": 1471,
             "oppScore": 34,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 46,
+            "realOpp": 26227,
+            "realOppScore": 29,
+            "realResult": "W",
+            "opp": 1857,
+            "oppScore": 52,
+            "result": "L"
           }
         ]
       },
       "1857": {
-        "w": 7,
+        "w": 8,
         "d": 1,
         "l": 9,
-        "pts": 22,
-        "rank": 9,
+        "pts": 25,
+        "rank": 6,
         "weeks": [
           {
             "gw": 1,
@@ -24853,14 +26224,24 @@
             "opp": 1425,
             "oppScore": 49,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 46,
+            "realOpp": 26227,
+            "realOppScore": 29,
+            "realResult": "W",
+            "opp": 1530,
+            "oppScore": 35,
+            "result": "W"
           }
         ]
       },
       "1947": {
-        "w": 11,
+        "w": 12,
         "d": 1,
         "l": 5,
-        "pts": 34,
+        "pts": 37,
         "rank": 1,
         "weeks": [
           {
@@ -25032,13 +26413,23 @@
             "opp": 1947,
             "oppScore": 29,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 46,
+            "realOpp": 26227,
+            "realOppScore": 29,
+            "realResult": "W",
+            "opp": 1501,
+            "oppScore": 34,
+            "result": "W"
           }
         ]
       },
       "10210": {
         "w": 8,
         "d": 1,
-        "l": 8,
+        "l": 9,
         "pts": 25,
         "rank": 6,
         "weeks": [
@@ -25211,14 +26602,24 @@
             "opp": 29975,
             "oppScore": 66,
             "result": "L"
+          },
+          {
+            "gw": 18,
+            "score": 46,
+            "realOpp": 26227,
+            "realOppScore": 29,
+            "realResult": "W",
+            "opp": 1471,
+            "oppScore": 56,
+            "result": "L"
           }
         ]
       },
       "10375": {
-        "w": 12,
+        "w": 13,
         "d": 1,
         "l": 4,
-        "pts": 37,
+        "pts": 40,
         "rank": 1,
         "weeks": [
           {
@@ -25390,14 +26791,24 @@
             "opp": 26227,
             "oppScore": 44,
             "result": "D"
+          },
+          {
+            "gw": 18,
+            "score": 46,
+            "realOpp": 26227,
+            "realOppScore": 29,
+            "realResult": "W",
+            "opp": 1425,
+            "oppScore": 41,
+            "result": "W"
           }
         ]
       },
       "26227": {
-        "w": 11,
+        "w": 12,
         "d": 0,
         "l": 6,
-        "pts": 33,
+        "pts": 36,
         "rank": 3,
         "weeks": [
           {
@@ -25569,13 +26980,23 @@
             "opp": 10375,
             "oppScore": 37,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 46,
+            "realOpp": 26227,
+            "realOppScore": 29,
+            "realResult": "W",
+            "opp": 26227,
+            "oppScore": 29,
+            "result": "W"
           }
         ]
       },
       "29975": {
         "w": 12,
         "d": 1,
-        "l": 4,
+        "l": 5,
         "pts": 37,
         "rank": 1,
         "weeks": [
@@ -25748,14 +27169,24 @@
             "opp": 10210,
             "oppScore": 28,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 46,
+            "realOpp": 26227,
+            "realOppScore": 29,
+            "realResult": "W",
+            "opp": 1377,
+            "oppScore": 54,
+            "result": "L"
           }
         ]
       },
       "99786": {
-        "w": 9,
+        "w": 10,
         "d": 0,
         "l": 8,
-        "pts": 27,
+        "pts": 30,
         "rank": 6,
         "weeks": [
           {
@@ -25927,122 +27358,132 @@
             "opp": 1947,
             "oppScore": 29,
             "result": "W"
+          },
+          {
+            "gw": 18,
+            "score": 46,
+            "realOpp": 26227,
+            "realOppScore": 29,
+            "realResult": "W",
+            "opp": 26227,
+            "oppScore": 29,
+            "result": "W"
           }
         ]
       }
     }
   },
-  "leagueAvgScore": 40.8,
+  "leagueAvgScore": 41,
   "schedules": [
     {
       "managerId": 10375,
-      "avgPtsForOthers": 28.5,
-      "oppAvgScore": 36,
-      "actualPts": 30,
-      "avgPtsOnAnySchedule": 24.5,
-      "scheduleLuck": 5.5,
+      "avgPtsForOthers": 29.8,
+      "oppAvgScore": 36.3,
+      "actualPts": 33,
+      "avgPtsOnAnySchedule": 27.2,
+      "scheduleLuck": 5.8,
       "easeRank": 1
     },
     {
       "managerId": 1947,
-      "avgPtsForOthers": 28.1,
-      "oppAvgScore": 38.6,
-      "actualPts": 30,
-      "avgPtsOnAnySchedule": 25.4,
+      "avgPtsForOthers": 30,
+      "oppAvgScore": 38.4,
+      "actualPts": 33,
+      "avgPtsOnAnySchedule": 28.4,
       "scheduleLuck": 4.6,
       "easeRank": 2
     },
     {
       "managerId": 26227,
-      "avgPtsForOthers": 28.4,
-      "oppAvgScore": 38.8,
+      "avgPtsForOthers": 30,
+      "oppAvgScore": 39.2,
       "actualPts": 24,
-      "avgPtsOnAnySchedule": 27.3,
-      "scheduleLuck": -3.3,
+      "avgPtsOnAnySchedule": 27.5,
+      "scheduleLuck": -3.5,
       "easeRank": 3
     },
     {
-      "managerId": 29975,
-      "avgPtsForOthers": 30.6,
-      "oppAvgScore": 39.4,
-      "actualPts": 25,
-      "avgPtsOnAnySchedule": 25.1,
-      "scheduleLuck": -0.1,
+      "managerId": 99786,
+      "avgPtsForOthers": 26.7,
+      "oppAvgScore": 39.5,
+      "actualPts": 30,
+      "avgPtsOnAnySchedule": 31.2,
+      "scheduleLuck": -1.2,
       "easeRank": 4
     },
     {
-      "managerId": 99786,
-      "avgPtsForOthers": 24.3,
-      "oppAvgScore": 40.1,
-      "actualPts": 27,
-      "avgPtsOnAnySchedule": 29.5,
-      "scheduleLuck": -2.5,
+      "managerId": 1471,
+      "avgPtsForOthers": 28.8,
+      "oppAvgScore": 39.7,
+      "actualPts": 36,
+      "avgPtsOnAnySchedule": 34.3,
+      "scheduleLuck": 1.7,
       "easeRank": 5
     },
     {
-      "managerId": 1857,
-      "avgPtsForOthers": 23.5,
-      "oppAvgScore": 40.6,
-      "actualPts": 33,
-      "avgPtsOnAnySchedule": 30.8,
-      "scheduleLuck": 2.2,
+      "managerId": 29975,
+      "avgPtsForOthers": 31.7,
+      "oppAvgScore": 40.2,
+      "actualPts": 25,
+      "avgPtsOnAnySchedule": 25.6,
+      "scheduleLuck": -0.6,
       "easeRank": 6
     },
     {
-      "managerId": 1471,
-      "avgPtsForOthers": 26.1,
-      "oppAvgScore": 40.8,
-      "actualPts": 33,
-      "avgPtsOnAnySchedule": 31.8,
-      "scheduleLuck": 1.2,
+      "managerId": 1857,
+      "avgPtsForOthers": 25.2,
+      "oppAvgScore": 40.3,
+      "actualPts": 36,
+      "avgPtsOnAnySchedule": 32.7,
+      "scheduleLuck": 3.3,
       "easeRank": 7
     },
     {
-      "managerId": 1501,
-      "avgPtsForOthers": 24.3,
-      "oppAvgScore": 41.8,
-      "actualPts": 31,
-      "avgPtsOnAnySchedule": 29.4,
-      "scheduleLuck": 1.6,
+      "managerId": 1530,
+      "avgPtsForOthers": 26.3,
+      "oppAvgScore": 42.8,
+      "actualPts": 15,
+      "avgPtsOnAnySchedule": 16.1,
+      "scheduleLuck": -1.1,
       "easeRank": 8
     },
     {
-      "managerId": 1530,
-      "avgPtsForOthers": 24.9,
-      "oppAvgScore": 42.2,
-      "actualPts": 15,
-      "avgPtsOnAnySchedule": 15,
-      "scheduleLuck": 0,
+      "managerId": 1501,
+      "avgPtsForOthers": 24.5,
+      "oppAvgScore": 43.2,
+      "actualPts": 31,
+      "avgPtsOnAnySchedule": 30.2,
+      "scheduleLuck": 0.8,
       "easeRank": 9
     },
     {
-      "managerId": 1425,
-      "avgPtsForOthers": 20.8,
-      "oppAvgScore": 42.9,
+      "managerId": 1377,
+      "avgPtsForOthers": 23,
+      "oppAvgScore": 43.7,
       "actualPts": 24,
-      "avgPtsOnAnySchedule": 25,
-      "scheduleLuck": -1,
+      "avgPtsOnAnySchedule": 25.6,
+      "scheduleLuck": -1.6,
       "easeRank": 10
     },
     {
-      "managerId": 10210,
-      "avgPtsForOthers": 23.2,
+      "managerId": 1425,
+      "avgPtsForOthers": 21.4,
       "oppAvgScore": 44.1,
-      "actualPts": 12,
-      "avgPtsOnAnySchedule": 16.3,
-      "scheduleLuck": -4.3,
+      "actualPts": 24,
+      "avgPtsOnAnySchedule": 26.4,
+      "scheduleLuck": -2.4,
       "easeRank": 11
     },
     {
-      "managerId": 1377,
-      "avgPtsForOthers": 20.8,
-      "oppAvgScore": 44.4,
-      "actualPts": 21,
-      "avgPtsOnAnySchedule": 23.5,
-      "scheduleLuck": -2.5,
+      "managerId": 10210,
+      "avgPtsForOthers": 24,
+      "oppAvgScore": 44.7,
+      "actualPts": 12,
+      "avgPtsOnAnySchedule": 16.3,
+      "scheduleLuck": -4.3,
       "easeRank": 12
     }
   ],
   "easiestId": 10375,
-  "hardestId": 1377
+  "hardestId": 10210
 }

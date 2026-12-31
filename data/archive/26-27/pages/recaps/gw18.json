@@ -1,0 +1,93 @@
+{
+  "gw": 18,
+  "headline": {
+    "type": "family-brother-derby",
+    "personKeys": [
+      "noah",
+      "anthony"
+    ],
+    "text": "Noah Palladino vs. Neen -- brothers, for now.",
+    "facts": {
+      "homeManagerId": 1425,
+      "awayManagerId": 10375,
+      "homePoints": 41,
+      "awayPoints": 64,
+      "relation": "brother"
+    },
+    "gw": 18
+  },
+  "secondaries": [
+    {
+      "type": "gauntlet-watch",
+      "personKeys": [
+        "mitch"
+      ],
+      "text": "Mitch Grice is about to walk into the Palladino gauntlet -- 3 in a row.",
+      "facts": {
+        "managerId": 1947,
+        "startGw": 21,
+        "length": 3,
+        "opponentIds": [
+          1530,
+          1377,
+          10375
+        ]
+      },
+      "gw": 18
+    },
+    {
+      "type": "streak",
+      "personKeys": [
+        "ostap"
+      ],
+      "text": "Ostap Tsymbalista has won 4 straight.",
+      "facts": {
+        "managerId": 99786,
+        "streakType": "W",
+        "length": 4
+      },
+      "gw": 18
+    },
+    {
+      "type": "streak",
+      "personKeys": [
+        "marshall"
+      ],
+      "text": "3 and counting: Marshall Curtin-Dudzic's winning run goes on.",
+      "facts": {
+        "managerId": 1471,
+        "streakType": "W",
+        "length": 3
+      },
+      "gw": 18
+    },
+    {
+      "type": "trade-ex-factor",
+      "personKeys": [
+        "muk",
+        "david"
+      ],
+      "text": "Muk P cut Rashford loose. Rashford just scored 14 against them.",
+      "facts": {
+        "oldManagerId": 1530,
+        "opponentId": 1857,
+        "elementId": 429,
+        "playerName": "Rashford",
+        "points": 14
+      },
+      "gw": 18
+    },
+    {
+      "type": "bridesmaid-leading",
+      "personKeys": [
+        "marshall"
+      ],
+      "text": "Marshall Curtin-Dudzic is on top of the table. Don't get comfortable.",
+      "facts": {
+        "managerId": 1471,
+        "gw": 18
+      },
+      "gw": 18
+    }
+  ]
+}

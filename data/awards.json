@@ -592,6 +592,34 @@
         "benchPoints": 10
       },
       "fiftyNineClubInstances": []
+    },
+    {
+      "gw": 18,
+      "topScore": {
+        "managerIds": [
+          1947
+        ],
+        "score": 66
+      },
+      "markOfTheWeek": {
+        "managerIds": [
+          10210
+        ],
+        "score": 21
+      },
+      "blowout": {
+        "title": "🥶CPR🥶 took Syria FC** behind the bushes",
+        "winnerId": 1471,
+        "loserId": 10210,
+        "margin": 35
+      },
+      "worstLineup": {
+        "managerIds": [
+          1501
+        ],
+        "benchPoints": 15
+      },
+      "fiftyNineClubInstances": []
     }
   ],
   "hallOfFame": {
@@ -617,11 +645,11 @@
         "count": 2
       },
       {
-        "managerId": 26227,
-        "count": 1
+        "managerId": 1947,
+        "count": 2
       },
       {
-        "managerId": 1947,
+        "managerId": 26227,
         "count": 1
       },
       {
@@ -643,15 +671,15 @@
         "count": 3
       },
       {
+        "managerId": 10210,
+        "count": 3
+      },
+      {
         "managerId": 1377,
         "count": 2
       },
       {
         "managerId": 26227,
-        "count": 2
-      },
-      {
-        "managerId": 10210,
         "count": 2
       },
       {
@@ -685,6 +713,10 @@
         "count": 2
       },
       {
+        "managerId": 1471,
+        "count": 2
+      },
+      {
         "managerId": 1857,
         "count": 2
       },
@@ -694,10 +726,6 @@
       },
       {
         "managerId": 99786,
-        "count": 1
-      },
-      {
-        "managerId": 1471,
         "count": 1
       },
       {
@@ -727,11 +755,11 @@
         "count": 3
       },
       {
-        "managerId": 1471,
-        "count": 2
+        "managerId": 1501,
+        "count": 3
       },
       {
-        "managerId": 1501,
+        "managerId": 1471,
         "count": 2
       },
       {
