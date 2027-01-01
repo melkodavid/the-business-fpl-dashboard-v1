@@ -37,10 +37,10 @@
       "importance": 2.48,
       "tag": "Title Six-Pointer",
       "odds": {
-        "homeWinPct": 47,
+        "homeWinPct": 43,
         "drawPct": 3,
-        "awayWinPct": 50,
-        "homeExpected": 45.3,
+        "awayWinPct": 54,
+        "homeExpected": 43.9,
         "awayExpected": 45.9,
         "homeSoFar": null,
         "awaySoFar": null
@@ -343,15 +343,6 @@
           "ep": 2.3
         },
         {
-          "id": 358,
-          "name": "Kerkez",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Liverpool",
-          "teamId": 14,
-          "ep": 1.8
-        },
-        {
           "id": 200,
           "name": "Lacroix",
           "pos": "DEF",
@@ -359,6 +350,15 @@
           "team": "Chelsea",
           "teamId": 6,
           "ep": 1.5
+        },
+        {
+          "id": 358,
+          "name": "Kerkez",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Liverpool",
+          "teamId": 14,
+          "ep": 1.4
         },
         {
           "id": 491,
@@ -1388,7 +1388,7 @@
     },
     "10375": {
       "formation": "4-5-1",
-      "expected": 45.3,
+      "expected": 43.9,
       "captainId": 159,
       "locked": false,
       "xi": [
@@ -1420,15 +1420,6 @@
           "ep": 4.2
         },
         {
-          "id": 418,
-          "name": "Maguire",
-          "pos": "DEF",
-          "type": 2,
-          "team": "Man Utd",
-          "teamId": 16,
-          "ep": 3.7
-        },
-        {
           "id": 112,
           "name": "Van Hecke",
           "pos": "DEF",
@@ -1436,6 +1427,15 @@
           "team": "Spurs",
           "teamId": 19,
           "ep": 2.7
+        },
+        {
+          "id": 469,
+          "name": "N.Williams",
+          "pos": "DEF",
+          "type": 2,
+          "team": "Nott'm Forest",
+          "teamId": 18,
+          "ep": 2.3
         },
         {
           "id": 159,
@@ -1503,13 +1503,13 @@
           "ep": 2.7
         },
         {
-          "id": 469,
-          "name": "N.Williams",
+          "id": 359,
+          "name": "Gomez",
           "pos": "DEF",
           "type": 2,
-          "team": "Nott'm Forest",
-          "teamId": 18,
-          "ep": 2.3
+          "team": "Liverpool",
+          "teamId": 14,
+          "ep": 2
         },
         {
           "id": 379,
